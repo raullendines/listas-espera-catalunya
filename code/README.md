@@ -1,0 +1,46 @@
+# Listas de espera sanitarias en Cataluña
+
+[etl.py](etl.py) reúne los lectores CSV, Excel y XML, las conciliaciones y la carga del esquema `dw`. Cada fila de detalle corresponde a una prestación en un centro y un mes. Las descargas conservan sus rutas relativas en [data/raw_descargas/](data/raw_descargas/README.md).
+
+## Preparar el entorno
+
+Se ha utilizado Python 3.14.4. Desde la raíz del repositorio, prepara un entorno en `code/.venv`.
+
+**macOS**
+
+```bash
+cd code
+python3.14 -m venv .venv
+.venv/bin/python -m pip install -r requirements-macos.txt
+.venv/bin/python -m pip check
+```
+
+**Windows (PowerShell)**
+
+```powershell
+cd code
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+.\.venv\Scripts\python.exe -m pip check
+```
+
+## Ejecutar los notebooks
+
+Abre JupyterLab desde `code/notebooks/` con el intérprete de `code/.venv`. En macOS puedes hacerlo con `../.venv/bin/python -m jupyter lab`. En Windows utiliza `..\.venv\Scripts\python.exe -m jupyter lab`.
+
+| Notebook | Resultado |
+|---|---|
+| [01 · Preparación CSV](notebooks/01_preparacion_csv.ipynb) | Lee la cabecera de cada archivo y contrasta el detalle con los totales publicados. |
+| [02 · Preparación Excel y XML](notebooks/02_preparacion_xml_excel.ipynb) | Interpreta las hojas históricas y separa filas de detalle y subtotales. |
+| [03 · Análisis exploratorio](notebooks/03_analisis_exploratorio.ipynb) | Armoniza las tres fuentes, guarda la [serie unificada](data/procesados/serie_unificada.csv.gz) y genera las figuras en `data/figuras/`. |
+| [04 · Carga del almacén](notebooks/04_carga_dw.ipynb) | Ejecuta y comprueba la carga del esquema `dw` por etapas. |
+
+Los CSV preparados utilizan UTF-8 y punto y coma. La serie unificada utiliza gzip y se lee directamente con `pandas.read_csv(ruta, sep=";")`.
+
+## Reconstruir el almacén
+
+Utiliza una base PostgreSQL dedicada al proyecto y un usuario con permisos para crear esquemas. Copia [.env.example](.env.example) a `.env` dentro de `code/` y completa los datos de conexión. La reconstrucción sustituye el esquema `dw` de esa base. Los archivos de origen se leen desde el disco.
+
+Desde `code/`, ejecuta `.venv/bin/python etl.py` en macOS o `.\.venv\Scripts\python.exe etl.py` en Windows. Los tres lectores preparan las exportaciones, se genera el manifiesto y se comprueban las huellas antes de la carga. Los scripts de [sql/](sql/) definen las tablas y las vistas de indicadores.
+
+Los libros de [Tableau](tableau/) utilizan la vista `dw.v_dashboard` y la extracción en `data/tableau_datos/`. Para regenerar el [dashboard HTML](dashboard/prototipo_dashboard.html) con los datos del almacén, ejecuta [dashboard/exportar_datos.py](dashboard/exportar_datos.py) con el intérprete del entorno.

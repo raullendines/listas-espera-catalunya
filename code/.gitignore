@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.git-local-backup/
+.DS_Store
+._*
+~$*
+*.key
+*.pem
+/data/procesados/serie_unificada.csv

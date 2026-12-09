@@ -1,0 +1,73 @@
+grup d'intervenció;tipus d'intervenció;mes;regió sanitària;centre sanitari;mes_corte;lista;ruta_relativa
+;Tots els tipus de consulta externa;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;consultas_externas;consultas_externas/llistesEspera (1).csv
+;Tots els tipus de consulta externa;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;consultas_externas;consultas_externas/llistesEspera (10).csv
+;Tots els tipus de consulta externa;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;consultas_externas;consultas_externas/llistesEspera (11).csv
+;Tots els tipus de consulta externa;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;consultas_externas;consultas_externas/llistesEspera (12).csv
+;Tots els tipus de consulta externa;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;consultas_externas;consultas_externas/llistesEspera (2).csv
+;Tots els tipus de consulta externa;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;consultas_externas;consultas_externas/llistesEspera (3).csv
+;Tots els tipus de consulta externa;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;consultas_externas;consultas_externas/llistesEspera (4).csv
+;Tots els tipus de consulta externa;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;consultas_externas;consultas_externas/llistesEspera (5).csv
+;Tots els tipus de consulta externa;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;consultas_externas;consultas_externas/llistesEspera (6).csv
+;Tots els tipus de consulta externa;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;consultas_externas;consultas_externas/llistesEspera (7).csv
+;Tots els tipus de consulta externa;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;consultas_externas;consultas_externas/llistesEspera (8).csv
+;Tots els tipus de consulta externa;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;consultas_externas;consultas_externas/llistesEspera (9).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (1).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (10).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (11).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (12).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (2).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (3).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (4).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (5).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (6).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (7).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (8).csv
+Cirurgia cardíaca;Tots els tipus d'intervenció;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;intervenciones_quirurgicas;intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (9).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (1).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (10).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (11).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (12).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (2).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (3).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (4).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (5).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (6).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (7).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (8).csv
+Cataractes,pròtesi de genoll i maluc i reconstruccions mamàries diferides primàries;Tots els tipus d'intervenció;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;intervenciones_quirurgicas;intervenciones_quirurgicas/garantizadas/llistesEspera (9).csv
+Altres intervencions;Tots els tipus d'intervenció;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv
+Altres intervencions;Tots els tipus d'intervenció;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv
+Altres intervencions;Tots els tipus d'intervenció;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv
+Altres intervencions;Tots els tipus d'intervenció;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv
+Altres intervencions;Tots els tipus d'intervenció;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv
+Altres intervencions;Tots els tipus d'intervenció;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv
+Altres intervencions;Tots els tipus d'intervenció;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv
+Altres intervencions;Tots els tipus d'intervenció;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv
+Altres intervencions;Tots els tipus d'intervenció;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv
+Altres intervencions;Tots els tipus d'intervenció;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv
+Altres intervencions;Tots els tipus d'intervenció;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv
+Altres intervencions;Tots els tipus d'intervenció;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;intervenciones_quirurgicas;intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv
+Processos oncològics;Tots els tipus d'intervenció;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv
+Processos oncològics;Tots els tipus d'intervenció;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv
+Processos oncològics;Tots els tipus d'intervenció;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv
+Processos oncològics;Tots els tipus d'intervenció;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv
+Processos oncològics;Tots els tipus d'intervenció;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv
+Processos oncològics;Tots els tipus d'intervenció;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv
+Processos oncològics;Tots els tipus d'intervenció;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv
+Processos oncològics;Tots els tipus d'intervenció;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv
+Processos oncològics;Tots els tipus d'intervenció;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv
+Processos oncològics;Tots els tipus d'intervenció;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv
+Processos oncològics;Tots els tipus d'intervenció;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv
+Processos oncològics;Tots els tipus d'intervenció;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;intervenciones_quirurgicas;intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv
+;Tots els tipus de prova;Gener 2026;Tot Catalunya;Tots els centres sanitaris;2026-01;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (1).csv
+;Tots els tipus de prova;Octubre 2025;Tot Catalunya;Tots els centres sanitaris;2025-10;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (10).csv
+;Tots els tipus de prova;Novembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-11;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (11).csv
+;Tots els tipus de prova;Desembre 2025;Tot Catalunya;Tots els centres sanitaris;2025-12;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (12).csv
+;Tots els tipus de prova;Febrer 2026;Tot Catalunya;Tots els centres sanitaris;2026-02;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (2).csv
+;Tots els tipus de prova;Març 2026;Tot Catalunya;Tots els centres sanitaris;2026-03;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (3).csv
+;Tots els tipus de prova;Abril 2026;Tot Catalunya;Tots els centres sanitaris;2026-04;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (4).csv
+;Tots els tipus de prova;Maig 2026;Tot Catalunya;Tots els centres sanitaris;2026-05;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (5).csv
+;Tots els tipus de prova;Juny 2026;Tot Catalunya;Tots els centres sanitaris;2026-06;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (6).csv
+;Tots els tipus de prova;Juliol 2026;Tot Catalunya;Tots els centres sanitaris;2026-07;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (7).csv
+;Tots els tipus de prova;Agost 2026;Tot Catalunya;Tots els centres sanitaris;2026-08;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (8).csv
+;Tots els tipus de prova;Setembre 2026;Tot Catalunya;Tots els centres sanitaris;2026-09;pruebas_diagnosticas;pruebas_diagnosticas/llistesEspera (9).csv

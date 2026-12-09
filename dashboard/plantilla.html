@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presión asistencial en Cataluña</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
+<style>
+/* VOICE: clínica y sobria, como un informe de seguimiento de un servicio de salud.
+   IDEA: hoja de seguimiento mensual de listas de espera: filtros arriba, cifras clave, tendencia, señales.
+   PICTURE: evolución mensual de pacientes y espera ponderada, a todo el ancho.
+   COLOUR and TYPE: azul petróleo de fondo en la cabecera, blanco, coral solo para las señales.
+   LAYOUT: cabecera con filtros, seis KPIs, gráfico principal, dos secundarios, tabla de señales, nota. */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f6,#0e1717);--card:light-dark(#fff,#162222);--ink:light-dark(#14211f,#e3ecea);
+--mut:light-dark(#5b6b68,#9fb1ad);--line:light-dark(#dfe6e4,#28393a);--head:#0f4c4a;--teal:#1d7f7a;--sand:#c9a24a;--alert:#e2553f;--good:#2f8f5b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+header{background:var(--head);color:#fff;padding:22px max(4vw,16px) 18px}
+h1{margin:0 0 4px;font-size:clamp(22px,3vw,32px);line-height:1.1;text-wrap:balance}
+.sub{margin:0 0 16px;color:#cfe3e1;font-size:14px}
+.filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.filtros label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:#cfe3e1}
+select{font:inherit;font-size:15px;padding:8px 10px;border-radius:6px;border:1px solid #3d7a77;background:#0b3a39;color:#fff;min-height:40px}
+select:focus-visible,button:focus-visible{outline:2px solid var(--sand);outline-offset:2px}
+main{max-width:1300px;margin:0 auto;padding:16px max(2vw,12px) 40px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.kpi .l{font-size:13px;color:var(--mut)}.kpi .v{font-size:clamp(22px,2.6vw,30px);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .c{font-size:13px;color:var(--mut)}.up{color:var(--alert)}.down{color:var(--good)}
+.fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:12px;margin-bottom:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.panel h2{font-size:16px;margin:0 0 2px}.panel p.n{margin:0 0 10px;font-size:13px;color:var(--mut)}
+.fig{position:relative;height:300px}.fig.alta{height:340px}
+.vacio{display:flex;align-items:center;justify-content:center;height:100%;color:var(--mut);text-align:center;padding:20px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:12px;color:var(--mut);font-weight:600;padding:8px;border-bottom:2px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
+td{padding:8px;border-bottom:1px solid var(--line)}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tbody tr{cursor:pointer}tbody tr:hover{background:light-dark(#eef4f3,#1d2c2c)}
+.caltab{width:auto;font-size:12px;border-collapse:separate;border-spacing:2px}.caltab th{cursor:default;border:0;padding:2px 4px;text-align:center}.caltab td.cal{width:34px;height:24px;text-align:center;border:0;border-radius:3px;padding:0;font-variant-numeric:tabular-nums}
+.chip{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;background:light-dark(#e6efee,#22403f)}
+.nota{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--sand);border-radius:8px;padding:14px 18px;font-size:14px}
+.nota h2{font-size:16px;margin:0 0 6px}.nota li{margin-bottom:4px}
+button{font:inherit;font-size:14px;padding:8px 14px;border-radius:6px;border:1px solid #3d7a77;background:transparent;color:#fff;cursor:pointer;min-height:40px}
+#cargando{padding:40px;text-align:center;color:var(--mut)}
+@media(max-width:600px){.fig{height:240px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Presión asistencial en las listas de espera sanitarias de Cataluña</h1>
+  <p class="sub" id="sub">Prototipo del dashboard del TFG con los datos del esquema dw. Cargando datos…</p>
+  <div class="filtros">
+    <label>Tipo de lista<select id="f-lista"></select></label>
+    <label>Región sanitaria (publicada)<select id="f-region"></select></label>
+    <label>Especialidad o prueba<select id="f-esp"></select></label>
+    <label>Centro<select id="f-centro"></select></label>
+    <label>Desde<select id="f-desde"></select></label>
+    <label>Hasta<select id="f-hasta"></select></label>
+    <label>&nbsp;<button id="reiniciar" type="button">Quitar filtros</button></label>
+  </div>
+</header>
+<main>
+  <div id="cargando">Descomprimiendo 481.482 filas…</div>
+  <section class="kpis" id="kpis"></section>
+  <section class="panel" style="margin-bottom:14px">
+    <h2 id="t-evol">Pacientes pendientes y espera media ponderada</h2>
+    <p class="n">Barras: pacientes pendientes al cierre de cada mes (eje izquierdo). Línea: espera media ponderada por pacientes, en días (eje derecho). Los meses sin publicación quedan en blanco.</p>
+    <div class="fig alta"><canvas id="g-evol"></canvas></div>
+    <p class="n" id="aviso" style="margin:8px 0 0"></p>
+  </section>
+  <div class="fila">
+    <section class="panel">
+      <h2 id="t-rank">Dónde se espera más</h2>
+      <p class="n" id="n-rank">Espera media ponderada en el último mes del periodo. Solo grupos con 20 pacientes o más.</p>
+      <div class="fig" id="fig-rank"><canvas id="g-rank"></canvas></div>
+    </section>
+    <section class="panel">
+      <h2>Calendario de alertas</h2>
+      <p class="n">% de series evaluables en alerta cada mes, con los filtros de lista, región, especialidad y centro. Muestra la estacionalidad y el golpe de 2020.</p>
+      <div id="calendario" class="scroll"></div>
+    </section>
+  </div>
+  <div class="fila">
+    <section class="panel">
+      <h2>Series en alerta sobre series evaluables</h2>
+      <p class="n">Distingue un deterioro concentrado de un empeoramiento general (KPI 5).</p>
+      <div class="fig"><canvas id="g-alerta"></canvas></div>
+    </section>
+    <section class="panel">
+      <h2>Actividad mensual</h2>
+      <p class="n">Visitas, pruebas o intervenciones del mes, calculadas desde la actividad acumulada (KPI 3).</p>
+      <div class="fig"><canvas id="g-act"></canvas></div>
+    </section>
+  </div>
+  <div class="fila">
+  <section class="panel">
+    <h2 id="t-pos">Posición de cada centro en su grupo de volumen</h2>
+    <p class="n" id="n-pos">Días por encima o por debajo de la mediana de los centros evaluables de su grupo, en el mismo tipo y mes (KPI 6). El centro elegido sale en coral.</p>
+    <div class="fig" id="fig-pos"><canvas id="g-pos"></canvas></div>
+  </section>
+  <section class="panel">
+    <h2 id="t-disp">Volumen y espera de los centros</h2>
+    <p class="n">Cada punto es un centro: pacientes pendientes (escala logarítmica) y espera media en el último mes. Enseña por qué solo se compara dentro del grupo de volumen. El grupo se fija con la mediana de doce meses, así que un mes concreto puede solaparse con el grupo vecino.</p>
+    <div class="fig" id="fig-disp"><canvas id="g-disp"></canvas></div>
+  </section>
+  </div>
+  <section class="panel" style="margin-bottom:14px">
+    <h2 id="t-tabla">Señales de deterioro sostenido</h2>
+    <p class="n">Series en alerta en el último mes del periodo. Pulsa una fila para filtrar esa serie.</p>
+    <div class="scroll"><table id="tabla"><thead></thead><tbody></tbody></table></div>
+  </section>
+  <section class="nota">
+    <h2>Nota metodológica</h2>
+    <ul>
+      <li><b>Las señales son propuestas de revisión, no recomendaciones clínicas.</b> Indican que la espera media de una serie ha subido de forma sostenida, no por qué ni qué hacer.</li>
+      <li><b>Regla de deterioro.</b> Una serie (tipo de atención en un centro) está en alerta cuando su espera media sube más de un 10 % respecto al mes anterior durante tres meses consecutivos, con al menos 20 pacientes en cada mes y en el anterior. Un hueco o un mes con menos de 20 pacientes reinicia la racha.</li>
+      <li><b>Evaluable.</b> Mes consecutivo al anterior de la serie, con 20 pacientes o más en ambos y espera anterior mayor que cero. Las series no evaluables no son series sin problemas.</li>
+      <li><b>Espera ponderada.</b> Suma de días-paciente dividida entre la suma de pacientes. Los pacientes son un recuento a fin de mes: se suman entre centros, nunca entre meses.</li>
+      <li><b>Grupos de volumen.</b> Tres grupos iguales por tipo de atención según la mediana de pacientes del centro en los últimos doce meses publicados. Los tipos con menos de seis centros forman un grupo único. Un volumen parecido no implica la misma complejidad.</li>
+      <li><b>Límites.</b> 2018-05 no se publicó. En 2020-05 la regla marcó el 41,7 % de las series evaluables, posiblemente por la pandemia, causa no verificada. La etiqueta de la actividad cambia en 2025-01. El plazo garantizado no está cargado todavía y no se muestra.</li>
+      <li><b>Fuente.</b> Ficheros publicados por el CatSalut (2017-06 a 2026-09), cargados con code/etl.py en PostgreSQL y leídos de la vista dw.v_dashboard. <span id="gen"></span></li>
+    </ul>
+  </section>
+</main>
+<script type="application/json" id="meta">__METADATOS__</script>
+<script type="text/plain" id="datos">__DATOS__</script>
+<script>
+{
+const META = JSON.parse(document.getElementById('meta').textContent);
+const $ = id => document.getElementById(id);
+const fmt = new Intl.NumberFormat('es-ES');
+const f1 = v => v == null || isNaN(v) ? '—' : v.toLocaleString('es-ES', {maximumFractionDigits: 1, minimumFractionDigits: 1});
+const f0 = v => v == null || isNaN(v) ? '—' : fmt.format(Math.round(v));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D = null, charts = {}, orden = {col: 'variacion', dir: -1};
+
+async function cargar() {
+  const bin = Uint8Array.from(atob($('datos').textContent.trim()), c => c.charCodeAt(0));
+  const buf = await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const T = {uint8: Uint8Array, int32: Int32Array, float32: Float32Array};
+  D = {};
+  for (const c of META.esquema) D[c.nombre] = new T[c.tipo](buf, c.inicio, META.filas);
+}
+
+function opciones(sel, items, todos) {
+  const prev = sel.value;
+  sel.innerHTML = (todos ? `<option value="">${todos}</option>` : '') +
+    items.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join('');
+  if ([...sel.options].some(o => o.value === prev)) sel.value = prev;
+}
+
+function filtros() {
+  const v = id => $(id).value;
+  return {lista: v('f-lista'), region: v('f-region'), esp: v('f-esp'), centro: v('f-centro'),
+          desde: +v('f-desde'), hasta: +v('f-hasta')};
+}
+
+// Filas que cumplen los filtros. ignorar permite calcular las opciones de un filtro sin él mismo.
+function pasa(i, F, ignorar) {
+  if (ignorar !== 'fecha' && (D.mes[i] < F.desde || D.mes[i] > F.hasta)) return false;
+  if (F.lista !== '' && D.lista[i] !== +F.lista) return false;
+  if (F.region !== '' && D.region[i] !== +F.region) return false;
+  if (ignorar !== 'esp' && F.esp !== '' && D.especialidad[i] !== +F.esp) return false;
+  if (ignorar !== 'centro' && F.centro !== '' && D.centro[i] !== +F.centro) return false;
+  return true;
+}
+
+function actualizarOpciones() {
+  const F = filtros(), esps = new Set(), cens = new Set();
+  for (let i = 0; i < META.filas; i++) {
+    if (pasa(i, F, 'esp')) esps.add(D.especialidad[i]);
+    if (pasa(i, F, 'centro')) cens.add(D.centro[i]);
+  }
+  opciones($('f-esp'), [...esps].map(e => [e, META.especialidades[e][0]]).sort((a, b) => a[1].localeCompare(b[1], 'es')), 'Todas');
+  opciones($('f-centro'), [...cens].map(c => [c, META.centros[c]]).sort((a, b) => a[1].localeCompare(b[1], 'es')), 'Todos');
+}
+
+function agregar(F) {
+  const n = META.meses.length, z = () => new Float64Array(n);
+  const A = {pac: z(), dp: z(), pacEspera: z(), act: z(), actN: z(), eval: z(), alerta: z(), filas: z(), noEval: z(), listas: new Uint8Array(n)};
+  const ultimo = F.hasta, varUlt = [], posUlt = [], posFilas = [], alertas = [];
+  const posGrupo = []; // centros del mismo tipo aunque haya un centro elegido, para verlo entre sus pares
+  const H = {eval: z(), alerta: z()}, rank = new Map(), disp = [];
+  // Ranking del último mes: por especialidad si hay centro elegido o ninguno, por centro si hay especialidad sin centro
+  const porCentro = F.esp !== '' && F.centro === '';
+  for (let i = 0; i < META.filas; i++) {
+    if (pasa(i, F, 'fecha')) { if (D.marcas[i] & 1) H.eval[D.mes[i]]++; if (D.marcas[i] & 2) H.alerta[D.mes[i]]++; }
+    if (F.esp !== '' && D.mes[i] === ultimo && D.pacientes[i] > 0 && !isNaN(D.espera[i]) && pasa(i, F, 'centro')) disp.push(i);
+    if (D.mes[i] === ultimo && D.pacientes[i] > 0 && !isNaN(D.dias_paciente[i]) && pasa(i, F)) {
+      const k = porCentro ? D.centro[i] : D.especialidad[i], r = rank.get(k) || {k, p: 0, dp: 0, n: 0};
+      r.p += D.pacientes[i]; r.dp += D.dias_paciente[i]; r.n++; rank.set(k, r);
+    }
+    if (F.centro !== '' && D.mes[i] === ultimo && !isNaN(D.posicion[i]) && pasa(i, F, 'centro')) posGrupo.push(i);
+    if (!pasa(i, F)) continue;
+    const m = D.mes[i], p = D.pacientes[i], dp = D.dias_paciente[i], mk = D.marcas[i];
+    A.filas[m]++; A.listas[m] |= 1 << D.lista[i];
+    if (p >= 0) A.pac[m] += p;
+    if (!isNaN(dp) && p >= 0) { A.dp[m] += dp; A.pacEspera[m] += p; }
+    if (D.actividad[i] >= 0) { A.act[m] += D.actividad[i]; A.actN[m]++; }
+    if (mk & 1) A.eval[m]++; else A.noEval[m]++;
+    if (mk & 2) A.alerta[m]++;
+    if (m === ultimo) {
+      if (mk & 1) varUlt.push(D.variacion_pct[i]);
+      if (!isNaN(D.posicion[i])) { posUlt.push(D.posicion[i]); posFilas.push(i); }
+      if (mk & 2) alertas.push(i);
+    }
+  }
+  // Un mes está incompleto si falta alguna de las listas que aparecen en el periodo: su suma no es comparable
+  let esperado = 0; for (let m = F.desde; m <= F.hasta; m++) esperado |= A.listas[m];
+  A.incompleto = m => A.listas[m] !== esperado;
+  A.faltan = m => META.listas.filter((_, l) => (esperado & (1 << l)) && !(A.listas[m] & (1 << l)));
+  // Solo entran en el ranking los grupos con 20 pacientes o más, el mismo umbral de volumen de la regla (RD10)
+  const ranking = [...rank.values()].filter(r => r.p >= 20).map(r => ({...r, e: r.dp / r.p,
+    nombre: porCentro ? META.centros[r.k] : META.especialidades[r.k][0]})).sort((a, b) => b.e - a.e);
+  return {A, H, ranking, porCentro, disp, varUlt, posUlt, posFilas: F.centro !== '' ? posGrupo : posFilas, alertas};
+}
+
+const mediana = a => { if (!a.length) return NaN; const s = [...a].sort((x, y) => x - y), h = s.length >> 1; return s.length % 2 ? s[h] : (s[h - 1] + s[h]) / 2; };
+const espera = (A, m) => A.pacEspera[m] ? A.dp[m] / A.pacEspera[m] : NaN;
+function cambio(act, ant, unidad, subirEsMalo) {
+  if (isNaN(act) || isNaN(ant) || !ant) return '<span>sin mes anterior comparable</span>';
+  const d = unidad === '%' ? (act - ant) / ant * 100 : act - ant;
+  const cls = d > 0 === subirEsMalo ? 'up' : 'down';
+  return `<span class="${d === 0 ? '' : cls}">${d > 0 ? '+' : ''}${f1(d)} ${unidad}</span> vs mes anterior`;
+}
+
+function pintarKPIs(R, F) {
+  const {A} = R, m = F.hasta, a = m - 1, mesTxt = META.meses[m];
+  const pctA = A.eval[m] ? 100 * A.alerta[m] / A.eval[m] : NaN, pctAnt = A.eval[a] ? 100 * A.alerta[a] / A.eval[a] : NaN;
+  let actPer = 0; for (let k = F.desde; k <= F.hasta; k++) if (!A.incompleto(k)) actPer += A.act[k];
+  const unaSerie = F.esp !== '' && F.centro !== '';
+  const posAlerta = R.alertas.map(i => D.posicion[i]).filter(v => !isNaN(v));
+  const pos = unaSerie ? R.posUlt[0] : mediana(posAlerta);
+  const k = [
+    ['Pacientes pendientes', f0(A.pac[m]), A.incompleto(a) || A.incompleto(m) ? 'mes anterior no comparable' : cambio(A.pac[m], A.pac[a], '%', true)],
+    ['Espera media ponderada', f1(espera(A, m)) + ' días', A.incompleto(a) || A.incompleto(m) ? 'mes anterior no comparable' : cambio(espera(A, m), espera(A, a), 'días', true)],
+    ['Actividad mensual', f0(A.act[m]), `${f0(actPer)} en todo el periodo, sin contar meses incompletos`],
+    [unaSerie ? 'Variación mensual de la espera' : 'Variación mediana de la espera', f1(unaSerie ? R.varUlt[0] : mediana(R.varUlt)) + ' %', `${fmt.format(R.varUlt.length)} series evaluables`],
+    ['Series en alerta', f1(pctA) + ' %', `${fmt.format(A.alerta[m])} de ${fmt.format(A.eval[m])} evaluables · ${fmt.format(A.noEval[m])} no evaluables`],
+    [unaSerie ? 'Posición en su grupo' : 'Posición de las series en alerta', (isNaN(pos) ? '—' : (pos > 0 ? '+' : '') + f1(pos)) + ' días', unaSerie ? (isNaN(pos) ? 'serie no evaluable este mes' : 'respecto a la mediana de su grupo') : `mediana de ${fmt.format(posAlerta.length)} series en alerta respecto a su grupo`]
+  ];
+  const top = R.ranking[0], queTop = R.porCentro ? 'Centro con más espera' : F.centro !== '' ? 'Especialidad o prueba con más espera' : 'Tipo de atención con más espera';
+  k.push([queTop, top ? f1(top.e) + ' días' : '—', top ? `<b>${esc(top.nombre)}</b> · ${f0(top.p)} pacientes` : 'ningún grupo con 20 pacientes o más']);
+  $('kpis').innerHTML = k.map(([l, v, c], i) => `<div class="kpi" id="kpi-${i + 1}"><div class="l">${i + 1}. ${l} · ${mesTxt}</div><div class="v">${v}</div><div class="c">${c}</div></div>`).join('');
+}
+
+function grafico(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const base = () => ({responsive: true, maintainAspectRatio: false, animation: false, interaction: {mode: 'index', intersect: false},
+  plugins: {legend: {labels: {color: css('--mut'), boxWidth: 12}}}, scales: {x: {ticks: {color: css('--mut'), maxTicksLimit: 12}, grid: {display: false}}}});
+const eje = (pos, titulo) => ({position: pos, beginAtZero: true, title: {display: true, text: titulo, color: css('--mut')}, ticks: {color: css('--mut')}, grid: {color: css('--line'), drawOnChartArea: pos === 'left'}});
+
+function pintarGraficos(R, F) {
+  const {A} = R, meses = META.meses.slice(F.desde, F.hasta + 1), rango = f => meses.map((_, j) => f(F.desde + j));
+  const vacioMes = m => !A.filas[m] || A.incompleto(m);
+  let o = base();
+  o.scales.y = eje('left', 'Pacientes'); o.scales.y2 = eje('right', 'Días');
+  grafico('g-evol', {type: 'bar', options: o, data: {labels: meses, datasets: [
+    {type: 'line', label: 'Espera ponderada (días)', data: rango(m => vacioMes(m) ? null : espera(A, m)), borderColor: css('--alert'), backgroundColor: css('--alert'), yAxisID: 'y2', pointRadius: 0, borderWidth: 2, spanGaps: false},
+    {label: 'Pacientes pendientes', data: rango(m => vacioMes(m) ? null : A.pac[m]), backgroundColor: css('--teal') + 'b3', yAxisID: 'y'}]}});
+  o = base(); o.scales.y = eje('left', '% de evaluables'); o.scales.y2 = eje('right', 'Series evaluables');
+  grafico('g-alerta', {type: 'line', options: o, data: {labels: meses, datasets: [
+    {label: '% en alerta', data: rango(m => A.eval[m] ? 100 * A.alerta[m] / A.eval[m] : null), borderColor: css('--alert'), backgroundColor: css('--alert'), pointRadius: 0, borderWidth: 2, yAxisID: 'y'},
+    {label: 'Series evaluables', data: rango(m => A.eval[m] || null), borderColor: css('--mut'), borderDash: [4, 3], pointRadius: 0, borderWidth: 1, yAxisID: 'y2'}]}});
+  o = base(); o.scales.y = eje('left', 'Actos en el mes');
+  grafico('g-act', {type: 'bar', options: o, data: {labels: meses, datasets: [{label: 'Actividad mensual', data: rango(m => A.actN[m] && !vacioMes(m) ? A.act[m] : null), backgroundColor: css('--sand') + 'cc'}]}});
+  const inc = []; for (let m = F.desde; m <= F.hasta; m++) if (A.filas[m] && A.incompleto(m)) inc.push(`${META.meses[m]} (falta ${A.faltan(m).join(', ').toLowerCase()})`);
+  const sinPub = META.no_publicados.filter(x => { const k = META.meses.indexOf(x); return k >= F.desde && k <= F.hasta; });
+  $('aviso').textContent = (inc.length ? `Meses en blanco porque falta alguna lista y la suma no sería comparable: ${inc.join('; ')}. ` : '') + (sinPub.length ? `Mes no publicado: ${sinPub.join(', ')}.` : '');
+  pintarPosicion(R, F);
+}
+
+function pintarPosicion(R, F) {
+  const fig = $('fig-pos'), mesTxt = META.meses[F.hasta];
+  $('t-pos').textContent = `Posición de cada centro en su grupo de volumen · ${mesTxt}`;
+  if (F.esp === '') {
+    if (charts['g-pos']) { charts['g-pos'].destroy(); delete charts['g-pos']; }
+    fig.innerHTML = '<div class="vacio">Elige una especialidad o prueba para comparar sus centros dentro de cada grupo de volumen.</div>';
+    return;
+  }
+  if (!$('g-pos')) fig.innerHTML = '<canvas id="g-pos"></canvas>';
+  const filas = R.posFilas.map(i => ({sel: String(D.centro[i]) === F.centro, c: META.centros[D.centro[i]], g: D.grupo[i], p: D.posicion[i], e: D.espera[i], md: D.mediana_grupo[i]})).sort((a, b) => a.g - b.g || b.p - a.p);
+  fig.style.height = Math.max(240, 22 * filas.length + 60) + 'px';
+  if (!filas.length) { fig.innerHTML = '<div class="vacio">Ningún centro evaluable con grupo en este mes.</div>'; return; }
+  const col = [css('--teal'), css('--sand'), '#5a6fa8', css('--mut')];
+  const o = base(); o.indexAxis = 'y'; o.interaction = {mode: 'nearest', intersect: true}; o.plugins.legend.display = false;
+  o.scales = {x: {title: {display: true, text: 'Días respecto a la mediana del grupo', color: css('--mut')}, ticks: {color: css('--mut')}, grid: {color: css('--line')}}, y: {ticks: {color: css('--ink'), autoSkip: false, font: {size: 11}}, grid: {display: false}}};
+  o.plugins.tooltip = {callbacks: {label: c => { const r = filas[c.dataIndex]; return [`${META.grupos[r.g]}: ${r.p > 0 ? '+' : ''}${f1(r.p)} días`, `Espera ${f1(r.e)} · mediana del grupo ${f1(r.md)}`]; }}};
+  grafico('g-pos', {type: 'bar', options: o, data: {labels: filas.map(r => `${r.c} (${META.grupos[r.g]})`), datasets: [{data: filas.map(r => r.p), backgroundColor: filas.map(r => r.sel ? css('--alert') : col[r.g])}]}});
+}
+
+function lienzo(figId, canvasId) { const fig = $(figId); if (!$(canvasId)) fig.innerHTML = `<canvas id="${canvasId}"></canvas>`; return fig; }
+function vacio(figId, canvasId, texto) { if (charts[canvasId]) { charts[canvasId].destroy(); delete charts[canvasId]; } $(figId).innerHTML = `<div class="vacio">${texto}</div>`; }
+
+function pintarRanking(R, F) {
+  const filas = R.ranking.slice(0, 15), mesTxt = META.meses[F.hasta];
+  $('t-rank').textContent = (R.porCentro ? 'Centros con más espera' : 'Especialidades y pruebas con más espera') + ' · ' + mesTxt;
+  if (!filas.length) return vacio('fig-rank', 'g-rank', 'Ningún grupo con 20 pacientes o más con estos filtros.');
+  const fig = lienzo('fig-rank', 'g-rank'); fig.style.height = Math.max(240, 24 * filas.length + 50) + 'px';
+  const o = base(); o.indexAxis = 'y'; o.plugins.legend.display = false; o.interaction = {mode: 'nearest', intersect: true};
+  o.scales = {x: {beginAtZero: true, title: {display: true, text: 'Días de espera media ponderada', color: css('--mut')}, ticks: {color: css('--mut')}, grid: {color: css('--line')}}, y: {ticks: {color: css('--ink'), autoSkip: false, font: {size: 11}}, grid: {display: false}}};
+  o.plugins.tooltip = {callbacks: {label: c => { const r = filas[c.dataIndex]; return [`${f1(r.e)} días`, `${f0(r.p)} pacientes en ${r.n} ${R.porCentro ? 'filas' : (r.n === 1 ? 'centro' : 'centros')}`]; }}};
+  grafico('g-rank', {type: 'bar', options: o, data: {labels: filas.map(r => r.nombre.length > 42 ? r.nombre.slice(0, 40) + '…' : r.nombre), datasets: [{data: filas.map(r => r.e), backgroundColor: filas.map((_, j) => j === 0 ? css('--alert') : css('--teal') + 'b3')}]}});
+}
+
+function pintarCalendario(R) {
+  const {H} = R, anios = [...new Set(META.meses.map(m => m.slice(0, 4)))], mx = 12;
+  const celda = (an, me) => { const k = META.meses.indexOf(`${an}-${String(me).padStart(2, '0')}`); if (k < 0) return '<td></td>';
+    if (!H.eval[k]) return `<td class="cal" title="${META.meses[k]}: sin series evaluables" style="background:transparent;color:var(--mut)">·</td>`;
+    const v = 100 * H.alerta[k] / H.eval[k], t = Math.min(v, mx) / mx;
+    return `<td class="cal" title="${META.meses[k]}: ${f1(v)} % (${f0(H.alerta[k])} de ${f0(H.eval[k])})" style="background:rgba(226,85,63,${(0.06 + 0.94 * t).toFixed(2)});color:${t > 0.55 ? '#fff' : 'inherit'}">${v >= 10 ? Math.round(v) : f1(v)}</td>`; };
+  const meses = ['E', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
+  $('calendario').innerHTML = `<table class="caltab"><thead><tr><th></th>${meses.map(m => `<th>${m}</th>`).join('')}</tr></thead><tbody>` +
+    anios.map(an => `<tr><th>${an}</th>${meses.map((_, j) => celda(an, j + 1)).join('')}</tr>`).join('') + '</tbody></table>' +
+    `<p class="n" style="margin:6px 0 0">Color saturado a partir del ${mx} %. Pasa el cursor por una celda para ver el recuento.</p>`;
+}
+
+function pintarDispersion(R, F) {
+  if (F.esp === '') return vacio('fig-disp', 'g-disp', 'Elige una especialidad o prueba para ver sus centros.');
+  if (!R.disp.length) return vacio('fig-disp', 'g-disp', 'Ningún centro con pacientes en este mes.');
+  lienzo('fig-disp', 'g-disp');
+  const col = [css('--teal'), css('--sand'), '#5a6fa8', css('--mut'), '#9aa'];
+  const grupos = [0, 1, 2, 3, 255].map((g, j) => ({label: g === 255 ? 'Sin grupo' : META.grupos[g], backgroundColor: col[j],
+    data: R.disp.filter(i => D.grupo[i] === g).map(i => ({x: D.pacientes[i], y: D.espera[i], c: META.centros[D.centro[i]], sel: String(D.centro[i]) === F.centro}))})).filter(d => d.data.length);
+  for (const d of grupos) { d.pointRadius = d.data.map(p => p.sel ? 8 : 4); d.pointBorderColor = d.data.map(p => p.sel ? css('--alert') : 'transparent'); d.pointBorderWidth = d.data.map(p => p.sel ? 3 : 0); }
+  const o = base(); o.interaction = {mode: 'nearest', intersect: true};
+  o.scales = {x: {type: 'logarithmic', title: {display: true, text: 'Pacientes pendientes (escala log.)', color: css('--mut')}, ticks: {color: css('--mut'), autoSkip: false, callback: v => [1, 2, 5].includes(v / 10 ** Math.floor(Math.log10(v) + 1e-9)) ? fmt.format(v) : ''}, grid: {color: css('--line')}},
+    y: {beginAtZero: true, title: {display: true, text: 'Espera media (días)', color: css('--mut')}, ticks: {color: css('--mut')}, grid: {color: css('--line')}}};
+  o.plugins.tooltip = {callbacks: {label: c => `${c.raw.c}: ${f0(c.raw.x)} pacientes, ${f1(c.raw.y)} días`}};
+  grafico('g-disp', {type: 'scatter', options: o, data: {datasets: grupos}});
+}
+
+function pintarTabla(R, F) {
+  const mes = F.hasta, cols = [['centro', 'Centro'], ['esp', 'Especialidad o prueba'], ['lista', 'Lista'], ['region', 'Región'], ['grupo', 'Grupo'],
+    ['pac', 'Pacientes', 1], ['espera', 'Espera (días)', 1], ['variacion', 'Subidas de los 3 últimos meses (%)', 1], ['racha', 'Meses en alerta', 1], ['pos', 'Posición en grupo (días)', 1]];
+  const filas = R.alertas.map(i => {
+    let racha = 0, j = i; while (j >= 0 && D.especialidad[j] === D.especialidad[i] && D.centro[j] === D.centro[i] && (D.marcas[j] & 2) && D.mes[i] - D.mes[j] === racha) { racha++; j--; }
+    const sub = [i - 2, i - 1, i].map(k => D.variacion_pct[k]);
+    return {i, centro: META.centros[D.centro[i]], esp: META.especialidades[D.especialidad[i]][0], lista: META.listas[D.lista[i]], region: META.regiones[D.region[i]],
+      grupo: D.grupo[i] < 4 ? META.grupos[D.grupo[i]] : '—', pac: D.pacientes[i], espera: D.espera[i], variacion: D.variacion_pct[i], sub, racha, pos: D.posicion[i]};
+  });
+  filas.sort((a, b) => { const x = a[orden.col], y = b[orden.col]; return (typeof x === 'string' ? x.localeCompare(y, 'es') : (isNaN(x) ? -1e9 : x) - (isNaN(y) ? -1e9 : y)) * orden.dir; });
+  $('t-tabla').textContent = `Señales de deterioro sostenido · ${META.meses[mes]} · ${fmt.format(filas.length)} series en alerta`;
+  $('tabla').tHead.innerHTML = '<tr>' + cols.map(([k, t, n]) => `<th data-k="${k}" class="${n ? 'num' : ''}">${t}${orden.col === k ? (orden.dir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('') + '</tr>';
+  $('tabla').tBodies[0].innerHTML = filas.length ? filas.slice(0, 300).map(r => `<tr data-e="${D.especialidad[r.i]}" data-c="${D.centro[r.i]}" data-l="${D.lista[r.i]}">
+    <td>${esc(r.centro)}</td><td>${esc(r.esp)}</td><td>${esc(r.lista)}</td><td>${esc(r.region)}</td><td><span class="chip">${esc(r.grupo)}</span></td>
+    <td class="num">${f0(r.pac)}</td><td class="num">${f1(r.espera)}</td><td class="num">${r.sub.map(v => '+' + f1(v)).join(' · ')}</td><td class="num">${r.racha}</td>
+    <td class="num">${isNaN(r.pos) ? '—' : (r.pos > 0 ? '+' : '') + f1(r.pos)}</td></tr>`).join('')
+    : `<tr><td colspan="${cols.length}" style="cursor:default;color:var(--mut)">Ninguna serie en alerta con estos filtros en ${META.meses[mes]}.</td></tr>`;
+}
+
+function render() {
+  const F = filtros();
+  if (F.desde > F.hasta) { $('f-desde').value = F.hasta; return render(); }
+  const R = agregar(F);
+  pintarKPIs(R, F); pintarGraficos(R, F); pintarRanking(R, F); pintarCalendario(R); pintarDispersion(R, F); pintarTabla(R, F);
+  const sel = [F.lista !== '' && META.listas[F.lista], F.region !== '' && META.regiones[F.region], F.esp !== '' && META.especialidades[F.esp][0], F.centro !== '' && META.centros[F.centro]].filter(Boolean);
+  $('t-evol').textContent = 'Pacientes pendientes y espera media ponderada · ' + (sel.length ? sel.join(' · ') : 'toda Cataluña');
+}
+
+function iniciar() {
+  const meses = META.meses.map((m, i) => [i, m + (META.no_publicados.includes(m) ? ' (no publicado)' : '')]);
+  opciones($('f-lista'), META.listas.map((l, i) => [i, l]), 'Todas');
+  opciones($('f-region'), META.regiones.map((r, i) => [i, r]), 'Todas');
+  opciones($('f-desde'), meses); opciones($('f-hasta'), meses);
+  $('f-desde').value = META.meses.length - 37; $('f-hasta').value = META.meses.length - 1;
+  actualizarOpciones();
+  for (const id of ['f-lista', 'f-region', 'f-esp', 'f-desde', 'f-hasta']) $(id).addEventListener('change', () => { actualizarOpciones(); render(); });
+  $('f-centro').addEventListener('change', render);
+  $('reiniciar').addEventListener('click', () => { for (const id of ['f-lista', 'f-region', 'f-esp', 'f-centro']) $(id).value = ''; $('f-desde').value = META.meses.length - 37; $('f-hasta').value = META.meses.length - 1; actualizarOpciones(); render(); });
+  $('tabla').tHead.addEventListener('click', e => { const k = e.target.closest('th')?.dataset.k; if (!k) return; orden = {col: k, dir: orden.col === k ? -orden.dir : -1}; render(); });
+  $('tabla').tBodies[0].addEventListener('click', e => { const tr = e.target.closest('tr[data-e]'); if (!tr) return;
+    $('f-lista').value = tr.dataset.l; $('f-region').value = ''; actualizarOpciones(); $('f-esp').value = tr.dataset.e; actualizarOpciones(); $('f-centro').value = tr.dataset.c; render(); window.scrollTo({top: 0, behavior: 'smooth'}); });
+  $('sub').textContent = `${fmt.format(META.filas)} filas de ${META.meses[0]} a ${META.meses.at(-1)} · ${Object.keys(META.especialidades).length} tipos de atención · ${Object.keys(META.centros).length} centros · 10 regiones`;
+  $('gen').textContent = `Generado el ${META.generado}.`;
+  $('cargando').remove(); render();
+}
+
+cargar().then(iniciar).catch(e => { $('cargando').textContent = 'No se han podido leer los datos: ' + e.message; });
+}
+</script>
+</body>
+</html>

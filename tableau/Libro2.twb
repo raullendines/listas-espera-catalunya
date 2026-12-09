@@ -1,0 +1,1417 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='3e33c49d0b88793e9d128fa6d20472ca67e6be29693935a1c25c7eeb5b28f272' _.fcp.WorkbookFingerprinting.true...creator-author-id='3e33c49d0b88793e9d128fa6d20472ca67e6be29693935a1c25c7eeb5b28f272' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='a1fe78780e9630d73141ef724b035613044f132ebd90248b93cae6d842acd6f4' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='a1fe78780e9630d73141ef724b035613044f132ebd90248b93cae6d842acd6f4' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource inline='true' name='dw_tfg_listas_espera' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='localhost' name='postgres.tfg_dw'>
+            <connection authentication='username' class='postgres' dbname='tfg_listas_espera' odbc-native-protocol='' one-time-sql='' port='5432' server='localhost' username='tfg_etl' />
+          </named-connection>
+        </named-connections>
+        <relation connection='postgres.tfg_dw' name='v_dashboard' table='[dw].[v_dashboard]' type='table' />
+        <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>month_id</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[month_id]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>month_id</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>list_code</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[list_code]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>list_code</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>list_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[list_name]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>list_name</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>specialty_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[specialty_id]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>specialty_id</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>specialty</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[specialty]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>specialty</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>guaranteed_deadline_days</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[guaranteed_deadline_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>guaranteed_deadline_days</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>center_id</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[center_id]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>center_id</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>center</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[center]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>center</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>current_region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[current_region]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>current_region</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>published_region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[published_region]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>published_region</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>grouping</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[grouping]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>grouping</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>patients</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[patients]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>patients</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_wait_days</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[avg_wait_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>avg_wait_days</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>8</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>wait_patient_days</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[wait_patient_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>wait_patient_days</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>14</precision>
+            <scale>2</scale>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>monthly_activity</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[monthly_activity]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>monthly_activity</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>cumulative_activity</remote-name>
+            <remote-type>3</remote-type>
+            <local-name>[cumulative_activity]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>cumulative_activity</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>10</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>activity_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[activity_label]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>activity_label</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_evaluable</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_evaluable]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>is_evaluable</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_alert</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_alert]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>is_alert</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>wait_change_days</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[wait_change_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>wait_change_days</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>wait_change_pct</remote-name>
+            <remote-type>131</remote-type>
+            <local-name>[wait_change_pct]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>wait_change_pct</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>source</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>source_file</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[source_file]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>source_file</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>volume_group_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[volume_group_name]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>volume_group_name</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <width>2147483647</width>
+            <contains-null>true</contains-null>
+            <cast-to-local-type>true</cast-to-local-type>
+            <collation flag='0' name='LEN_RUS' />
+            <attributes>
+              <attribute datatype='string' name='TypeIsVarchar'>&quot;true&quot;</attribute>
+            </attributes>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_patients_12m</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_patients_12m]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>median_patients_12m</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>group_median_wait_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[group_median_wait_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>group_median_wait_days</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>centers_in_group</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[centers_in_group]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>centers_in_group</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>19</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>position_vs_group_days</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[position_vs_group_days]</local-name>
+            <parent-name>[v_dashboard]</parent-name>
+            <remote-alias>position_vs_group_days</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>17</precision>
+            <contains-null>true</contains-null>
+            <object-id>[Migrated Data]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Espera media ponderada (días)' datatype='real' name='[Calc_Espera_ponderada]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM([wait_patient_days]) / SUM(IF NOT ISNULL([wait_patient_days]) THEN [patients] END)' />
+      </column>
+      <column caption='Estado de la serie' datatype='string' name='[Calc_Estado]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IIF([is_alert], &quot;En alerta&quot;, IIF([is_evaluable], &quot;Evaluable&quot;, &quot;No evaluable&quot;))' />
+      </column>
+      <column caption='% series en alerta' datatype='real' name='[Calc_Pct_alerta]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([is_alert], 1, 0)) / SUM(IIF([is_evaluable], 1, 0))' />
+      </column>
+      <column caption='Series en alerta' datatype='integer' name='[Calc_Series_alerta]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([is_alert], 1, 0))' />
+      </column>
+      <column caption='Series evaluables' datatype='integer' name='[Calc_Series_evaluables]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(IIF([is_evaluable], 1, 0))' />
+      </column>
+      <column caption='Es el último mes' datatype='boolean' name='[Calc_Ultimo_mes]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='[month_id] = {FIXED : MAX([month_id])}' />
+      </column>
+      <column caption='Datos migrados' datatype='table' name='[__tableau_internal_object_id__].[Migrated Data]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' authentication='auth-none' author-locale='es_ES' class='hyper' dbname='../data/tableau_datos/dw_tfg_listas_espera.hyper' default-settings='yes' schema='Extract' sslmode='' tablename='Extract' update-time='12/09/2026 04:02:26 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <refresh>
+            <refresh-event add-from-file-path='dw_tfg_listas_espera' increment-value='%null%' refresh-type='create' rows-inserted='481482' timestamp-start='2026-12-09 16:02:10.288' />
+          </refresh>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>month_id</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[month_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>month_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>v_dashboard</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>111</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>list_code</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[list_code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>list_code</remote-alias>
+              <ordinal>1</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>list_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[list_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>list_name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>specialty_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[specialty_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>specialty_id</remote-alias>
+              <ordinal>3</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>124</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>specialty</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[specialty]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>specialty</remote-alias>
+              <ordinal>4</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>124</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>guaranteed_deadline_days</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[guaranteed_deadline_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>guaranteed_deadline_days</remote-alias>
+              <ordinal>5</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>center_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[center_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>center_id</remote-alias>
+              <ordinal>6</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>114</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>center</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[center]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>center</remote-alias>
+              <ordinal>7</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>114</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>current_region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[current_region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>current_region</remote-alias>
+              <ordinal>8</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>published_region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[published_region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>published_region</remote-alias>
+              <ordinal>9</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>grouping</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[grouping]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>grouping</remote-alias>
+              <ordinal>10</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>patients</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[patients]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>patients</remote-alias>
+              <ordinal>11</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4524</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_wait_days</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_wait_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_wait_days</remote-alias>
+              <ordinal>12</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1420</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>wait_patient_days</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[wait_patient_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>wait_patient_days</remote-alias>
+              <ordinal>13</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39856</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>monthly_activity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[monthly_activity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>monthly_activity</remote-alias>
+              <ordinal>14</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2683</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>cumulative_activity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[cumulative_activity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>cumulative_activity</remote-alias>
+              <ordinal>15</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6885</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>activity_label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[activity_label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>activity_label</remote-alias>
+              <ordinal>16</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_evaluable</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_evaluable]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_evaluable</remote-alias>
+              <ordinal>17</ordinal>
+              <family>v_dashboard</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_alert</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_alert]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_alert</remote-alias>
+              <ordinal>18</ordinal>
+              <family>v_dashboard</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>wait_change_days</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[wait_change_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>wait_change_days</remote-alias>
+              <ordinal>19</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>431</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>wait_change_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[wait_change_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>wait_change_pct</remote-alias>
+              <ordinal>20</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>24983</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>source</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[source]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>source</remote-alias>
+              <ordinal>21</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>source_file</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[source_file]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>source_file</remote-alias>
+              <ordinal>22</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>980</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>volume_group_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[volume_group_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>volume_group_name</remote-alias>
+              <ordinal>23</ordinal>
+              <family>v_dashboard</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_patients_12m</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_patients_12m]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_patients_12m</remote-alias>
+              <ordinal>24</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4781</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>group_median_wait_days</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[group_median_wait_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>group_median_wait_days</remote-alias>
+              <ordinal>25</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1438</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>centers_in_group</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[centers_in_group]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>centers_in_group</remote-alias>
+              <ordinal>26</ordinal>
+              <family>v_dashboard</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>position_vs_group_days</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[position_vs_group_days]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>position_vs_group_days</remote-alias>
+              <ordinal>27</ordinal>
+              <family>v_dashboard</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2546</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Migrated Data]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;España&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Datos migrados' id='Migrated Data'>
+            <properties context=''>
+              <relation connection='postgres.tfg_dw' name='v_dashboard' table='[dw].[v_dashboard]' type='table' />
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Hoja 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>1. Evolución</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource name='dw_tfg_listas_espera' />
+          </datasources>
+          <datasource-dependencies datasource='dw_tfg_listas_espera'>
+            <column caption='Espera media ponderada (días)' datatype='real' name='[Calc_Espera_ponderada]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM([wait_patient_days]) / SUM(IF NOT ISNULL([wait_patient_days]) THEN [patients] END)' />
+            </column>
+            <column datatype='date' name='[month_id]' role='dimension' type='ordinal' />
+            <column datatype='integer' name='[patients]' role='measure' type='quantitative' />
+            <column-instance column='[patients]' derivation='Sum' name='[sum:patients:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[month_id]' derivation='Month-Trunc' name='[tmn:month_id:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calc_Espera_ponderada]' derivation='User' name='[usr:Calc_Espera_ponderada:qk]' pivot='key' type='quantitative' />
+            <column datatype='real' name='[wait_patient_days]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[dw_tfg_listas_espera].[sum:patients:qk]' included-values='in-range' />
+          <slices>
+            <column>[dw_tfg_listas_espera].[sum:patients:qk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[dw_tfg_listas_espera].[usr:Calc_Espera_ponderada:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[dw_tfg_listas_espera].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[dw_tfg_listas_espera].[sum:patients:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <mark-sizing custom-mark-size-in-axis-units='1.0' mark-alignment='mark-alignment-left' mark-sizing-setting='marks-scaling-on' use-custom-mark-size='false' />
+            <encodings>
+              <color column='[dw_tfg_listas_espera].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[dw_tfg_listas_espera].[usr:Calc_Espera_ponderada:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[dw_tfg_listas_espera].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([dw_tfg_listas_espera].[sum:patients:qk] + [dw_tfg_listas_espera].[usr:Calc_Espera_ponderada:qk])</rows>
+        <cols>[dw_tfg_listas_espera].[tmn:month_id:qk]</cols>
+      </table>
+      <simple-id uuid='{F4333002-BD81-448E-BDF6-242C7C6B4C1D}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Hoja 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card param='[dw_tfg_listas_espera].[sum:patients:qk]' show-domain='false' show-null-ctrls='false' type='filter' />
+            <card pane-specification-id='1' param='[dw_tfg_listas_espera].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[dw_tfg_listas_espera].[yr:month_id:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F56DF303-F679-46A1-B7CF-CFE219625288}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Hoja 1' width='384'>
+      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
+      v79/w93J4P8AX8mMYWxTAkYAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>

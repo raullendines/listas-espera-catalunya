@@ -1,0 +1,74 @@
+# Dashboard en Tableau: guía de construcción
+
+Reproduce en Tableau Desktop (Free Edition 2026.3) el prototipo `code/dashboard/prototipo_dashboard.html`. Los dos leen la misma vista, `dw.v_dashboard`, así que las cifras deben coincidir. Si no coinciden, el error está en Tableau.
+
+## 0. Antes de empezar
+
+1. PostgreSQL debe estar en marcha. Abre Postgres.app o comprueba en una terminal:
+   `/Applications/Postgres.app/Contents/Versions/17/bin/pg_isready -h localhost`
+2. Abre `code/tableau/dw_tfg_listas_espera.tds` con doble clic. Tableau pide la contraseña de `tfg_etl`, que está en `code/.env` (`PGPASSWORD`).
+3. La fuente ya trae la vista `v_dashboard` y seis campos calculados: espera ponderada, series evaluables, series en alerta, % series en alerta, estado de la serie y último mes.
+4. En la pestaña Fuente de datos cambia la conexión a **Extracción** (arriba a la derecha). Cada consulta directa a la vista tarda unos 3 s. La extracción guarda una copia local de las 481.482 filas y se rehace con Datos > Actualizar.
+
+Qué representa cada fila: un tipo de atención (`specialty`) en un centro (`center`) y un mes (`month_id`). Es el grano de la tabla de hechos.
+
+## 1. Reglas que no se pueden saltar
+
+- `patients` es un recuento a fin de mes. Se suma entre centros o tipos de un mismo mes, **nunca entre meses**. En una hoja con varios meses, `month_id` tiene que estar en filas, columnas o filtro.
+- La espera **no se promedia**. Usa siempre `Espera media ponderada (días)`, que divide la suma de días-paciente entre la suma de pacientes (RF07).
+- En 2019-06 y 2023-12 falta consultas externas, y en 2025-08 y 2025-09 falta pruebas diagnósticas (comprobado en `dw.v_dashboard` el 09/12/2026). Con «todas las listas» esos meses bajan de golpe. Anótalo en el gráfico o filtra por lista. El prototipo los deja en blanco.
+- 2018-05 no se publicó.
+
+## 2. Hojas
+
+Pon `month_id` como **Mes continuo** (clic derecho > Mes, la opción con año) en las hojas de evolución.
+
+| Hoja | Columnas | Filas | Marcas y detalle |
+|---|---|---|---|
+| 1. Evolución | `month_id` (mes) | `SUM(patients)` y `Espera media ponderada` | Eje doble: barras para pacientes, línea para espera. Clic derecho en el eje derecho > No sincronizar |
+| 2. Alertas | `month_id` (mes) | `% series en alerta` | Línea. Formato porcentaje con un decimal. Añade `Series evaluables` a la descripción emergente |
+| 3. Actividad | `month_id` (mes) | `SUM(monthly_activity)` | Barras |
+| 4. Posición en grupo | `position_vs_group_days` | `center` | Barras horizontales. Color: `volume_group_name`. Filtro `Es el último mes` = Verdadero. Ordena por la posición |
+| 5. Señales | — | `center`, `specialty`, `list_name`, `published_region`, `volume_group_name` | Tabla de texto con `patients`, `avg_wait_days`, `wait_change_pct` y `position_vs_group_days`. Filtros: `is_alert` = Verdadero y `Es el último mes` = Verdadero |
+| 6. KPIs | — | — | Seis hojas pequeñas de texto, una por KPI, con filtro `Es el último mes` = Verdadero |
+
+| 7. Dónde se espera más | `Espera media ponderada` | `specialty` (o `center` si hay una especialidad elegida) | Barras horizontales ordenadas de mayor a menor. Filtro `Es el último mes`. Filtro sobre `SUM(patients)` ≥ 20. Para el top 15, filtro `specialty` > Superior > Por campo, 15 por `Espera media ponderada` |
+| 8. Calendario de alertas | `MONTH(month_id)` (discreto) | `YEAR(month_id)` (discreto) | Tabla de resaltado: marca Cuadrado, color y texto `% series en alerta`. Paleta roja secuencial con el final fijado en 0,12 |
+| 9. Volumen y espera | `SUM(patients)` | `Espera media ponderada` | Dispersión: `center` en detalle, color `volume_group_name`. Eje X logarítmico (Editar eje > Logarítmica). Filtro `Es el último mes` |
+
+KPI adicional cuando se elige un centro: la especialidad o prueba con más espera. Es la primera barra de la hoja 7. En una hoja de texto se obtiene con `specialty` en texto, orden descendente por `Espera media ponderada` y filtro superior 1.
+
+Los seis KPIs (apartado 5.4 de la PEC2):
+
+1. Pacientes pendientes: `SUM(patients)`.
+2. Espera media ponderada: el campo calculado.
+3. Actividad mensual: `SUM(monthly_activity)`.
+4. Variación mensual de la espera: `MEDIAN(wait_change_pct)` sobre las filas evaluables. Para una sola serie es su valor.
+5. % series en alerta: el campo calculado.
+6. Posición en su grupo: `position_vs_group_days` de la serie elegida. Sin serie elegida, `MEDIAN(position_vs_group_days)` con el filtro `is_alert` = Verdadero.
+
+## 3. Dashboard
+
+1. Nuevo dashboard, tamaño **Automático**.
+2. Arriba, los KPIs en una fila horizontal. Debajo, Evolución a todo el ancho. Luego, por parejas: Dónde se espera más y Calendario, Alertas y Actividad, Posición en grupo y Volumen y espera. Al final, la tabla de Señales.
+3. Filtros: `list_name`, `published_region`, `specialty`, `center` y un rango de `month_id`. En cada filtro, menú > Aplicar a hojas de cálculo > **Todas las que usan esta fuente de datos**. En `specialty` y `center` marca **Solo valores relevantes**.
+4. Acción de filtro: Dashboard > Acciones > Añadir acción > Filtrar. Origen: Señales, al seleccionar. Destino: las demás hojas, con los campos `specialty` y `center`. Equivale a pulsar una fila en el prototipo.
+5. Añade un objeto Texto con la nota metodológica del prototipo. La primera frase es obligatoria: **las señales son propuestas de revisión, no recomendaciones clínicas** (RF10).
+
+## 4. Comprobación
+
+Con los filtros vacíos y el último mes, 2026-09, deben salir estas cifras (comprobadas en SQL el 06/12/2026):
+
+| Cifra | Valor |
+|---|---|
+| Pacientes pendientes | 898.315 |
+| Espera media ponderada | 124,6 días |
+| Series evaluables | 2.644 |
+| Series en alerta | 68 (2,6 %) |
+| Mediana de la variación evaluable | 0,0 % |
+| Mediana de la posición de las series en alerta | +19 días |
+| Pico de alertas | 2020-05, 41,7 % (1.038 de 2.487) |
+
+## 5. Limitaciones de la Free Edition
+
+Según la [comparativa oficial de ediciones](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm), la Free Edition conecta con PostgreSQL, pero no publica en Tableau Public, Cloud ni Server, y no permite compartir libros empaquetados. Para la memoria y el vídeo bastan las capturas y la grabación de pantalla. Si hay que entregar el libro al tutor, conviene la licencia académica de Tableau [VERIFICAR condiciones].

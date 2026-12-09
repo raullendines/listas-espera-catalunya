@@ -1,0 +1,6 @@
+* text=auto
+data/raw_descargas/** -text
+data/manifiesto/*.csv -text
+data/procesados*/**/*.csv -text
+*.gz binary
+*.hyper binary

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<!-- Fuente de datos de Tableau Desktop sobre la vista dw.v_dashboard (code/sql/04_vistas_kpi.sql).
+     Sin contraseña: Tableau la pide al abrir. Los campos calculados reproducen los KPIs del apartado 5.4. -->
+<datasource formatted-name='dw.v_dashboard (tfg_listas_espera)' inline='true' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <connection class='federated'>
+    <named-connections>
+      <named-connection caption='localhost' name='postgres.tfg_dw'>
+        <connection authentication='username' class='postgres' dbname='tfg_listas_espera' odbc-native-protocol='' one-time-sql='' port='5432' server='localhost' sslmode='' username='tfg_etl' />
+      </named-connection>
+    </named-connections>
+    <relation connection='postgres.tfg_dw' name='v_dashboard' table='[dw].[v_dashboard]' type='table' />
+  </connection>
+  <column caption='Espera media ponderada (días)' datatype='real' name='[Calc_Espera_ponderada]' role='measure' type='quantitative'>
+    <calculation class='tableau' formula='SUM([wait_patient_days]) / SUM(IF NOT ISNULL([wait_patient_days]) THEN [patients] END)' />
+  </column>
+  <column caption='Series evaluables' datatype='integer' name='[Calc_Series_evaluables]' role='measure' type='quantitative'>
+    <calculation class='tableau' formula='SUM(IIF([is_evaluable], 1, 0))' />
+  </column>
+  <column caption='Series en alerta' datatype='integer' name='[Calc_Series_alerta]' role='measure' type='quantitative'>
+    <calculation class='tableau' formula='SUM(IIF([is_alert], 1, 0))' />
+  </column>
+  <column caption='% series en alerta' datatype='real' name='[Calc_Pct_alerta]' role='measure' type='quantitative'>
+    <calculation class='tableau' formula='SUM(IIF([is_alert], 1, 0)) / SUM(IIF([is_evaluable], 1, 0))' />
+  </column>
+  <column caption='Estado de la serie' datatype='string' name='[Calc_Estado]' role='dimension' type='nominal'>
+    <calculation class='tableau' formula='IIF([is_alert], "En alerta", IIF([is_evaluable], "Evaluable", "No evaluable"))' />
+  </column>
+  <column caption='Es el último mes' datatype='boolean' name='[Calc_Ultimo_mes]' role='dimension' type='nominal'>
+    <calculation class='tableau' formula='[month_id] = {FIXED : MAX([month_id])}' />
+  </column>
+</datasource>

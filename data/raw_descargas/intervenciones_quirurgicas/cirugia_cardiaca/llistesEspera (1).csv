@@ -1,0 +1,23 @@
+Grup d'intervenció: Cirurgia cardíaca;;;;;;;
+Tipus d'intervenció: Tots els tipus d'intervenció;;;;;;;
+Mes: Gener 2026;;;;;;;
+Regió Sanitària: Tot Catalunya;;;;;;;
+Centre Sanitari: Tots els centres sanitaris;;;;;;;
+Tipus d'intervenció;Regió Sanitària;Centre Sanitàri;Pacients en llista d'espera;% Homes;% Dones;Pacients intervinguts des de gener;Dies d'espera dels pacients pendents d%u2019intervenció (temps mitjà)
+Cirurgia valvular oberta;Girona;Hospital U de Girona Doctor Josep Trueta;18;72,2 ;27,8 ;7;37;
+Cirurgia valvular oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;30;66,7 ;33,3 ;22;36;
+Cirurgia valvular oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;24;66,7 ;33,3 ;26;35;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;35;65,7 ;34,3 ;17;46;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;30;60,0 ;40,0 ;13;31;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;20;65,0 ;35,0 ;24;29;
+Cirurgia valvular oberta;TOT CATALUNYA;;157;65,6 ;34,4 ;109;36;
+Cirurgia coronària oberta;Girona;Hospital U de Girona Doctor Josep Trueta;10;90,0 ;10,0 ;3;30;
+Cirurgia coronària oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;14;92,9 ;7,1 ;13;34;
+Cirurgia coronària oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;13;84,6 ;15,4 ;8;22;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;11;81,8 ;18,2 ;9;29;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;8;87,5 ;12,5 ;9;6;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;4;75,0 ;25,0 ;11;3;
+Cirurgia coronària oberta;TOT CATALUNYA;;60;86,7 ;13,3 ;53;24;
+;;Total cardíaca;217;71,4 ;28,6 ;162;33;
+;;;;;;;
+Podeu consultar si s%u2019ha produït alguna incidència amb el tractament de la informació a l%u2019apartat de qualitat.;;;;;;;

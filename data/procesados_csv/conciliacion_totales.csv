@@ -1,0 +1,1333 @@
+ruta_relativa;Tipus d'intervenció;Pacients en llista d'espera_calculado;actividad_acumulada_calculado;Pacients en llista d'espera_publicado;actividad_acumulada_publicado;_merge;diferencia_pacientes;diferencia_actividad
+consultas_externas/llistesEspera (1).csv;Al·lèrgia;15284;2737;15284;2737;both;0;0
+consultas_externas/llistesEspera (1).csv;Cardiologia;10211;4479;10211;4479;both;0;0
+consultas_externas/llistesEspera (1).csv;Cirurgia General;28067;9657;28067;9657;both;0;0
+consultas_externas/llistesEspera (1).csv;Dermatologia;29353;10662;29353;10662;both;0;0
+consultas_externas/llistesEspera (1).csv;Digestiu;14400;4297;14400;4297;both;0;0
+consultas_externas/llistesEspera (1).csv;Ginecologia;9410;3860;9410;3860;both;0;0
+consultas_externas/llistesEspera (1).csv;Neurologia;20567;5713;20567;5713;both;0;0
+consultas_externas/llistesEspera (1).csv;Oftalmologia;66869;17497;66869;17497;both;0;0
+consultas_externas/llistesEspera (1).csv;Otorrinolaringologia;58458;10344;58458;10344;both;0;0
+consultas_externas/llistesEspera (1).csv;Resta especialitats;151156;49842;151156;49842;both;0;0
+consultas_externas/llistesEspera (1).csv;Traumatologia;94728;17978;94728;17978;both;0;0
+consultas_externas/llistesEspera (1).csv;Urologia;21295;5750;21295;5750;both;0;0
+consultas_externas/llistesEspera (10).csv;Al·lèrgia;15824;31021;15824;31021;both;0;0
+consultas_externas/llistesEspera (10).csv;Cardiologia;10165;43546;10165;43546;both;0;0
+consultas_externas/llistesEspera (10).csv;Cirurgia General;28577;106379;28577;106379;both;0;0
+consultas_externas/llistesEspera (10).csv;Dermatologia;31263;130534;31263;130534;both;0;0
+consultas_externas/llistesEspera (10).csv;Digestiu;14383;52825;14383;52825;both;0;0
+consultas_externas/llistesEspera (10).csv;Ginecologia;9622;47882;9622;47882;both;0;0
+consultas_externas/llistesEspera (10).csv;Neurologia;21804;60745;21804;60745;both;0;0
+consultas_externas/llistesEspera (10).csv;Oftalmologia;69002;195581;69002;195581;both;0;0
+consultas_externas/llistesEspera (10).csv;Otorrinolaringologia;58871;116664;58871;116664;both;0;0
+consultas_externas/llistesEspera (10).csv;Resta especialitats;154956;583583;154956;583583;both;0;0
+consultas_externas/llistesEspera (10).csv;Traumatologia;95127;220948;95127;220948;both;0;0
+consultas_externas/llistesEspera (10).csv;Urologia;23149;61696;23149;61696;both;0;0
+consultas_externas/llistesEspera (11).csv;Al·lèrgia;15523;34547;15523;34547;both;0;0
+consultas_externas/llistesEspera (11).csv;Cardiologia;10056;48637;10056;48637;both;0;0
+consultas_externas/llistesEspera (11).csv;Cirurgia General;28034;118033;28034;118033;both;0;0
+consultas_externas/llistesEspera (11).csv;Dermatologia;31005;144539;31005;144539;both;0;0
+consultas_externas/llistesEspera (11).csv;Digestiu;13943;58863;13943;58863;both;0;0
+consultas_externas/llistesEspera (11).csv;Ginecologia;9344;52561;9344;52561;both;0;0
+consultas_externas/llistesEspera (11).csv;Neurologia;21191;67263;21191;67263;both;0;0
+consultas_externas/llistesEspera (11).csv;Oftalmologia;67036;216733;67036;216733;both;0;0
+consultas_externas/llistesEspera (11).csv;Otorrinolaringologia;57673;129409;57673;129409;both;0;0
+consultas_externas/llistesEspera (11).csv;Resta especialitats;149000;644715;149000;644715;both;0;0
+consultas_externas/llistesEspera (11).csv;Traumatologia;93680;243028;93680;243028;both;0;0
+consultas_externas/llistesEspera (11).csv;Urologia;21757;69415;21757;69415;both;0;0
+consultas_externas/llistesEspera (12).csv;Al·lèrgia;15006;37368;15006;37368;both;0;0
+consultas_externas/llistesEspera (12).csv;Cardiologia;10358;52322;10358;52322;both;0;0
+consultas_externas/llistesEspera (12).csv;Cirurgia General;27708;126926;27708;126926;both;0;0
+consultas_externas/llistesEspera (12).csv;Dermatologia;29262;154680;29262;154680;both;0;0
+consultas_externas/llistesEspera (12).csv;Digestiu;14024;62965;14024;62965;both;0;0
+consultas_externas/llistesEspera (12).csv;Ginecologia;9302;56288;9302;56288;both;0;0
+consultas_externas/llistesEspera (12).csv;Neurologia;20699;72421;20699;72421;both;0;0
+consultas_externas/llistesEspera (12).csv;Oftalmologia;64368;232637;64368;232637;both;0;0
+consultas_externas/llistesEspera (12).csv;Otorrinolaringologia;56670;139026;56670;139026;both;0;0
+consultas_externas/llistesEspera (12).csv;Resta especialitats;147775;693396;147775;693396;both;0;0
+consultas_externas/llistesEspera (12).csv;Traumatologia;93072;260608;93072;260608;both;0;0
+consultas_externas/llistesEspera (12).csv;Urologia;21358;75103;21358;75103;both;0;0
+consultas_externas/llistesEspera (2).csv;Al·lèrgia;15236;5828;15236;5828;both;0;0
+consultas_externas/llistesEspera (2).csv;Cardiologia;10224;9275;10224;9275;both;0;0
+consultas_externas/llistesEspera (2).csv;Cirurgia General;28263;20508;28263;20508;both;0;0
+consultas_externas/llistesEspera (2).csv;Dermatologia;28607;23619;28607;23619;both;0;0
+consultas_externas/llistesEspera (2).csv;Digestiu;14394;9456;14394;9456;both;0;0
+consultas_externas/llistesEspera (2).csv;Ginecologia;9716;8377;9716;8377;both;0;0
+consultas_externas/llistesEspera (2).csv;Neurologia;20213;12333;20213;12333;both;0;0
+consultas_externas/llistesEspera (2).csv;Oftalmologia;68725;37976;68725;37976;both;0;0
+consultas_externas/llistesEspera (2).csv;Otorrinolaringologia;61168;22142;61168;22142;both;0;0
+consultas_externas/llistesEspera (2).csv;Resta especialitats;153710;108907;153710;108907;both;0;0
+consultas_externas/llistesEspera (2).csv;Traumatologia;96886;38045;96886;38045;both;0;0
+consultas_externas/llistesEspera (2).csv;Urologia;21518;12049;21518;12049;both;0;0
+consultas_externas/llistesEspera (3).csv;Al·lèrgia;15623;9484;15623;9484;both;0;0
+consultas_externas/llistesEspera (3).csv;Cardiologia;10170;14589;10170;14589;both;0;0
+consultas_externas/llistesEspera (3).csv;Cirurgia General;27776;32799;27776;32799;both;0;0
+consultas_externas/llistesEspera (3).csv;Dermatologia;27709;38175;27709;38175;both;0;0
+consultas_externas/llistesEspera (3).csv;Digestiu;14171;15131;14171;15131;both;0;0
+consultas_externas/llistesEspera (3).csv;Ginecologia;9708;13349;9708;13349;both;0;0
+consultas_externas/llistesEspera (3).csv;Neurologia;19695;19472;19695;19472;both;0;0
+consultas_externas/llistesEspera (3).csv;Oftalmologia;68611;61126;68611;61126;both;0;0
+consultas_externas/llistesEspera (3).csv;Otorrinolaringologia;60909;35631;60909;35631;both;0;0
+consultas_externas/llistesEspera (3).csv;Resta especialitats;154982;174209;154982;174209;both;0;0
+consultas_externas/llistesEspera (3).csv;Traumatologia;95820;61049;95820;61049;both;0;0
+consultas_externas/llistesEspera (3).csv;Urologia;21858;18988;21858;18988;both;0;0
+consultas_externas/llistesEspera (4).csv;Al·lèrgia;16346;12738;16346;12738;both;0;0
+consultas_externas/llistesEspera (4).csv;Cardiologia;9912;19173;9912;19173;both;0;0
+consultas_externas/llistesEspera (4).csv;Cirurgia General;27281;43942;27281;43942;both;0;0
+consultas_externas/llistesEspera (4).csv;Dermatologia;27253;50392;27253;50392;both;0;0
+consultas_externas/llistesEspera (4).csv;Digestiu;13457;20536;13457;20536;both;0;0
+consultas_externas/llistesEspera (4).csv;Ginecologia;9476;17864;9476;17864;both;0;0
+consultas_externas/llistesEspera (4).csv;Neurologia;19549;26348;19549;26348;both;0;0
+consultas_externas/llistesEspera (4).csv;Oftalmologia;70154;80736;70154;80736;both;0;0
+consultas_externas/llistesEspera (4).csv;Otorrinolaringologia;61771;47512;61771;47512;both;0;0
+consultas_externas/llistesEspera (4).csv;Resta especialitats;156475;232309;156475;232309;both;0;0
+consultas_externas/llistesEspera (4).csv;Traumatologia;96242;82194;96242;82194;both;0;0
+consultas_externas/llistesEspera (4).csv;Urologia;21973;25320;21973;25320;both;0;0
+consultas_externas/llistesEspera (5).csv;Al·lèrgia;16271;15715;16271;15715;both;0;0
+consultas_externas/llistesEspera (5).csv;Cardiologia;9268;23536;9268;23536;both;0;0
+consultas_externas/llistesEspera (5).csv;Cirurgia General;27306;54321;27306;54321;both;0;0
+consultas_externas/llistesEspera (5).csv;Dermatologia;27791;60316;27791;60316;both;0;0
+consultas_externas/llistesEspera (5).csv;Digestiu;13531;25166;13531;25166;both;0;0
+consultas_externas/llistesEspera (5).csv;Ginecologia;9714;22085;9714;22085;both;0;0
+consultas_externas/llistesEspera (5).csv;Neurologia;19696;31709;19696;31709;both;0;0
+consultas_externas/llistesEspera (5).csv;Oftalmologia;69982;100245;69982;100245;both;0;0
+consultas_externas/llistesEspera (5).csv;Otorrinolaringologia;62248;59150;62248;59150;both;0;0
+consultas_externas/llistesEspera (5).csv;Resta especialitats;157760;287366;157760;287366;both;0;0
+consultas_externas/llistesEspera (5).csv;Traumatologia;96673;100993;96673;100993;both;0;0
+consultas_externas/llistesEspera (5).csv;Urologia;21580;31334;21580;31334;both;0;0
+consultas_externas/llistesEspera (6).csv;Al·lèrgia;16780;18787;16780;18787;both;0;0
+consultas_externas/llistesEspera (6).csv;Cardiologia;9110;27879;9110;27879;both;0;0
+consultas_externas/llistesEspera (6).csv;Cirurgia General;26649;65466;26649;65466;both;0;0
+consultas_externas/llistesEspera (6).csv;Dermatologia;27155;71534;27155;71534;both;0;0
+consultas_externas/llistesEspera (6).csv;Digestiu;13044;30384;13044;30384;both;0;0
+consultas_externas/llistesEspera (6).csv;Ginecologia;9479;26411;9479;26411;both;0;0
+consultas_externas/llistesEspera (6).csv;Neurologia;19126;37789;19126;37789;both;0;0
+consultas_externas/llistesEspera (6).csv;Oftalmologia;67988;120103;67988;120103;both;0;0
+consultas_externas/llistesEspera (6).csv;Otorrinolaringologia;61102;71956;61102;71956;both;0;0
+consultas_externas/llistesEspera (6).csv;Resta especialitats;155173;346753;155173;346753;both;0;0
+consultas_externas/llistesEspera (6).csv;Traumatologia;95737;122364;95737;122364;both;0;0
+consultas_externas/llistesEspera (6).csv;Urologia;21330;37475;21330;37475;both;0;0
+consultas_externas/llistesEspera (7).csv;Al·lèrgia;16292;22017;16292;22017;both;0;0
+consultas_externas/llistesEspera (7).csv;Cardiologia;8690;32279;8690;32279;both;0;0
+consultas_externas/llistesEspera (7).csv;Cirurgia General;26709;76413;26709;76413;both;0;0
+consultas_externas/llistesEspera (7).csv;Dermatologia;26718;83554;26718;83554;both;0;0
+consultas_externas/llistesEspera (7).csv;Digestiu;12864;35443;12864;35443;both;0;0
+consultas_externas/llistesEspera (7).csv;Ginecologia;9357;30905;9357;30905;both;0;0
+consultas_externas/llistesEspera (7).csv;Neurologia;19101;43233;19101;43233;both;0;0
+consultas_externas/llistesEspera (7).csv;Oftalmologia;63478;141950;63478;141950;both;0;0
+consultas_externas/llistesEspera (7).csv;Otorrinolaringologia;57463;85564;57463;85564;both;0;0
+consultas_externas/llistesEspera (7).csv;Resta especialitats;153260;408688;153260;408688;both;0;0
+consultas_externas/llistesEspera (7).csv;Traumatologia;93134;144751;93134;144751;both;0;0
+consultas_externas/llistesEspera (7).csv;Urologia;20825;44000;20825;44000;both;0;0
+consultas_externas/llistesEspera (8).csv;Al·lèrgia;15844;24069;15844;24069;both;0;0
+consultas_externas/llistesEspera (8).csv;Cardiologia;8721;34789;8721;34789;both;0;0
+consultas_externas/llistesEspera (8).csv;Cirurgia General;25695;84158;25695;84158;both;0;0
+consultas_externas/llistesEspera (8).csv;Dermatologia;25791;91632;25791;91632;both;0;0
+consultas_externas/llistesEspera (8).csv;Digestiu;12783;38848;12783;38848;both;0;0
+consultas_externas/llistesEspera (8).csv;Ginecologia;8982;34367;8982;34367;both;0;0
+consultas_externas/llistesEspera (8).csv;Neurologia;19547;46499;19547;46499;both;0;0
+consultas_externas/llistesEspera (8).csv;Oftalmologia;60426;155757;60426;155757;both;0;0
+consultas_externas/llistesEspera (8).csv;Otorrinolaringologia;54594;96081;54594;96081;both;0;0
+consultas_externas/llistesEspera (8).csv;Resta especialitats;147433;449705;147433;449705;both;0;0
+consultas_externas/llistesEspera (8).csv;Traumatologia;89953;161927;89953;161927;both;0;0
+consultas_externas/llistesEspera (8).csv;Urologia;19691;48770;19691;48770;both;0;0
+consultas_externas/llistesEspera (9).csv;Al·lèrgia;15628;26884;15628;26884;both;0;0
+consultas_externas/llistesEspera (9).csv;Cardiologia;8767;38653;8767;38653;both;0;0
+consultas_externas/llistesEspera (9).csv;Cirurgia General;26415;94218;26415;94218;both;0;0
+consultas_externas/llistesEspera (9).csv;Dermatologia;26686;101787;26686;101787;both;0;0
+consultas_externas/llistesEspera (9).csv;Digestiu;12794;43289;12794;43289;both;0;0
+consultas_externas/llistesEspera (9).csv;Ginecologia;8724;38520;8724;38520;both;0;0
+consultas_externas/llistesEspera (9).csv;Neurologia;19510;51879;19510;51879;both;0;0
+consultas_externas/llistesEspera (9).csv;Oftalmologia;59996;175100;59996;175100;both;0;0
+consultas_externas/llistesEspera (9).csv;Otorrinolaringologia;52491;108338;52491;108338;both;0;0
+consultas_externas/llistesEspera (9).csv;Resta especialitats;144934;506180;144934;506180;both;0;0
+consultas_externas/llistesEspera (9).csv;Traumatologia;87677;184532;87677;184532;both;0;0
+consultas_externas/llistesEspera (9).csv;Urologia;19236;54599;19236;54599;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (1).csv;Cirurgia coronària oberta;60;53;60;53;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (1).csv;Cirurgia valvular oberta;157;109;157;109;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (10).csv;Cirurgia coronària oberta;44;669;44;669;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (10).csv;Cirurgia valvular oberta;168;1152;168;1152;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (11).csv;Cirurgia coronària oberta;52;726;52;726;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (11).csv;Cirurgia valvular oberta;161;1278;161;1278;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (12).csv;Cirurgia coronària oberta;48;785;48;785;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (12).csv;Cirurgia valvular oberta;175;1358;175;1358;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (2).csv;Cirurgia coronària oberta;57;119;57;119;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (2).csv;Cirurgia valvular oberta;185;226;185;226;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (3).csv;Cirurgia coronària oberta;49;193;49;193;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (3).csv;Cirurgia valvular oberta;202;358;202;358;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (4).csv;Cirurgia coronària oberta;55;252;55;252;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (4).csv;Cirurgia valvular oberta;179;478;179;478;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (5).csv;Cirurgia coronària oberta;72;310;72;310;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (5).csv;Cirurgia valvular oberta;179;589;179;589;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (6).csv;Cirurgia coronària oberta;58;382;58;382;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (6).csv;Cirurgia valvular oberta;161;703;161;703;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (7).csv;Cirurgia coronària oberta;60;454;60;454;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (7).csv;Cirurgia valvular oberta;183;797;183;797;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (8).csv;Cirurgia coronària oberta;55;492;55;492;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (8).csv;Cirurgia valvular oberta;142;849;142;849;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (9).csv;Cirurgia coronària oberta;67;545;67;545;both;0;0
+intervenciones_quirurgicas/cirugia_cardiaca/llistesEspera (9).csv;Cirurgia valvular oberta;169;951;169;951;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (1).csv;Intervenció de cataracta;23839;5051;23839;5051;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (1).csv;Pròtesi de genoll;5771;721;5771;721;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (1).csv;Pròtesi de maluc;3040;438;3040;438;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (1).csv;Reconstr. mamàries diferides primàries;99;9;99;9;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (10).csv;Intervenció de cataracta;24912;56837;24912;56837;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (10).csv;Pròtesi de genoll;5893;8673;5893;8673;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (10).csv;Pròtesi de maluc;2918;4970;2918;4970;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (10).csv;Reconstr. mamàries diferides primàries;126;165;126;165;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (11).csv;Intervenció de cataracta;23708;63737;23708;63737;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (11).csv;Pròtesi de genoll;5509;9928;5509;9928;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (11).csv;Pròtesi de maluc;2811;5628;2811;5628;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (11).csv;Reconstr. mamàries diferides primàries;123;183;123;183;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (12).csv;Intervenció de cataracta;22725;68916;22725;68916;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (12).csv;Pròtesi de genoll;5271;10641;5271;10641;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (12).csv;Pròtesi de maluc;2733;6060;2733;6060;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (12).csv;Reconstr. mamàries diferides primàries;95;198;95;198;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (2).csv;Intervenció de cataracta;24502;10403;24502;10403;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (2).csv;Pròtesi de genoll;5946;1612;5946;1612;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (2).csv;Pròtesi de maluc;3055;1002;3055;1002;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (2).csv;Reconstr. mamàries diferides primàries;88;23;88;23;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (3).csv;Intervenció de cataracta;25161;16923;25161;16923;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (3).csv;Pròtesi de genoll;5985;2610;5985;2610;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (3).csv;Pròtesi de maluc;3075;1588;3075;1588;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (3).csv;Reconstr. mamàries diferides primàries;94;33;94;33;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (4).csv;Intervenció de cataracta;25516;22729;25516;22729;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (4).csv;Pròtesi de genoll;5963;3548;5963;3548;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (4).csv;Pròtesi de maluc;3098;2087;3098;2087;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (4).csv;Reconstr. mamàries diferides primàries;85;55;85;55;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (5).csv;Intervenció de cataracta;25229;28660;25229;28660;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (5).csv;Pròtesi de genoll;5926;4440;5926;4440;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (5).csv;Pròtesi de maluc;3073;2627;3073;2627;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (5).csv;Reconstr. mamàries diferides primàries;67;65;67;65;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (6).csv;Intervenció de cataracta;25375;34531;25375;34531;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (6).csv;Pròtesi de genoll;5835;5312;5835;5312;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (6).csv;Pròtesi de maluc;3145;3196;3145;3196;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (6).csv;Reconstr. mamàries diferides primàries;66;73;66;73;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (7).csv;Intervenció de cataracta;26135;39925;26135;39925;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (7).csv;Pròtesi de genoll;6125;6005;6125;6005;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (7).csv;Pròtesi de maluc;3325;3652;3325;3652;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (7).csv;Reconstr. mamàries diferides primàries;65;75;65;75;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (8).csv;Intervenció de cataracta;27293;42228;27293;42228;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (8).csv;Pròtesi de genoll;6299;6382;6299;6382;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (8).csv;Pròtesi de maluc;3435;3869;3435;3869;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (8).csv;Reconstr. mamàries diferides primàries;68;76;68;76;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (9).csv;Intervenció de cataracta;27410;47683;27410;47683;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (9).csv;Pròtesi de genoll;6296;7207;6296;7207;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (9).csv;Pròtesi de maluc;3500;4363;3500;4363;both;0;0
+intervenciones_quirurgicas/garantizadas/llistesEspera (9).csv;Reconstr. mamàries diferides primàries;70;90;70;90;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Alliberament canal carpiana;4756;611;4756;611;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Alt. op. d'estructures articulars;2490;280;2490;280;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres;9987;1990;9987;1990;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres op. nas i sins paranasals;1405;120;1405;120;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres operacions ORL;2474;343;2474;343;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres operacions Sis. nerviós perifèric;2494;267;2494;267;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres operacions d'orella;784;96;784;96;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Altres procediments diagnòstics;591;166;591;166;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Amigdalectomia/adenoidectomia;5333;412;5333;412;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Artroscòpia;4112;356;4112;356;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cateterisme cardíac;206;172;206;172;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Circumcisió;3248;366;3248;366;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia cardíaca;86;51;86;51;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia coronària percutània;35;30;35;30;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia instrumentada del raquis;3845;262;3845;262;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia maxil·lofacial;1795;201;1795;201;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia reparadora pell i teguments;4202;774;4202;774;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia toràcica;321;123;321;123;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia valvular percutània;23;9;23;9;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Cirurgia vascular;1713;675;1713;675;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Colecistectomia;4976;570;4976;570;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Excisió de lesió cutània;10923;1713;10923;1713;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Excisió lesió parts toves aparell locom.;3695;335;3695;335;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Extracció quirúrgica de dent;8716;912;8716;912;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Fistulització ap. lacrimal cavitat nasal;1275;126;1275;126;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Galindons i altres deformitats dit peu;3740;294;3740;294;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Herniorràfia inguinal/femoral;10065;979;10065;979;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Histerectomia;1447;203;1447;203;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Hèrnies umbilical, incisional i altres;6891;602;6891;602;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Incisió o excisió de fístula anal;2263;309;2263;309;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Intervenció del quist o si pilonidal;1772;180;1772;180;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Obesitat mòrbida;1451;123;1451;123;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Op. fetge, pàncrees i vies biliars;66;33;66;33;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Op. tub digestiu inferior i altres;1109;300;1109;300;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Oper. pterigi i altres oper. de còrnia;1775;238;1775;238;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions Sistema nerviós central;3403;511;3403;511;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions aparell urinari;3858;715;3858;715;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions d'orella mitjana i interna;2397;246;2397;246;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions d'os;3321;447;3321;447;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions de mama;2790;338;2790;338;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions de parpella i conjuntiva;4695;628;4695;628;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions de retina i iris;2043;666;2043;666;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions de tub digestiu superior;597;88;597;88;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions hematològiques;340;137;340;137;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions musculatura ocular i globus;904;141;904;141;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions múscul, tendó i fàscia mà;4521;425;4521;425;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions sistema endocrí;1399;192;1399;192;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions òrgans sexuals femenins;4710;900;4710;900;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Operacions òrgans sexuals masculins;2982;280;2982;280;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Pat. intervert. radicular hèrnia discal;1510;231;1510;231;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Patologia estructural del cor;178;55;178;55;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Proced. trastorns conducció cardíaca;1350;436;1350;436;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Procediments d'hemorroides (quiròfan);2179;298;2179;298;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Procediments per incontinència urinària;1395;146;1395;146;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Prostatectomia;4081;331;4081;331;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Reparacions articulars;6599;494;6599;494;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Septoplàstia, rinoplàstia i int. pl. nas;5713;443;5713;443;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Varices;5957;555;5957;555;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (1).csv;Vasectomia;3198;245;3198;245;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Alliberament canal carpiana;4795;6415;4795;6415;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Alt. op. d'estructures articulars;2434;2805;2434;2805;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres;10948;26575;10948;26575;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres op. nas i sins paranasals;1272;1506;1272;1506;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres operacions ORL;2566;3721;2566;3721;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres operacions Sis. nerviós perifèric;2355;2960;2355;2960;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres operacions d'orella;830;1031;830;1031;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Altres procediments diagnòstics;586;2003;586;2003;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Amigdalectomia/adenoidectomia;5440;5078;5440;5078;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Artroscòpia;4186;4114;4186;4114;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cateterisme cardíac;201;1624;201;1624;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Circumcisió;3200;3766;3200;3766;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia cardíaca;69;408;69;408;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia coronària percutània;13;152;13;152;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia instrumentada del raquis;3950;2893;3950;2893;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia maxil·lofacial;1530;1467;1530;1467;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia reparadora pell i teguments;4374;7298;4374;7298;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia toràcica;296;997;296;997;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia valvular percutània;0;10;0;10;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Cirurgia vascular;1527;6782;1527;6782;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Colecistectomia;4674;6608;4674;6608;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Excisió de lesió cutània;10678;17681;10678;17681;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Excisió lesió parts toves aparell locom.;3660;3848;3660;3848;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Extracció quirúrgica de dent;8871;10084;8871;10084;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Fistulització ap. lacrimal cavitat nasal;1307;1602;1307;1602;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Galindons i altres deformitats dit peu;3709;3197;3709;3197;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Herniorràfia inguinal/femoral;10172;11027;10172;11027;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Histerectomia;1469;2030;1469;2030;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Hèrnies umbilical, incisional i altres;6988;6759;6988;6759;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Incisió o excisió de fístula anal;2215;3192;2215;3192;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Intervenció del quist o si pilonidal;1754;1608;1754;1608;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Obesitat mòrbida;1404;1450;1404;1450;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Op. fetge, pàncrees i vies biliars;67;379;67;379;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Op. tub digestiu inferior i altres;982;3235;982;3235;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Oper. pterigi i altres oper. de còrnia;1879;2470;1879;2470;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions Sistema nerviós central;3372;5290;3372;5290;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions aparell urinari;3405;6538;3405;6538;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions d'orella mitjana i interna;2371;2970;2371;2970;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions d'os;3392;4885;3392;4885;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions de mama;2902;3520;2902;3520;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions de parpella i conjuntiva;4509;6916;4509;6916;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions de retina i iris;2094;7755;2094;7755;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions de tub digestiu superior;515;811;515;811;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions hematològiques;359;1722;359;1722;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions musculatura ocular i globus;806;1240;806;1240;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions múscul, tendó i fàscia mà;4488;4614;4488;4614;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions sistema endocrí;1381;2002;1381;2002;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions òrgans sexuals femenins;4872;9056;4872;9056;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Operacions òrgans sexuals masculins;2908;3208;2908;3208;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Pat. intervert. radicular hèrnia discal;1546;2772;1546;2772;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Patologia estructural del cor;164;768;164;768;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Proced. trastorns conducció cardíaca;1307;4696;1307;4696;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Procediments d'hemorroides (quiròfan);2168;2829;2168;2829;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Procediments per incontinència urinària;1408;1548;1408;1548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Prostatectomia;4091;3994;4091;3994;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Reparacions articulars;6322;5228;6322;5228;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Septoplàstia, rinoplàstia i int. pl. nas;5849;4864;5849;4864;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Varices;6146;6899;6146;6899;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (10).csv;Vasectomia;3251;3055;3251;3055;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Alliberament canal carpiana;4805;7074;4805;7074;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Alt. op. d'estructures articulars;2407;3116;2407;3116;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres;10494;29058;10494;29058;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres op. nas i sins paranasals;1292;1680;1292;1680;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres operacions ORL;2492;4134;2492;4134;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres operacions Sis. nerviós perifèric;2412;3258;2412;3258;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres operacions d'orella;834;1172;834;1172;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Altres procediments diagnòstics;579;2224;579;2224;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Amigdalectomia/adenoidectomia;5318;5714;5318;5714;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Artroscòpia;4119;4516;4119;4516;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cateterisme cardíac;185;1848;185;1848;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Circumcisió;3186;4147;3186;4147;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia cardíaca;61;445;61;445;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia coronària percutània;22;183;22;183;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia instrumentada del raquis;3898;3238;3898;3238;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia maxil·lofacial;1561;1678;1561;1678;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia reparadora pell i teguments;4223;8269;4223;8269;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia toràcica;293;1119;293;1119;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia valvular percutània;18;12;18;12;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Cirurgia vascular;1539;7547;1539;7547;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Colecistectomia;4728;7300;4728;7300;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Excisió de lesió cutània;10735;19743;10735;19743;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Excisió lesió parts toves aparell locom.;3644;4246;3644;4246;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Extracció quirúrgica de dent;8636;11323;8636;11323;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Fistulització ap. lacrimal cavitat nasal;1286;1777;1286;1777;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Galindons i altres deformitats dit peu;3627;3571;3627;3571;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Herniorràfia inguinal/femoral;9948;12213;9948;12213;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Histerectomia;1438;2286;1438;2286;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Hèrnies umbilical, incisional i altres;6792;7643;6792;7643;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Incisió o excisió de fístula anal;2199;3593;2199;3593;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Intervenció del quist o si pilonidal;1732;1837;1732;1837;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Obesitat mòrbida;1393;1634;1393;1634;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Op. fetge, pàncrees i vies biliars;64;408;64;408;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Op. tub digestiu inferior i altres;1029;3585;1029;3585;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Oper. pterigi i altres oper. de còrnia;1812;2780;1812;2780;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions Sistema nerviós central;3381;5868;3381;5868;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions aparell urinari;3549;7355;3549;7355;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions d'orella mitjana i interna;2371;3302;2371;3302;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions d'os;3283;5441;3283;5441;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions de mama;2822;3943;2822;3943;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions de parpella i conjuntiva;4431;7780;4431;7780;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions de retina i iris;2007;8599;2007;8599;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions de tub digestiu superior;551;917;551;917;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions hematològiques;356;1874;356;1874;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions musculatura ocular i globus;836;1432;836;1432;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions múscul, tendó i fàscia mà;4495;5161;4495;5161;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions sistema endocrí;1365;2226;1365;2226;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions òrgans sexuals femenins;4762;10147;4762;10147;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Operacions òrgans sexuals masculins;2895;3595;2895;3595;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Pat. intervert. radicular hèrnia discal;1467;3087;1467;3087;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Patologia estructural del cor;164;856;164;856;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Proced. trastorns conducció cardíaca;1289;5191;1289;5191;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Procediments d'hemorroides (quiròfan);2173;3138;2173;3138;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Procediments per incontinència urinària;1398;1719;1398;1719;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Prostatectomia;4002;4505;4002;4505;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Reparacions articulars;6324;5830;6324;5830;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Septoplàstia, rinoplàstia i int. pl. nas;5685;5506;5685;5506;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Varices;5852;7792;5852;7792;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (11).csv;Vasectomia;3098;3505;3098;3505;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Alliberament canal carpiana;4710;7579;4710;7579;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Alt. op. d'estructures articulars;2381;3361;2381;3361;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres;10100;31070;10100;31070;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres op. nas i sins paranasals;1337;1809;1337;1809;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres operacions ORL;2486;4407;2486;4407;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres operacions Sis. nerviós perifèric;2445;3474;2445;3474;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres operacions d'orella;784;1273;784;1273;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Altres procediments diagnòstics;577;2373;577;2373;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Amigdalectomia/adenoidectomia;5212;6122;5212;6122;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Artroscòpia;4119;4822;4119;4822;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cateterisme cardíac;198;2059;198;2059;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Circumcisió;3208;4421;3208;4421;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia cardíaca;75;471;75;471;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia coronària percutània;29;212;29;212;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia instrumentada del raquis;3725;3502;3725;3502;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia maxil·lofacial;1729;1818;1729;1818;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia reparadora pell i teguments;4153;8930;4153;8930;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia toràcica;301;1210;301;1210;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia valvular percutània;18;23;18;23;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Cirurgia vascular;1558;8154;1558;8154;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Colecistectomia;4735;7824;4735;7824;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Excisió de lesió cutània;10781;21249;10781;21249;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Excisió lesió parts toves aparell locom.;3609;4547;3609;4547;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Extracció quirúrgica de dent;8670;12023;8670;12023;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Fistulització ap. lacrimal cavitat nasal;1242;1925;1242;1925;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Galindons i altres deformitats dit peu;3664;3800;3664;3800;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Herniorràfia inguinal/femoral;9875;13155;9875;13155;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Histerectomia;1446;2453;1446;2453;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Hèrnies umbilical, incisional i altres;6760;8175;6760;8175;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Incisió o excisió de fístula anal;2226;3843;2226;3843;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Intervenció del quist o si pilonidal;1719;1998;1719;1998;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Obesitat mòrbida;1400;1750;1400;1750;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Op. fetge, pàncrees i vies biliars;65;425;65;425;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Op. tub digestiu inferior i altres;1073;3877;1073;3877;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Oper. pterigi i altres oper. de còrnia;1782;2977;1782;2977;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions Sistema nerviós central;3328;6333;3328;6333;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions aparell urinari;3631;8025;3631;8025;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions d'orella mitjana i interna;2338;3551;2338;3551;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions d'os;3254;5853;3254;5853;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions de mama;2776;4233;2776;4233;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions de parpella i conjuntiva;4529;8314;4529;8314;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions de retina i iris;2049;9144;2049;9144;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions de tub digestiu superior;588;972;588;972;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions hematològiques;335;1997;335;1997;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions musculatura ocular i globus;848;1580;848;1580;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions múscul, tendó i fàscia mà;4487;5554;4487;5554;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions sistema endocrí;1354;2389;1354;2389;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions òrgans sexuals femenins;4715;10912;4715;10912;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Operacions òrgans sexuals masculins;2888;3826;2888;3826;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Pat. intervert. radicular hèrnia discal;1441;3346;1441;3346;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Patologia estructural del cor;166;932;166;932;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Proced. trastorns conducció cardíaca;1288;5597;1288;5597;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Procediments d'hemorroides (quiròfan);2164;3351;2164;3351;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Procediments per incontinència urinària;1417;1839;1417;1839;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Prostatectomia;3936;4847;3936;4847;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Reparacions articulars;6401;6254;6401;6254;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Septoplàstia, rinoplàstia i int. pl. nas;5598;5900;5598;5900;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Varices;5696;8314;5696;8314;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (12).csv;Vasectomia;3091;3710;3091;3710;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Alliberament canal carpiana;4860;1177;4860;1177;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Alt. op. d'estructures articulars;2457;620;2457;620;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres;9712;4186;9712;4186;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres op. nas i sins paranasals;1438;275;1438;275;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres operacions ORL;2527;700;2527;700;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres operacions Sis. nerviós perifèric;2497;584;2497;584;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres operacions d'orella;772;217;772;217;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Altres procediments diagnòstics;585;374;585;374;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Amigdalectomia/adenoidectomia;5452;894;5452;894;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Artroscòpia;4080;770;4080;770;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cateterisme cardíac;226;359;226;359;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Circumcisió;3303;706;3303;706;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia cardíaca;89;99;89;99;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia coronària percutània;43;51;43;51;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia instrumentada del raquis;3903;548;3903;548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia maxil·lofacial;1906;405;1906;405;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia reparadora pell i teguments;4116;1543;4116;1543;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia toràcica;335;227;335;227;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia valvular percutània;28;15;28;15;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Cirurgia vascular;1801;1397;1801;1397;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Colecistectomia;5130;1162;5130;1162;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Excisió de lesió cutània;10940;3626;10940;3626;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Excisió lesió parts toves aparell locom.;3752;699;3752;699;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Extracció quirúrgica de dent;8819;1831;8819;1831;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Fistulització ap. lacrimal cavitat nasal;1265;303;1265;303;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Galindons i altres deformitats dit peu;3819;610;3819;610;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Herniorràfia inguinal/femoral;10288;1974;10288;1974;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Histerectomia;1407;444;1407;444;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Hèrnies umbilical, incisional i altres;7103;1221;7103;1221;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Incisió o excisió de fístula anal;2296;637;2296;637;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Intervenció del quist o si pilonidal;1751;373;1751;373;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Obesitat mòrbida;1486;266;1486;266;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Op. fetge, pàncrees i vies biliars;83;73;83;73;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Op. tub digestiu inferior i altres;1088;664;1088;664;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Oper. pterigi i altres oper. de còrnia;1730;528;1730;528;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions Sistema nerviós central;3497;1092;3497;1092;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions aparell urinari;3960;1545;3960;1545;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions d'orella mitjana i interna;2427;546;2427;546;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions d'os;3366;895;3366;895;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions de mama;2714;736;2714;736;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions de parpella i conjuntiva;4736;1367;4736;1367;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions de retina i iris;2047;1466;2047;1466;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions de tub digestiu superior;594;195;594;195;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions hematològiques;344;269;344;269;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions musculatura ocular i globus;838;354;838;354;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions múscul, tendó i fàscia mà;4577;859;4577;859;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions sistema endocrí;1387;420;1387;420;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions òrgans sexuals femenins;4656;1856;4656;1856;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Operacions òrgans sexuals masculins;3053;560;3053;560;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Pat. intervert. radicular hèrnia discal;1546;490;1546;490;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Patologia estructural del cor;174;128;174;128;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Proced. trastorns conducció cardíaca;1431;885;1431;885;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Procediments d'hemorroides (quiròfan);2186;615;2186;615;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Procediments per incontinència urinària;1403;313;1403;313;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Prostatectomia;4121;773;4121;773;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Reparacions articulars;6690;1081;6690;1081;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Septoplàstia, rinoplàstia i int. pl. nas;5783;912;5783;912;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Varices;6036;1162;6036;1162;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (2).csv;Vasectomia;3265;483;3265;483;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Alliberament canal carpiana;4891;1903;4891;1903;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Alt. op. d'estructures articulars;2482;972;2482;972;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres;9515;6571;9515;6571;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres op. nas i sins paranasals;1493;443;1493;443;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres operacions ORL;2498;1169;2498;1169;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres operacions Sis. nerviós perifèric;2475;930;2475;930;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres operacions d'orella;776;346;776;346;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Altres procediments diagnòstics;538;602;538;602;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Amigdalectomia/adenoidectomia;5501;1456;5501;1456;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Artroscòpia;4124;1218;4124;1218;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cateterisme cardíac;234;567;234;567;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Circumcisió;3311;1122;3311;1122;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia cardíaca;85;157;85;157;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia coronària percutània;50;90;50;90;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia instrumentada del raquis;3862;874;3862;874;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia maxil·lofacial;1969;672;1969;672;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia reparadora pell i teguments;4107;2436;4107;2436;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia toràcica;324;370;324;370;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia valvular percutània;43;22;43;22;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Cirurgia vascular;1801;2226;1801;2226;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Colecistectomia;5222;1846;5222;1846;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Excisió de lesió cutània;10902;5797;10902;5797;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Excisió lesió parts toves aparell locom.;3791;1131;3791;1131;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Extracció quirúrgica de dent;8810;2870;8810;2870;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Fistulització ap. lacrimal cavitat nasal;1253;501;1253;501;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Galindons i altres deformitats dit peu;3788;954;3788;954;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Herniorràfia inguinal/femoral;10409;3179;10409;3179;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Histerectomia;1354;691;1354;691;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Hèrnies umbilical, incisional i altres;7196;1964;7196;1964;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Incisió o excisió de fístula anal;2296;1031;2296;1031;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Intervenció del quist o si pilonidal;1828;558;1828;558;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Obesitat mòrbida;1493;439;1493;439;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Op. fetge, pàncrees i vies biliars;88;113;88;113;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Op. tub digestiu inferior i altres;1070;1065;1070;1065;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Oper. pterigi i altres oper. de còrnia;1669;857;1669;857;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions Sistema nerviós central;3468;1767;3468;1767;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions aparell urinari;4048;2487;4048;2487;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions d'orella mitjana i interna;2480;840;2480;840;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions d'os;3336;1461;3336;1461;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions de mama;2659;1152;2659;1152;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions de parpella i conjuntiva;4956;2148;4956;2148;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions de retina i iris;1989;2376;1989;2376;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions de tub digestiu superior;596;310;596;310;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions hematològiques;330;423;330;423;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions musculatura ocular i globus;824;583;824;583;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions múscul, tendó i fàscia mà;4608;1416;4608;1416;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions sistema endocrí;1370;641;1370;641;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions òrgans sexuals femenins;4689;2932;4689;2932;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Operacions òrgans sexuals masculins;3062;970;3062;970;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Pat. intervert. radicular hèrnia discal;1647;878;1647;878;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Patologia estructural del cor;159;219;159;219;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Proced. trastorns conducció cardíaca;1432;1398;1432;1398;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Procediments d'hemorroides (quiròfan);2280;928;2280;928;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Procediments per incontinència urinària;1404;479;1404;479;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Prostatectomia;4139;1228;4139;1228;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Reparacions articulars;6749;1755;6749;1755;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Septoplàstia, rinoplàstia i int. pl. nas;5876;1416;5876;1416;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Varices;6019;1883;6019;1883;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (3).csv;Vasectomia;3262;786;3262;786;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Alliberament canal carpiana;4974;2465;4974;2465;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Alt. op. d'estructures articulars;2442;1255;2442;1255;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres;9231;8701;9231;8701;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres op. nas i sins paranasals;1536;616;1536;616;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres operacions ORL;2471;1548;2471;1548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres operacions Sis. nerviós perifèric;2514;1241;2514;1241;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres operacions d'orella;768;461;768;461;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Altres procediments diagnòstics;518;804;518;804;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Amigdalectomia/adenoidectomia;5538;2033;5538;2033;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Artroscòpia;4141;1637;4141;1637;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cateterisme cardíac;248;755;248;755;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Circumcisió;3291;1557;3291;1557;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia cardíaca;79;197;79;197;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia coronària percutània;59;118;59;118;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia instrumentada del raquis;3846;1151;3846;1151;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia maxil·lofacial;2050;896;2050;896;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia reparadora pell i teguments;4081;3209;4081;3209;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia toràcica;336;481;336;481;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia valvular percutània;49;33;49;33;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Cirurgia vascular;1836;2980;1836;2980;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Colecistectomia;5340;2455;5340;2455;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Excisió de lesió cutània;10918;7872;10918;7872;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Excisió lesió parts toves aparell locom.;3711;1540;3711;1540;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Extracció quirúrgica de dent;9001;3803;9001;3803;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Fistulització ap. lacrimal cavitat nasal;1247;663;1247;663;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Galindons i altres deformitats dit peu;3805;1319;3805;1319;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Herniorràfia inguinal/femoral;10608;4288;10608;4288;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Histerectomia;1386;909;1386;909;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Hèrnies umbilical, incisional i altres;7236;2665;7236;2665;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Incisió o excisió de fístula anal;2256;1412;2256;1412;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Intervenció del quist o si pilonidal;1862;723;1862;723;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Obesitat mòrbida;1538;584;1538;584;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Op. fetge, pàncrees i vies biliars;98;156;98;156;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Op. tub digestiu inferior i altres;1102;1409;1102;1409;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Oper. pterigi i altres oper. de còrnia;1620;1129;1620;1129;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions Sistema nerviós central;3367;2356;3367;2356;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions aparell urinari;4151;3302;4151;3302;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions d'orella mitjana i interna;2488;1159;2488;1159;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions d'os;3306;2007;3306;2007;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions de mama;2651;1562;2651;1562;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions de parpella i conjuntiva;5006;2958;5006;2958;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions de retina i iris;1983;3195;1983;3195;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions de tub digestiu superior;561;411;561;411;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions hematològiques;353;585;353;585;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions musculatura ocular i globus;808;754;808;754;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions múscul, tendó i fàscia mà;4588;1853;4588;1853;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions sistema endocrí;1374;831;1374;831;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions òrgans sexuals femenins;4689;3962;4689;3962;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Operacions òrgans sexuals masculins;3142;1325;3142;1325;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Pat. intervert. radicular hèrnia discal;1740;1185;1740;1185;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Patologia estructural del cor;156;287;156;287;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Proced. trastorns conducció cardíaca;1541;1868;1541;1868;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Procediments d'hemorroides (quiròfan);2298;1232;2298;1232;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Procediments per incontinència urinària;1407;633;1407;633;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Prostatectomia;4215;1641;4215;1641;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Reparacions articulars;6787;2371;6787;2371;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Septoplàstia, rinoplàstia i int. pl. nas;5941;1897;5941;1897;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Varices;5995;2540;5995;2540;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (4).csv;Vasectomia;3325;1118;3325;1118;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Alliberament canal carpiana;4911;3159;4911;3159;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Alt. op. d'estructures articulars;2404;1564;2404;1564;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres;8038;10830;8038;10830;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres op. nas i sins paranasals;1522;787;1522;787;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres operacions ORL;2483;1942;2483;1942;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres operacions Sis. nerviós perifèric;2546;1529;2546;1529;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres operacions d'orella;769;574;769;574;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Altres procediments diagnòstics;508;984;508;984;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Amigdalectomia/adenoidectomia;5641;2570;5641;2570;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Artroscòpia;4102;1993;4102;1993;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cateterisme cardíac;238;964;238;964;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Circumcisió;3199;1968;3199;1968;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia cardíaca;81;240;81;240;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia coronària percutània;78;146;78;146;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia instrumentada del raquis;3852;1420;3852;1420;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia maxil·lofacial;2099;1116;2099;1116;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia reparadora pell i teguments;3977;3997;3977;3997;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia toràcica;348;603;348;603;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia valvular percutània;46;45;46;45;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Cirurgia vascular;1764;3757;1764;3757;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Colecistectomia;5355;3137;5355;3137;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Excisió de lesió cutània;10729;9928;10729;9928;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Excisió lesió parts toves aparell locom.;3653;1989;3653;1989;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Extracció quirúrgica de dent;9238;4798;9238;4798;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Fistulització ap. lacrimal cavitat nasal;1244;825;1244;825;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Galindons i altres deformitats dit peu;3894;1619;3894;1619;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Herniorràfia inguinal/femoral;10672;5371;10672;5371;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Histerectomia;1398;1144;1398;1144;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Hèrnies umbilical, incisional i altres;7489;3367;7489;3367;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Incisió o excisió de fístula anal;2164;1788;2164;1788;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Intervenció del quist o si pilonidal;1830;913;1830;913;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Obesitat mòrbida;1517;735;1517;735;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Op. fetge, pàncrees i vies biliars;106;196;106;196;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Op. tub digestiu inferior i altres;1051;1742;1051;1742;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Oper. pterigi i altres oper. de còrnia;1617;1397;1617;1397;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions Sistema nerviós central;3321;2907;3321;2907;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions aparell urinari;4214;4178;4214;4178;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions d'orella mitjana i interna;2481;1463;2481;1463;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions d'os;3310;2548;3310;2548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions de mama;2735;1936;2735;1936;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions de parpella i conjuntiva;5063;3756;5063;3756;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions de retina i iris;1989;3962;1989;3962;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions de tub digestiu superior;566;522;566;522;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions hematològiques;350;750;350;750;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions musculatura ocular i globus;853;924;853;924;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions múscul, tendó i fàscia mà;4537;2379;4537;2379;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions sistema endocrí;1386;1046;1386;1046;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions òrgans sexuals femenins;4553;5045;4553;5045;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Operacions òrgans sexuals masculins;3097;1668;3097;1668;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Pat. intervert. radicular hèrnia discal;1778;1513;1778;1513;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Patologia estructural del cor;140;347;140;347;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Proced. trastorns conducció cardíaca;1562;2385;1562;2385;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Procediments d'hemorroides (quiròfan);2300;1582;2300;1582;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Procediments per incontinència urinària;1405;802;1405;802;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Prostatectomia;4186;2059;4186;2059;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Reparacions articulars;6743;2957;6743;2957;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Septoplàstia, rinoplàstia i int. pl. nas;5992;2356;5992;2356;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Varices;5998;3166;5998;3166;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (5).csv;Vasectomia;3257;1447;3257;1447;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Alliberament canal carpiana;4921;3788;4921;3788;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Alt. op. d'estructures articulars;2450;1873;2450;1873;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres;8080;12989;8080;12989;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres op. nas i sins paranasals;1549;953;1549;953;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres operacions ORL;2513;2319;2513;2319;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres operacions Sis. nerviós perifèric;2607;1803;2607;1803;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres operacions d'orella;770;701;770;701;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Altres procediments diagnòstics;492;1169;492;1169;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Amigdalectomia/adenoidectomia;5769;3061;5769;3061;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Artroscòpia;3853;2414;3853;2414;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cateterisme cardíac;225;1169;225;1169;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Circumcisió;3140;2373;3140;2373;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia cardíaca;80;278;80;278;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia coronària percutània;71;192;71;192;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia instrumentada del raquis;3852;1689;3852;1689;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia maxil·lofacial;2162;1302;2162;1302;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia reparadora pell i teguments;3964;4782;3964;4782;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia toràcica;336;738;336;738;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia valvular percutània;46;58;46;58;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Cirurgia vascular;1725;4563;1725;4563;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Colecistectomia;5472;3695;5472;3695;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Excisió de lesió cutània;10638;12065;10638;12065;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Excisió lesió parts toves aparell locom.;3696;2395;3696;2395;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Extracció quirúrgica de dent;9278;5726;9278;5726;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Fistulització ap. lacrimal cavitat nasal;1239;976;1239;976;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Galindons i altres deformitats dit peu;4015;1865;4015;1865;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Herniorràfia inguinal/femoral;10864;6368;10864;6368;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Histerectomia;1384;1359;1384;1359;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Hèrnies umbilical, incisional i altres;7584;3975;7584;3975;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Incisió o excisió de fístula anal;2166;2129;2166;2129;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Intervenció del quist o si pilonidal;1862;1051;1862;1051;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Obesitat mòrbida;1433;895;1433;895;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Op. fetge, pàncrees i vies biliars;111;238;111;238;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Op. tub digestiu inferior i altres;1073;2036;1073;2036;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Oper. pterigi i altres oper. de còrnia;1620;1663;1620;1663;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions Sistema nerviós central;3372;3388;3372;3388;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions aparell urinari;4172;5087;4172;5087;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions d'orella mitjana i interna;2553;1715;2553;1715;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions d'os;3332;3034;3332;3034;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions de mama;2709;2298;2709;2298;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions de parpella i conjuntiva;5036;4548;5036;4548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions de retina i iris;2055;4747;2055;4747;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions de tub digestiu superior;589;619;589;619;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions hematològiques;347;914;347;914;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions musculatura ocular i globus;855;1089;855;1089;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions múscul, tendó i fàscia mà;4548;2865;4548;2865;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions sistema endocrí;1395;1248;1395;1248;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions òrgans sexuals femenins;4621;6046;4621;6046;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Operacions òrgans sexuals masculins;3153;1987;3153;1987;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Pat. intervert. radicular hèrnia discal;1826;1861;1826;1861;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Patologia estructural del cor;168;424;168;424;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Proced. trastorns conducció cardíaca;1554;2904;1554;2904;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Procediments d'hemorroides (quiròfan);2380;1814;2380;1814;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Procediments per incontinència urinària;1406;954;1406;954;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Prostatectomia;4160;2508;4160;2508;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Reparacions articulars;6782;3548;6782;3548;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Septoplàstia, rinoplàstia i int. pl. nas;6150;2841;6150;2841;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Varices;6055;3722;6055;3722;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (6).csv;Vasectomia;3227;1756;3227;1756;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Alliberament canal carpiana;5021;4379;5021;4379;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Alt. op. d'estructures articulars;2484;2194;2484;2194;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres;8044;15075;8044;15075;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres op. nas i sins paranasals;1579;1097;1579;1097;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres operacions ORL;2582;2666;2582;2666;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres operacions Sis. nerviós perifèric;2603;2115;2603;2115;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres operacions d'orella;766;806;766;806;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Altres procediments diagnòstics;500;1372;500;1372;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Amigdalectomia/adenoidectomia;5830;3555;5830;3555;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Artroscòpia;3800;2791;3800;2791;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cateterisme cardíac;217;1380;217;1380;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Circumcisió;3319;2684;3319;2684;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia cardíaca;98;317;98;317;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia coronària percutània;68;232;68;232;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia instrumentada del raquis;3878;1929;3878;1929;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia maxil·lofacial;2193;1547;2193;1547;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia reparadora pell i teguments;4051;5495;4051;5495;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia toràcica;382;838;382;838;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia valvular percutània;54;72;54;72;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Cirurgia vascular;1663;5265;1663;5265;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Colecistectomia;5604;4236;5604;4236;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Excisió de lesió cutània;10658;14110;10658;14110;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Excisió lesió parts toves aparell locom.;3678;2772;3678;2772;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Extracció quirúrgica de dent;9225;6683;9225;6683;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Fistulització ap. lacrimal cavitat nasal;1285;1117;1285;1117;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Galindons i altres deformitats dit peu;4122;2105;4122;2105;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Herniorràfia inguinal/femoral;11001;7356;11001;7356;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Histerectomia;1424;1570;1424;1570;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Hèrnies umbilical, incisional i altres;7727;4519;7727;4519;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Incisió o excisió de fístula anal;2166;2404;2166;2404;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Intervenció del quist o si pilonidal;1907;1178;1907;1178;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Obesitat mòrbida;1439;1014;1439;1014;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Op. fetge, pàncrees i vies biliars;114;276;114;276;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Op. tub digestiu inferior i altres;1170;2288;1170;2288;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Oper. pterigi i altres oper. de còrnia;1688;1869;1688;1869;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions Sistema nerviós central;3397;3905;3397;3905;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions aparell urinari;4411;5936;4411;5936;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions d'orella mitjana i interna;2588;1956;2588;1956;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions d'os;3379;3555;3379;3555;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions de mama;2755;2616;2755;2616;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions de parpella i conjuntiva;5165;5365;5165;5365;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions de retina i iris;2040;5565;2040;5565;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions de tub digestiu superior;608;708;608;708;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions hematològiques;367;1098;367;1098;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions musculatura ocular i globus;860;1275;860;1275;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions múscul, tendó i fàscia mà;4522;3368;4522;3368;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions sistema endocrí;1454;1435;1454;1435;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions òrgans sexuals femenins;4842;6937;4842;6937;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Operacions òrgans sexuals masculins;3286;2235;3286;2235;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Pat. intervert. radicular hèrnia discal;1952;2208;1952;2208;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Patologia estructural del cor;164;513;164;513;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Proced. trastorns conducció cardíaca;1503;3493;1503;3493;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Procediments d'hemorroides (quiròfan);2453;2049;2453;2049;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Procediments per incontinència urinària;1408;1085;1408;1085;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Prostatectomia;4428;2799;4428;2799;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Reparacions articulars;6918;4066;6918;4066;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Septoplàstia, rinoplàstia i int. pl. nas;6443;3283;6443;3283;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Varices;6275;4108;6275;4108;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (7).csv;Vasectomia;3254;2040;3254;2040;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Alliberament canal carpiana;5148;4672;5148;4672;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Alt. op. d'estructures articulars;2558;2358;2558;2358;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres;8449;16317;8449;16317;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres op. nas i sins paranasals;1612;1163;1612;1163;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres operacions ORL;2667;2834;2667;2834;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres operacions Sis. nerviós perifèric;2631;2306;2631;2306;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres operacions d'orella;785;854;785;854;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Altres procediments diagnòstics;585;1471;585;1471;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Amigdalectomia/adenoidectomia;5992;3804;5992;3804;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Artroscòpia;3887;2968;3887;2968;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cateterisme cardíac;191;1546;191;1546;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Circumcisió;3484;2860;3484;2860;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia cardíaca;100;334;100;334;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia coronària percutània;61;257;61;257;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia instrumentada del raquis;3906;2055;3906;2055;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia maxil·lofacial;2195;1634;2195;1634;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia reparadora pell i teguments;4177;5850;4177;5850;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia toràcica;382;911;382;911;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia valvular percutània;38;84;38;84;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Cirurgia vascular;1709;5676;1709;5676;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Colecistectomia;5804;4614;5804;4614;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Excisió de lesió cutània;11048;15074;11048;15074;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Excisió lesió parts toves aparell locom.;3804;2934;3804;2934;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Extracció quirúrgica de dent;9131;7142;9131;7142;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Fistulització ap. lacrimal cavitat nasal;1312;1165;1312;1165;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Galindons i altres deformitats dit peu;4218;2204;4218;2204;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Herniorràfia inguinal/femoral;11448;7906;11448;7906;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Histerectomia;1477;1662;1477;1662;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Hèrnies umbilical, incisional i altres;8099;4797;8099;4797;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Incisió o excisió de fístula anal;2275;2493;2275;2493;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Intervenció del quist o si pilonidal;1977;1239;1977;1239;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Obesitat mòrbida;1448;1082;1448;1082;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Op. fetge, pàncrees i vies biliars;115;300;115;300;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Op. tub digestiu inferior i altres;1244;2474;1244;2474;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Oper. pterigi i altres oper. de còrnia;1823;1946;1823;1946;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions Sistema nerviós central;3430;4135;3430;4135;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions aparell urinari;4673;6399;4673;6399;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions d'orella mitjana i interna;2608;2055;2608;2055;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions d'os;3512;3853;3512;3853;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions de mama;2844;2790;2844;2790;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions de parpella i conjuntiva;5328;5682;5328;5682;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions de retina i iris;2114;5894;2114;5894;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions de tub digestiu superior;622;745;622;745;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions hematològiques;367;1238;367;1238;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions musculatura ocular i globus;850;1355;850;1355;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions múscul, tendó i fàscia mà;4728;3582;4728;3582;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions sistema endocrí;1485;1514;1485;1514;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions òrgans sexuals femenins;5132;7318;5132;7318;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Operacions òrgans sexuals masculins;3435;2335;3435;2335;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Pat. intervert. radicular hèrnia discal;1997;2495;1997;2495;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Patologia estructural del cor;158;557;158;557;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Proced. trastorns conducció cardíaca;1455;3900;1455;3900;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Procediments d'hemorroides (quiròfan);2551;2234;2551;2234;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Procediments per incontinència urinària;1417;1129;1417;1129;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Prostatectomia;4603;2971;4603;2971;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Reparacions articulars;7166;4243;7166;4243;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Septoplàstia, rinoplàstia i int. pl. nas;6660;3516;6660;3516;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Varices;6555;4244;6555;4244;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (8).csv;Vasectomia;3390;2153;3390;2153;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Alliberament canal carpiana;5084;5281;5084;5281;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Alt. op. d'estructures articulars;2542;2653;2542;2653;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres;8520;18307;8520;18307;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres op. nas i sins paranasals;1658;1291;1658;1291;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres operacions ORL;2685;3170;2685;3170;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres operacions Sis. nerviós perifèric;2653;2591;2653;2591;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres operacions d'orella;798;956;798;956;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Altres procediments diagnòstics;586;1684;586;1684;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Amigdalectomia/adenoidectomia;6080;4213;6080;4213;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Artroscòpia;3914;3323;3914;3323;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cateterisme cardíac;169;1716;169;1716;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Circumcisió;3533;3209;3533;3209;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia cardíaca;105;380;105;380;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia coronària percutània;74;280;74;280;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia instrumentada del raquis;3947;2299;3947;2299;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia maxil·lofacial;2192;1823;2192;1823;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia reparadora pell i teguments;4306;6546;4306;6546;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia toràcica;378;1010;378;1010;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia valvular percutània;52;94;52;94;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Cirurgia vascular;1733;6339;1733;6339;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Colecistectomia;5939;5197;5939;5197;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Excisió de lesió cutània;11160;16829;11160;16829;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Excisió lesió parts toves aparell locom.;3809;3281;3809;3281;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Extracció quirúrgica de dent;9034;8149;9034;8149;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Fistulització ap. lacrimal cavitat nasal;1330;1300;1330;1300;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Galindons i altres deformitats dit peu;4366;2451;4366;2451;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Herniorràfia inguinal/femoral;11593;8981;11593;8981;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Histerectomia;1515;1860;1515;1860;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Hèrnies umbilical, incisional i altres;8412;5426;8412;5426;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Incisió o excisió de fístula anal;2403;2735;2403;2735;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Intervenció del quist o si pilonidal;2020;1373;2020;1373;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Obesitat mòrbida;1453;1202;1453;1202;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Op. fetge, pàncrees i vies biliars;109;339;109;339;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Op. tub digestiu inferior i altres;1330;2769;1330;2769;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Oper. pterigi i altres oper. de còrnia;1813;2203;1813;2203;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions Sistema nerviós central;3452;4596;3452;4596;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions aparell urinari;4872;7173;4872;7173;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions d'orella mitjana i interna;2579;2311;2579;2311;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions d'os;3538;4367;3538;4367;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions de mama;2956;3107;2956;3107;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions de parpella i conjuntiva;5414;6327;5414;6327;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions de retina i iris;2216;6576;2216;6576;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions de tub digestiu superior;625;839;625;839;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions hematològiques;392;1395;392;1395;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions musculatura ocular i globus;905;1532;905;1532;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions múscul, tendó i fàscia mà;4746;4008;4746;4008;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions sistema endocrí;1502;1691;1502;1691;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions òrgans sexuals femenins;5338;8186;5338;8186;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Operacions òrgans sexuals masculins;3429;2631;3429;2631;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Pat. intervert. radicular hèrnia discal;2002;2834;2002;2834;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Patologia estructural del cor;177;645;177;645;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Proced. trastorns conducció cardíaca;1549;4367;1549;4367;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Procediments d'hemorroides (quiròfan);2632;2504;2632;2504;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Procediments per incontinència urinària;1458;1248;1458;1248;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Prostatectomia;4662;3316;4662;3316;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Reparacions articulars;7172;4778;7172;4778;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Septoplàstia, rinoplàstia i int. pl. nas;6847;3958;6847;3958;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Varices;6656;4846;6656;4846;both;0;0
+intervenciones_quirurgicas/otras_intervenciones/llistesEspera (9).csv;Vasectomia;3429;2398;3429;2398;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo maligna de tràquea, bronquis i pulmó;129;137;129;137;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo malignes hemat. i del sist. limfàtic;13;27;13;27;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo. maligna d'altres òrgans digestius;12;11;12;11;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo. maligna de fetge i vies biliars;37;43;37;43;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo. maligna de matriu, ovaris i annexos;105;100;105;100;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo. maligna de ronyó i vies urinàries;147;102;147;102;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neo. maligna del sistema nerviós central;22;33;22;33;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna altres localitzacions;35;40;35;40;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna altres òrgans genitals;25;30;25;30;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna d'estòmac;29;22;29;22;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna d'esòfag;10;9;10;9;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna d'os;9;6;9;6;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna d'òrgans toràcics;9;6;9;6;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de bufeta;586;533;586;533;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de cap i de coll;69;84;69;84;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de còlon;108;164;108;164;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de mama;323;494;323;494;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de pell;390;470;390;470;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de pròstata;151;131;151;131;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de pàncrees;24;33;24;33;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de recte i d'anus;60;57;60;57;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (1).csv;Neoplàsia maligna de teixit connectiu;7;10;7;10;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo maligna de tràquea, bronquis i pulmó;165;1409;165;1409;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo malignes hemat. i del sist. limfàtic;14;197;14;197;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo. maligna d'altres òrgans digestius;16;97;16;97;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo. maligna de fetge i vies biliars;39;434;39;434;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo. maligna de matriu, ovaris i annexos;108;1106;108;1106;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo. maligna de ronyó i vies urinàries;144;1193;144;1193;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neo. maligna del sistema nerviós central;21;310;21;310;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna altres localitzacions;48;368;48;368;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna altres òrgans genitals;42;319;42;319;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna d'estòmac;32;266;32;266;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna d'esòfag;11;59;11;59;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna d'os;13;89;13;89;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna d'òrgans toràcics;12;77;12;77;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de bufeta;726;5287;726;5287;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de cap i de coll;72;974;72;974;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de còlon;123;1632;123;1632;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de mama;303;4712;303;4712;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de pell;462;5271;462;5271;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de pròstata;187;1167;187;1167;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de pàncrees;22;297;22;297;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de recte i d'anus;51;735;51;735;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (10).csv;Neoplàsia maligna de teixit connectiu;7;94;7;94;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo maligna de tràquea, bronquis i pulmó;169;1560;169;1560;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo malignes hemat. i del sist. limfàtic;19;219;19;219;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo. maligna d'altres òrgans digestius;23;104;23;104;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo. maligna de fetge i vies biliars;46;479;46;479;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo. maligna de matriu, ovaris i annexos;107;1216;107;1216;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo. maligna de ronyó i vies urinàries;156;1294;156;1294;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neo. maligna del sistema nerviós central;13;341;13;341;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna altres localitzacions;45;408;45;408;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna altres òrgans genitals;17;364;17;364;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna d'estòmac;21;296;21;296;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna d'esòfag;12;66;12;66;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna d'os;11;101;11;101;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna d'òrgans toràcics;6;89;6;89;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de bufeta;709;5885;709;5885;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de cap i de coll;82;1063;82;1063;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de còlon;123;1806;123;1806;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de mama;334;5161;334;5161;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de pell;449;5850;449;5850;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de pròstata;176;1308;176;1308;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de pàncrees;29;325;29;325;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de recte i d'anus;57;805;57;805;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (11).csv;Neoplàsia maligna de teixit connectiu;3;101;3;101;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo maligna de tràquea, bronquis i pulmó;153;1697;153;1697;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo malignes hemat. i del sist. limfàtic;19;239;19;239;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo. maligna d'altres òrgans digestius;4;121;4;121;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo. maligna de fetge i vies biliars;41;520;41;520;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo. maligna de matriu, ovaris i annexos;110;1329;110;1329;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo. maligna de ronyó i vies urinàries;125;1415;125;1415;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neo. maligna del sistema nerviós central;12;371;12;371;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna altres localitzacions;45;441;45;441;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna altres òrgans genitals;29;386;29;386;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna d'estòmac;20;323;20;323;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna d'esòfag;8;75;8;75;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna d'os;5;112;5;112;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna d'òrgans toràcics;7;94;7;94;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de bufeta;651;6417;651;6417;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de cap i de coll;50;1150;50;1150;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de còlon;127;1966;127;1966;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de mama;355;5621;355;5621;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de pell;416;6320;416;6320;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de pròstata;179;1415;179;1415;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de pàncrees;22;355;22;355;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de recte i d'anus;45;865;45;865;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (12).csv;Neoplàsia maligna de teixit connectiu;6;111;6;111;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo maligna de tràquea, bronquis i pulmó;138;280;138;280;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo malignes hemat. i del sist. limfàtic;15;44;15;44;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo. maligna d'altres òrgans digestius;10;20;10;20;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo. maligna de fetge i vies biliars;36;91;36;91;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo. maligna de matriu, ovaris i annexos;103;220;103;220;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo. maligna de ronyó i vies urinàries;159;224;159;224;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neo. maligna del sistema nerviós central;18;64;18;64;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna altres localitzacions;43;79;43;79;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna altres òrgans genitals;30;57;30;57;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna d'estòmac;31;52;31;52;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna d'esòfag;12;17;12;17;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna d'os;8;13;8;13;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna d'òrgans toràcics;9;19;9;19;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de bufeta;647;1050;647;1050;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de cap i de coll;86;165;86;165;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de còlon;134;322;134;322;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de mama;357;978;357;978;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de pell;445;973;445;973;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de pròstata;157;268;157;268;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de pàncrees;29;63;29;63;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de recte i d'anus;56;124;56;124;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (2).csv;Neoplàsia maligna de teixit connectiu;7;23;7;23;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo maligna de tràquea, bronquis i pulmó;153;438;153;438;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo malignes hemat. i del sist. limfàtic;21;72;21;72;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo. maligna d'altres òrgans digestius;9;27;9;27;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo. maligna de fetge i vies biliars;45;134;45;134;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo. maligna de matriu, ovaris i annexos;103;354;103;354;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo. maligna de ronyó i vies urinàries;150;367;150;367;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neo. maligna del sistema nerviós central;11;101;11;101;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna altres localitzacions;43;127;43;127;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna altres òrgans genitals;30;101;30;101;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna d'estòmac;19;86;19;86;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna d'esòfag;8;26;8;26;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna d'os;11;21;11;21;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna d'òrgans toràcics;11;25;11;25;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de bufeta;756;1656;756;1656;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de cap i de coll;72;272;72;272;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de còlon;142;513;142;513;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de mama;372;1480;372;1480;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de pell;412;1546;412;1546;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de pròstata;191;387;191;387;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de pàncrees;22;98;22;98;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de recte i d'anus;66;198;66;198;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (3).csv;Neoplàsia maligna de teixit connectiu;3;39;3;39;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo maligna de tràquea, bronquis i pulmó;158;579;158;579;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo malignes hemat. i del sist. limfàtic;10;102;10;102;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo. maligna d'altres òrgans digestius;9;38;9;38;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo. maligna de fetge i vies biliars;32;183;32;183;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo. maligna de matriu, ovaris i annexos;119;474;119;474;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo. maligna de ronyó i vies urinàries;174;481;174;481;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neo. maligna del sistema nerviós central;17;123;17;123;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna altres localitzacions;44;173;44;173;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna altres òrgans genitals;28;129;28;129;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna d'estòmac;17;115;17;115;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna d'esòfag;7;33;7;33;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna d'os;8;30;8;30;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna d'òrgans toràcics;11;33;11;33;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de bufeta;772;2240;772;2240;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de cap i de coll;67;361;67;361;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de còlon;139;688;139;688;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de mama;335;1979;335;1979;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de pell;354;2035;354;2035;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de pròstata;205;502;205;502;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de pàncrees;19;125;19;125;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de recte i d'anus;65;267;65;267;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (4).csv;Neoplàsia maligna de teixit connectiu;4;43;4;43;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo maligna de tràquea, bronquis i pulmó;170;717;170;717;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo malignes hemat. i del sist. limfàtic;18;120;18;120;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo. maligna d'altres òrgans digestius;6;45;6;45;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo. maligna de fetge i vies biliars;40;215;40;215;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo. maligna de matriu, ovaris i annexos;119;603;119;603;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo. maligna de ronyó i vies urinàries;181;606;181;606;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neo. maligna del sistema nerviós central;15;153;15;153;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna altres localitzacions;40;212;40;212;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna altres òrgans genitals;29;159;29;159;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna d'estòmac;21;136;21;136;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna d'esòfag;10;39;10;39;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna d'os;9;35;9;35;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna d'òrgans toràcics;12;38;12;38;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de bufeta;759;2789;759;2789;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de cap i de coll;83;440;83;440;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de còlon;151;838;151;838;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de mama;347;2449;347;2449;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de pell;356;2442;356;2442;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de pròstata;218;632;218;632;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de pàncrees;20;153;20;153;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de recte i d'anus;52;332;52;332;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (5).csv;Neoplàsia maligna de teixit connectiu;6;49;6;49;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo maligna de tràquea, bronquis i pulmó;136;862;136;862;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo malignes hemat. i del sist. limfàtic;13;145;13;145;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo. maligna d'altres òrgans digestius;11;52;11;52;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo. maligna de fetge i vies biliars;38;265;38;265;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo. maligna de matriu, ovaris i annexos;108;751;108;751;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo. maligna de ronyó i vies urinàries;144;734;144;734;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neo. maligna del sistema nerviós central;13;176;13;176;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna altres localitzacions;44;257;44;257;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna altres òrgans genitals;28;188;28;188;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna d'estòmac;23;163;23;163;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna d'esòfag;6;49;6;49;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna d'os;6;43;6;43;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna d'òrgans toràcics;17;43;17;43;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de bufeta;756;3407;756;3407;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de cap i de coll;56;549;56;549;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de còlon;158;1029;158;1029;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de mama;358;2963;358;2963;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de pell;386;2915;386;2915;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de pròstata;224;745;224;745;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de pàncrees;28;185;28;185;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de recte i d'anus;71;402;71;402;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (6).csv;Neoplàsia maligna de teixit connectiu;9;54;9;54;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo maligna de tràquea, bronquis i pulmó;158;983;158;983;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo malignes hemat. i del sist. limfàtic;7;167;7;167;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo. maligna d'altres òrgans digestius;9;66;9;66;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo. maligna de fetge i vies biliars;49;306;49;306;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo. maligna de matriu, ovaris i annexos;105;885;105;885;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo. maligna de ronyó i vies urinàries;153;859;153;859;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neo. maligna del sistema nerviós central;13;211;13;211;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna altres localitzacions;45;302;45;302;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna altres òrgans genitals;20;228;20;228;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna d'estòmac;20;199;20;199;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna d'esòfag;10;59;10;59;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna d'os;10;51;10;51;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna d'òrgans toràcics;10;51;10;51;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de bufeta;745;4036;745;4036;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de cap i de coll;61;646;61;646;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de còlon;174;1218;174;1218;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de mama;351;3466;351;3466;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de pell;362;3489;362;3489;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de pròstata;219;881;219;881;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de pàncrees;28;220;28;220;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de recte i d'anus;70;478;70;478;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (7).csv;Neoplàsia maligna de teixit connectiu;10;64;10;64;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo maligna de tràquea, bronquis i pulmó;174;1080;174;1080;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo malignes hemat. i del sist. limfàtic;10;180;10;180;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo. maligna d'altres òrgans digestius;12;71;12;71;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo. maligna de fetge i vies biliars;45;339;45;339;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo. maligna de matriu, ovaris i annexos;110;981;110;981;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo. maligna de ronyó i vies urinàries;158;936;158;936;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neo. maligna del sistema nerviós central;11;231;11;231;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna altres localitzacions;43;336;43;336;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna altres òrgans genitals;26;246;26;246;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna d'estòmac;21;222;21;222;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna d'esòfag;10;65;10;65;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna d'os;10;58;10;58;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna d'òrgans toràcics;12;57;12;57;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de bufeta;722;4452;722;4452;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de cap i de coll;71;707;71;707;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de còlon;147;1396;147;1396;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de mama;393;3847;393;3847;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de pell;421;3742;421;3742;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de pròstata;217;981;217;981;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de pàncrees;25;243;25;243;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de recte i d'anus;59;534;59;534;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (8).csv;Neoplàsia maligna de teixit connectiu;9;73;9;73;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo maligna de tràquea, bronquis i pulmó;161;1211;161;1211;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo malignes hemat. i del sist. limfàtic;12;197;12;197;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo. maligna d'altres òrgans digestius;17;83;17;83;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo. maligna de fetge i vies biliars;44;398;44;398;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo. maligna de matriu, ovaris i annexos;100;1097;100;1097;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo. maligna de ronyó i vies urinàries;182;1058;182;1058;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neo. maligna del sistema nerviós central;15;258;15;258;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna altres localitzacions;40;381;40;381;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna altres òrgans genitals;28;284;28;284;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna d'estòmac;22;248;22;248;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna d'esòfag;7;78;7;78;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna d'os;5;68;5;68;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna d'òrgans toràcics;7;68;7;68;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de bufeta;716;5004;716;5004;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de cap i de coll;59;787;59;787;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de còlon;138;1574;138;1574;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de mama;360;4334;360;4334;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de pell;442;4271;442;4271;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de pròstata;212;1126;212;1126;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de pàncrees;27;269;27;269;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de recte i d'anus;67;602;67;602;both;0;0
+intervenciones_quirurgicas/procesos_oncologicos/llistesEspera (9).csv;Neoplàsia maligna de teixit connectiu;7;83;7;83;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Colonoscòpia;18559;4444;18559;4444;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ecocardiografia;19109;6857;19109;6857;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ecografia abdominal;16980;5163;16980;5163;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ecografia ginecològica;2586;1043;2586;1043;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ecografia urològica;16211;5358;16211;5358;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Electromiograma;19802;3612;19802;3612;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Endoscòpia esofagogàstrica;17977;4026;17977;4026;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ergometria;3892;1199;3892;1199;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Gammagrafia;1429;854;1429;854;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Mamografia;3110;1896;3110;1896;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Polisomnografia;9675;1712;9675;1712;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Ressonància magnètica;45066;17240;45066;17240;both;0;0
+pruebas_diagnosticas/llistesEspera (1).csv;Tomografia computada (TC);32225;19051;32225;19051;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Colonoscòpia;18506;56761;18506;56761;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ecocardiografia;19258;67529;19258;67529;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ecografia abdominal;17663;61268;17663;61268;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ecografia ginecològica;2644;13032;2644;13032;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ecografia urològica;16879;58389;16879;58389;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Electromiograma;19959;43460;19959;43460;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Endoscòpia esofagogàstrica;18364;53493;18364;53493;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ergometria;3803;11382;3803;11382;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Gammagrafia;1299;10721;1299;10721;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Mamografia;3294;20969;3294;20969;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Polisomnografia;9942;18940;9942;18940;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Ressonància magnètica;45618;185352;45618;185352;both;0;0
+pruebas_diagnosticas/llistesEspera (10).csv;Tomografia computada (TC);33214;199464;33214;199464;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Colonoscòpia;17769;63101;17769;63101;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ecocardiografia;19287;74296;19287;74296;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ecografia abdominal;16673;68389;16673;68389;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ecografia ginecològica;2520;14319;2520;14319;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ecografia urològica;15840;65593;15840;65593;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Electromiograma;19115;47589;19115;47589;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Endoscòpia esofagogàstrica;17127;59503;17127;59503;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ergometria;3684;12710;3684;12710;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Gammagrafia;1355;11748;1355;11748;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Mamografia;3303;23225;3303;23225;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Polisomnografia;9447;21128;9447;21128;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Ressonància magnètica;45121;206113;45121;206113;both;0;0
+pruebas_diagnosticas/llistesEspera (11).csv;Tomografia computada (TC);33273;220462;33273;220462;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Colonoscòpia;16884;67935;16884;67935;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ecocardiografia;19060;80369;19060;80369;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ecografia abdominal;15822;73512;15822;73512;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ecografia ginecològica;2512;15375;2512;15375;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ecografia urològica;15476;70774;15476;70774;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Electromiograma;18244;51140;18244;51140;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Endoscòpia esofagogàstrica;16544;64057;16544;64057;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ergometria;3555;13834;3555;13834;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Gammagrafia;1279;12673;1279;12673;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Mamografia;2865;25194;2865;25194;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Polisomnografia;9511;22737;9511;22737;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Ressonància magnètica;42300;222991;42300;222991;both;0;0
+pruebas_diagnosticas/llistesEspera (12).csv;Tomografia computada (TC);31129;239133;31129;239133;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Colonoscòpia;18925;10089;18925;10089;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ecocardiografia;19862;14427;19862;14427;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ecografia abdominal;17699;11347;17699;11347;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ecografia ginecològica;2557;2327;2557;2327;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ecografia urològica;17083;11410;17083;11410;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Electromiograma;20003;7869;20003;7869;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Endoscòpia esofagogàstrica;18695;9238;18695;9238;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ergometria;3870;2730;3870;2730;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Gammagrafia;1359;1941;1359;1941;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Mamografia;3382;4087;3382;4087;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Polisomnografia;10026;3645;10026;3645;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Ressonància magnètica;46743;36231;46743;36231;both;0;0
+pruebas_diagnosticas/llistesEspera (2).csv;Tomografia computada (TC);32903;39496;32903;39496;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Colonoscòpia;19430;16168;19430;16168;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ecocardiografia;19727;22862;19727;22862;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ecografia abdominal;18357;18098;18357;18098;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ecografia ginecològica;2680;3537;2680;3537;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ecografia urològica;17565;17908;17565;17908;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Electromiograma;20504;12606;20504;12606;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Endoscòpia esofagogàstrica;19048;15120;19048;15120;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ergometria;3960;4196;3960;4196;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Gammagrafia;1571;3137;1571;3137;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Mamografia;3330;6516;3330;6516;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Polisomnografia;9716;5909;9716;5909;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Ressonància magnètica;47950;57962;47950;57962;both;0;0
+pruebas_diagnosticas/llistesEspera (3).csv;Tomografia computada (TC);33442;61821;33442;61821;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Colonoscòpia;19866;21753;19866;21753;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ecocardiografia;20491;30127;20491;30127;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ecografia abdominal;18314;24447;18314;24447;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ecografia ginecològica;2783;4565;2783;4565;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ecografia urològica;17177;24129;17177;24129;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Endoscòpia esofagogàstrica;19215;20491;19215;20491;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ergometria;3848;5612;3848;5612;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Gammagrafia;1642;4189;1642;4189;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Mamografia;3280;8670;3280;8670;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Ressonància magnètica;48119;77762;48119;77762;both;0;0
+pruebas_diagnosticas/llistesEspera (4).csv;Tomografia computada (TC);35077;81729;35077;81729;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Colonoscòpia;19791;26848;19791;26848;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ecocardiografia;21164;37114;21164;37114;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ecografia abdominal;18065;30445;18065;30445;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ecografia ginecològica;2641;5601;2641;5601;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ecografia urològica;16832;30069;16832;30069;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Endoscòpia esofagogàstrica;19205;25539;19205;25539;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ergometria;3838;6868;3838;6868;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Gammagrafia;1587;5182;1587;5182;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Mamografia;3390;10442;3390;10442;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Ressonància magnètica;46430;97791;46430;97791;both;0;0
+pruebas_diagnosticas/llistesEspera (5).csv;Tomografia computada (TC);35284;101584;35284;101584;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Colonoscòpia;20220;31999;20220;31999;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ecocardiografia;20768;44245;20768;44245;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ecografia abdominal;17844;36977;17844;36977;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ecografia ginecològica;2577;6682;2577;6682;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ecografia urològica;16709;36027;16709;36027;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Endoscòpia esofagogàstrica;19600;30558;19600;30558;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ergometria;3624;8189;3624;8189;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Gammagrafia;1430;6161;1430;6161;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Mamografia;3415;12394;3415;12394;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Ressonància magnètica;48042;116813;48042;116813;both;0;0
+pruebas_diagnosticas/llistesEspera (6).csv;Tomografia computada (TC);36169;121562;36169;121562;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Colonoscòpia;20818;37731;20818;37731;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ecocardiografia;20109;52529;20109;52529;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ecografia abdominal;17111;44043;17111;44043;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ecografia ginecològica;2508;7961;2508;7961;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ecografia urològica;15957;42793;15957;42793;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Endoscòpia esofagogàstrica;19687;36205;19687;36205;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ergometria;3596;9626;3596;9626;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Gammagrafia;1188;7141;1188;7141;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Mamografia;3130;14835;3130;14835;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Ressonància magnètica;45256;139855;45256;139855;both;0;0
+pruebas_diagnosticas/llistesEspera (7).csv;Tomografia computada (TC);35218;145051;35218;145051;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Colonoscòpia;20600;41593;20600;41593;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ecocardiografia;18512;57878;18512;57878;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ecografia abdominal;16299;48978;16299;48978;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ecografia ginecològica;2599;8580;2599;8580;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ecografia urològica;15458;47299;15458;47299;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Endoscòpia esofagogàstrica;19913;39708;19913;39708;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ergometria;3453;10397;3453;10397;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Gammagrafia;1237;7658;1237;7658;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Mamografia;3069;16263;3069;16263;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Ressonància magnètica;42725;155432;42725;155432;both;0;0
+pruebas_diagnosticas/llistesEspera (8).csv;Tomografia computada (TC);32935;161326;32935;161326;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Colonoscòpia;20425;46744;20425;46744;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ecocardiografia;17937;63672;17937;63672;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ecografia abdominal;16017;54842;16017;54842;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ecografia ginecològica;2715;9430;2715;9430;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ecografia urològica;15445;53208;15445;53208;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Endoscòpia esofagogàstrica;19659;44581;19659;44581;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ergometria;3110;11567;3110;11567;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Gammagrafia;1228;8473;1228;8473;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Mamografia;2787;18131;2787;18131;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Ressonància magnètica;44130;172694;44130;172694;both;0;0
+pruebas_diagnosticas/llistesEspera (9).csv;Tomografia computada (TC);35981;178506;35981;178506;both;0;0

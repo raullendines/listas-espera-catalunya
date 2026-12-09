@@ -1,0 +1,24 @@
+Grup d'intervenció: Cirurgia cardíaca;;;;;;;
+Tipus d'intervenció: Tots els tipus d'intervenció;;;;;;;
+Mes: Març 2026;;;;;;;
+Regió Sanitària: Tot Catalunya;;;;;;;
+Centre Sanitari: Tots els centres sanitaris;;;;;;;
+Tipus d'intervenció;Regió Sanitària;Centre Sanitàri;Pacients en llista d'espera;% Homes;% Dones;Pacients intervinguts des de gener;Dies d'espera dels pacients pendents d%u2019intervenció (temps mitjà)
+Cirurgia valvular oberta;Girona;Hospital U de Girona Doctor Josep Trueta;22;72,7 ;27,3 ;23;33;
+Cirurgia valvular oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;41;56,1 ;43,9 ;58;34;
+Cirurgia valvular oberta;Barcelona Metropolitana Sud;Hospital Sant Joan de Déu (Esplugues Ll);1;100,0 ;0 ;4;13;
+Cirurgia valvular oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;21;66,7 ;33,3 ;70;26;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;45;71,1 ;28,9 ;58;33;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;38;39,5 ;60,5 ;61;29;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;34;67,6 ;32,4 ;84;25;
+Cirurgia valvular oberta;TOT CATALUNYA;;202;61,4 ;38,6 ;358;30;
+Cirurgia coronària oberta;Girona;Hospital U de Girona Doctor Josep Trueta;10;80,0 ;20,0 ;10;27;
+Cirurgia coronària oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;14;85,7 ;14,3 ;48;36;
+Cirurgia coronària oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;3;100,0 ;0 ;46;21;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;7;100,0 ;0 ;28;21;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;5;80,0 ;20,0 ;28;28;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;10;90,0 ;10,0 ;33;10;
+Cirurgia coronària oberta;TOT CATALUNYA;;49;87,8 ;12,2 ;193;25;
+;;Total cardíaca;251;66,5 ;33,5 ;551;29;
+;;;;;;;
+Podeu consultar si s%u2019ha produït alguna incidència amb el tractament de la informació a l%u2019apartat de qualitat.;;;;;;;

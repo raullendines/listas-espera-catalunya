@@ -1,0 +1,24 @@
+Grup d'intervenció: Cirurgia cardíaca;;;;;;;
+Tipus d'intervenció: Tots els tipus d'intervenció;;;;;;;
+Mes: Octubre 2025;;;;;;;
+Regió Sanitària: Tot Catalunya;;;;;;;
+Centre Sanitari: Tots els centres sanitaris;;;;;;;
+Tipus d'intervenció;Regió Sanitària;Centre Sanitàri;Pacients en llista d'espera;% Homes;% Dones;Pacients intervinguts des de gener;Dies d'espera dels pacients pendents d%u2019intervenció (temps mitjà)
+Cirurgia valvular oberta;Girona;Hospital U de Girona Doctor Josep Trueta;14;64,3 ;35,7 ;85;27;
+Cirurgia valvular oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;36;61,1 ;38,9 ;200;29;
+Cirurgia valvular oberta;Barcelona Metropolitana Sud;Hospital Sant Joan de Déu (Esplugues Ll);1;100,0 ;0 ;17;2;
+Cirurgia valvular oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;27;66,7 ;33,3 ;187;19;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;28;50,0 ;50,0 ;214;34;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;32;50,0 ;50,0 ;202;17;
+Cirurgia valvular oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;30;70,0 ;30,0 ;247;19;
+Cirurgia valvular oberta;TOT CATALUNYA;;168;60,1 ;39,9 ;1.152;24;
+Cirurgia coronària oberta;Girona;Hospital U de Girona Doctor Josep Trueta;4;75,0 ;25,0 ;42;34;
+Cirurgia coronària oberta;Barcelona Metropolitana Sud;Hospital Universitari de Bellvitge;13;92,3 ;7,7 ;147;31;
+Cirurgia coronària oberta;Barcelona Metropolitana Nord;H. U. Germans Trias i Pujol de Badalona;5;80,0 ;20,0 ;159;17;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Clínic de Barcelona;10;100,0 ;0 ;112;18;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital de la Santa Creu i Sant Pau;3;100,0 ;0 ;99;5;
+Cirurgia coronària oberta;Barcelona Ciutat;Hospital Universitari Vall d'Hebron;9;66,7 ;33,3 ;110;19;
+Cirurgia coronària oberta;TOT CATALUNYA;;44;86,4 ;13,6 ;669;22;
+;;Total cardíaca;212;65,6 ;34,4 ;1.821;23;
+;;;;;;;
+Podeu consultar si s%u2019ha produït alguna incidència amb el tractament de la informació a l%u2019apartat de qualitat.;;;;;;;

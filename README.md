@@ -43,4 +43,6 @@ Utiliza una base PostgreSQL dedicada al proyecto y un usuario con permisos para 
 
 Desde `code/`, ejecuta `.venv/bin/python etl.py` en macOS o `.\.venv\Scripts\python.exe etl.py` en Windows. Los tres lectores preparan las exportaciones, se genera el manifiesto y se comprueban las huellas antes de la carga. Los scripts de [sql/](sql/) definen las tablas y las vistas de indicadores.
 
-Los libros de [Tableau](tableau/) utilizan la vista `dw.v_dashboard` y la extracción en `data/tableau_datos/`. Para regenerar el [dashboard HTML](dashboard/prototipo_dashboard.html) con los datos del almacén, ejecuta [dashboard/exportar_datos.py](dashboard/exportar_datos.py) con el intérprete del entorno.
+## Abrir el libro en Tableau
+
+Abre el [libro principal](<tableau/TFG - Business Intelligence para el análisis de la presión asistencial en Cataluña.twb>) en Tableau Desktop. El libro utiliza la [extracción local](data/tableau_datos/dw_tfg_listas_espera.hyper) de la vista PostgreSQL `dw.v_dashboard`. La [guía de Tableau](tableau/guia_dashboard_tableau.md) explica cómo actualizar la extracción y comprobar los indicadores.

@@ -1,8 +1,8 @@
 # Dashboard en Tableau: guía de construcción
 
-Reproduce en Tableau Desktop (Free Edition 2026.3) el prototipo `code/dashboard/prototipo_dashboard.html`. Los dos leen la misma vista, `dw.v_dashboard`, así que las cifras deben coincidir. Si no coinciden, el error está en Tableau.
+Abre el [libro principal](<TFG - Business Intelligence para el análisis de la presión asistencial en Cataluña.twb>) en Tableau Desktop para explorar los indicadores con la extracción incluida. Para actualizar los datos desde la vista `dw.v_dashboard` o construir las hojas en Tableau Desktop Free Edition 2026.3, sigue los pasos de esta guía.
 
-## 0. Antes de empezar
+## 0. Conectar Tableau a PostgreSQL
 
 1. PostgreSQL debe estar en marcha. Abre Postgres.app o comprueba en una terminal:
    `/Applications/Postgres.app/Contents/Versions/17/bin/pg_isready -h localhost`
@@ -16,7 +16,7 @@ Qué representa cada fila: un tipo de atención (`specialty`) en un centro (`cen
 
 - `patients` es un recuento a fin de mes. Se suma entre centros o tipos de un mismo mes, **nunca entre meses**. En una hoja con varios meses, `month_id` tiene que estar en filas, columnas o filtro.
 - La espera **no se promedia**. Usa siempre `Espera media ponderada (días)`, que divide la suma de días-paciente entre la suma de pacientes (RF07).
-- En 2019-06 y 2023-12 falta consultas externas, y en 2025-08 y 2025-09 falta pruebas diagnósticas (comprobado en `dw.v_dashboard` el 09/12/2026). Con «todas las listas» esos meses bajan de golpe. Anótalo en el gráfico o filtra por lista. El prototipo los deja en blanco.
+- En 2019-06 y 2023-12 faltan los datos de consultas externas, y en 2025-08 y 2025-09 faltan los de pruebas diagnósticas (comprobado en `dw.v_dashboard` el 09/12/2026). Con «todas las listas», el total de esos meses es parcial. Anótalo en el gráfico o filtra por lista.
 - 2018-05 no se publicó.
 
 ## 2. Hojas
@@ -52,8 +52,8 @@ Los seis KPIs (apartado 5.4 de la PEC2):
 1. Nuevo dashboard, tamaño **Automático**.
 2. Arriba, los KPIs en una fila horizontal. Debajo, Evolución a todo el ancho. Luego, por parejas: Dónde se espera más y Calendario, Alertas y Actividad, Posición en grupo y Volumen y espera. Al final, la tabla de Señales.
 3. Filtros: `list_name`, `published_region`, `specialty`, `center` y un rango de `month_id`. En cada filtro, menú > Aplicar a hojas de cálculo > **Todas las que usan esta fuente de datos**. En `specialty` y `center` marca **Solo valores relevantes**.
-4. Acción de filtro: Dashboard > Acciones > Añadir acción > Filtrar. Origen: Señales, al seleccionar. Destino: las demás hojas, con los campos `specialty` y `center`. Equivale a pulsar una fila en el prototipo.
-5. Añade un objeto Texto con la nota metodológica del prototipo. La primera frase es obligatoria: **las señales son propuestas de revisión, no recomendaciones clínicas** (RF10).
+4. En Dashboard > Acciones > Añadir acción > Filtrar, elige Señales como hoja de origen. Configura la acción para que, al seleccionar una fila, filtre las demás hojas por `specialty` y `center`.
+5. Añade un objeto Texto para la nota metodológica de RF10. Empieza con la frase **«Las señales son propuestas de revisión, no recomendaciones clínicas»**.
 
 ## 4. Comprobación
 

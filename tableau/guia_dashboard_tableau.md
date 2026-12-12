@@ -72,3 +72,11 @@ Con los filtros vacíos y el último mes, 2026-09, deben salir estas cifras (com
 ## 5. Limitaciones de la Free Edition
 
 Según la [comparativa oficial de ediciones](https://help.tableau.com/current/pro/desktop/en-us/desktop_comparison.htm), la Free Edition conecta con PostgreSQL, pero no publica en Tableau Public, Cloud ni Server, y no permite compartir libros empaquetados. Para la memoria y el vídeo bastan las capturas y la grabación de pantalla. Si hay que entregar el libro al tutor, conviene la licencia académica de Tableau [VERIFICAR condiciones].
+
+## 6. Ilustración 23 de la memoria
+
+Abre la pestaña **Ilustración 23 - Ecografías de Sant Pau** del libro principal. Las hojas **11. Sant Pau - Ecografía abdominal** y **12. Sant Pau - Ecografía ginecológica** permiten inspeccionar las marcas por mes. Las dos utilizan la extracción local de `dw.v_dashboard`.
+
+En la ecografía abdominal, compara las variaciones de marzo, abril y mayo de 2026 con el umbral estricto del 10 %. En la ecografía ginecológica, compara los 30 pacientes pendientes de junio y los 19 de julio con el mínimo de 20. Mayo aporta una serie al denominador de ese mes. Julio queda fuera del denominador del suyo. El origen son los [CSV de pruebas diagnósticas](../data/raw_descargas/pruebas_diagnosticas/) de febrero a julio de 2026, las filas 107 de los ficheros (2) a (5) y las filas 157 de los ficheros (6) y (7).
+
+Para obtener la ilustración, activa la pestaña del dashboard y elige **Dashboard > Exportar imagen** en Tableau Desktop.

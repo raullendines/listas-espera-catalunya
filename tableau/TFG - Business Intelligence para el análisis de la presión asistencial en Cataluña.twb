@@ -451,11 +451,24 @@
         </metadata-records>
       </connection>
       <aliases enabled='yes' />
+      <column caption="Umbral de subida de la espera (%)" datatype="integer" name="[Calc_SP_Umbral_Cambio]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="10"/>
+      </column>
+      <column caption="Mínimo de pacientes por cierre" datatype="integer" name="[Calc_SP_Umbral_Volumen]" role="measure" type="quantitative">
+        <calculation class="tableau" formula="20"/>
+      </column>
+      <column caption="Fichero de origen" datatype="string" name="[source_file]" role="dimension" type="nominal"/>
+      <column caption="Variación de espera en Sant Pau (%)" datatype="real" name="[Calc_SP_Rotulo_Cambio]" role="measure" type="quantitative" default-format="p0.00%">
+        <calculation class="tableau" formula="[wait_change_pct] / 100.0"/>
+      </column>
       <column caption='Espera ponderada con 20 o más pacientes (días)' datatype='real' default-format='n#,##0.0' name='[Calc_Espera_min20]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='IF SUM([patients]) &gt;= 20 THEN SUM([wait_patient_days]) / SUM(IF NOT ISNULL([wait_patient_days]) THEN [patients] END) END' />
       </column>
       <column caption='Espera media ponderada (días)' datatype='real' default-format='n#,##0.0' name='[Calc_Espera_ponderada]' role='measure' type='quantitative'>
         <calculation class='tableau' formula='SUM([wait_patient_days]) / SUM(IF NOT ISNULL([wait_patient_days]) THEN [patients] END)' />
+      </column>
+      <column caption="Días de espera y aviso de alerta" datatype="string" name="[Calc_Rotulo_Espera_TC]" role="dimension" type="nominal">
+        <calculation class="tableau" formula="STR(INT([avg_wait_days])) + IIF([is_alert], ' · Alerta', '')"/>
       </column>
       <column caption='Estado de la serie' datatype='string' name='[Calc_Estado]' role='dimension' type='nominal'>
         <calculation class='tableau' formula='IIF([is_alert], &quot;En alerta&quot;, IIF([is_evaluable], &quot;Evaluable&quot;, &quot;No evaluable&quot;))' />
@@ -2522,6 +2535,385 @@
       </table>
       <simple-id uuid='{7A3AA4CD-397C-40F3-8339-FDB34B28F2C8}' />
     </worksheet>
+    <worksheet name="10. Tomografía en Sant Camil">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontsize="13">Tomografía en Sant Camil</run>
+            <run fontsize="10" fontcolor="#49636B">
+    Caso de referencia · Enero a mayo de 2026</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource name="dw_tfg_listas_espera"/>
+          </datasources>
+          <datasource-dependencies datasource="dw_tfg_listas_espera">
+            <column caption="Espera media (días)" datatype="real" name="[avg_wait_days]" role="measure" type="quantitative"/>
+            <column caption="En alerta" datatype="boolean" name="[is_alert]" role="dimension" type="nominal"/>
+            <column caption="Evaluable" datatype="boolean" name="[is_evaluable]" role="dimension" type="nominal"/>
+            <column caption="Estado de la serie" datatype="string" name="[Calc_Estado]" role="dimension" type="nominal">
+              <calculation class="tableau" formula="IIF([is_alert], &quot;En alerta&quot;, IIF([is_evaluable], &quot;Evaluable&quot;, &quot;No evaluable&quot;))"/>
+            </column>
+            <column caption="Centro" datatype="string" name="[center]" role="dimension" type="nominal"/>
+            <column caption="Mes" datatype="date" name="[month_id]" role="dimension" type="ordinal"/>
+            <column caption="Pacientes" datatype="integer" name="[patients]" role="measure" type="quantitative"/>
+            <column caption="Especialidad o prueba" datatype="string" name="[specialty]" role="dimension" type="nominal"/>
+            <column caption="Variación mensual (%)" datatype="real" name="[wait_change_pct]" role="measure" type="quantitative"/>
+            <column caption="Días de espera y aviso de alerta" datatype="string" name="[Calc_Rotulo_Espera_TC]" role="dimension" type="nominal">
+              <calculation class="tableau" formula="STR(INT([avg_wait_days])) + IIF([is_alert], ' · Alerta', '')"/>
+            </column>
+            <column-instance column="[center]" derivation="None" name="[none:center:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[specialty]" derivation="None" name="[none:specialty:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[month_id]" derivation="None" name="[none:month_id:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[month_id]" derivation="Month-Trunc" name="[tmn:month_id:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[avg_wait_days]" derivation="Avg" name="[avg:avg_wait_days:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[patients]" derivation="Sum" name="[sum:patients:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[wait_change_pct]" derivation="Avg" name="[avg:wait_change_pct:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[Calc_Estado]" derivation="Attribute" name="[attr:Calc_Estado:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[Calc_Rotulo_Espera_TC]" derivation="Attribute" name="[attr:Calc_Rotulo_Espera_TC:nk]" pivot="key" type="nominal"/>
+          </datasource-dependencies>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:center:nk]">
+            <groupfilter function="member" level="[none:center:nk]" member="&quot;Hospital Residència Sant Camil&quot;"/>
+          </filter>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:specialty:nk]">
+            <groupfilter function="member" level="[none:specialty:nk]" member="&quot;Tomografia computada (TC)&quot;"/>
+          </filter>
+          <filter class="quantitative" column="[dw_tfg_listas_espera].[none:month_id:qk]" included-values="in-range">
+            <min>#2026-01-01#</min>
+            <max>#2026-05-01#</max>
+          </filter>
+          <slices>
+            <column>[dw_tfg_listas_espera].[none:center:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:specialty:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:month_id:qk]</column>
+          </slices>
+          <aggregation value="true"/>
+        </view>
+        <style>
+          <style-rule element="label">
+            <format attr="text-format" field="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]" value="n0.0"/>
+          </style-rule>
+          <style-rule element="axis">
+            <format attr="title" field="[dw_tfg_listas_espera].[avg:avg_wait_days:qk]" value="Espera media (días)"/>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto"/>
+            </view>
+            <mark class="Line"/>
+            <encodings>
+              <text column="[dw_tfg_listas_espera].[attr:Calc_Rotulo_Espera_TC:nk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[sum:patients:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[attr:Calc_Estado:nk]"/>
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold="true">Tomografía computada · Sant Camil
+    </run>
+                <run fontcolor="#49636B">Mes  </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[tmn:month_id:qk]&gt;
+    </run>
+                <run fontcolor="#49636B">Espera media  </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:avg_wait_days:qk]&gt; días
+    </run>
+                <run fontcolor="#49636B">Pacientes pendientes  </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[sum:patients:qk]&gt;
+    </run>
+                <run fontcolor="#49636B">Cambio frente al mes anterior  </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:wait_change_pct:qk]&gt; %
+    </run>
+                <run fontcolor="#49636B">Estado de la serie  </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[attr:Calc_Estado:nk]&gt;</run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#176A78"/>
+                <format attr="mark-labels-show" value="true"/>
+                <format attr="mark-labels-mode" value="all"/>
+                <format attr="mark-labels-cull" value="false"/>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[dw_tfg_listas_espera].[avg:avg_wait_days:qk]</rows>
+        <cols>[dw_tfg_listas_espera].[tmn:month_id:qk]</cols>
+      </table>
+      <simple-id uuid="{21608085-21CD-4B5D-930D-95AD840426A2}"/>
+    </worksheet>
+    <worksheet name="11. Sant Pau - Ecografía abdominal">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#171717" fontsize="15">Ecografía abdominal</run>
+            <run fontcolor="#222222" fontsize="12">
+Variación mensual de la espera (%)</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource name="dw_tfg_listas_espera"/>
+          </datasources>
+          <datasource-dependencies datasource="dw_tfg_listas_espera">
+            <column caption="Espera media (días)" datatype="real" name="[avg_wait_days]" role="measure" type="quantitative"/>
+            <column caption="En alerta" datatype="boolean" name="[is_alert]" role="dimension" type="nominal"/>
+            <column caption="Evaluable" datatype="boolean" name="[is_evaluable]" role="dimension" type="nominal"/>
+            <column caption="Estado de la serie" datatype="string" name="[Calc_Estado]" role="dimension" type="nominal">
+              <calculation class="tableau" formula="IIF([is_alert], &quot;En alerta&quot;, IIF([is_evaluable], &quot;Evaluable&quot;, &quot;No evaluable&quot;))"/>
+            </column>
+            <column caption="Centro" datatype="string" name="[center]" role="dimension" type="nominal"/>
+            <column caption="Mes" datatype="date" name="[month_id]" role="dimension" type="ordinal"/>
+            <column caption="Pacientes" datatype="integer" name="[patients]" role="measure" type="quantitative"/>
+            <column caption="Especialidad o prueba" datatype="string" name="[specialty]" role="dimension" type="nominal"/>
+            <column caption="Variación mensual (%)" datatype="real" name="[wait_change_pct]" role="measure" type="quantitative"/>
+            <column caption="Fichero de origen" datatype="string" name="[source_file]" role="dimension" type="nominal"/>
+            <column caption="Umbral de subida de la espera (%)" datatype="integer" name="[Calc_SP_Umbral_Cambio]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="10"/>
+            </column>
+            <column caption="Variación de espera en Sant Pau (%)" datatype="real" name="[Calc_SP_Rotulo_Cambio]" role="measure" type="quantitative" default-format="p0.00%">
+              <calculation class="tableau" formula="[wait_change_pct] / 100.0"/>
+            </column>
+            <column-instance column="[center]" derivation="None" name="[none:center:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[specialty]" derivation="None" name="[none:specialty:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[month_id]" derivation="None" name="[none:month_id:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[avg_wait_days]" derivation="Avg" name="[avg:avg_wait_days:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[patients]" derivation="Sum" name="[sum:patients:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[wait_change_pct]" derivation="Avg" name="[avg:wait_change_pct:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[Calc_Estado]" derivation="Attribute" name="[attr:Calc_Estado:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[month_id]" derivation="Month" name="[mn:month_id:ok]" pivot="key" type="ordinal"/>
+            <column-instance column="[source_file]" derivation="Attribute" name="[attr:source_file:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[Calc_SP_Umbral_Cambio]" derivation="Min" name="[min:Calc_SP_Umbral_Cambio:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[Calc_SP_Rotulo_Cambio]" derivation="Avg" name="[avg:Calc_SP_Rotulo_Cambio:qk]" pivot="key" type="quantitative"/>
+          </datasource-dependencies>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:center:nk]">
+            <groupfilter function="member" level="[none:center:nk]" member="&quot;Hospital de la Santa Creu i Sant Pau&quot;"/>
+          </filter>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:specialty:nk]">
+            <groupfilter function="member" level="[none:specialty:nk]" member="&quot;Ecografia abdominal&quot;"/>
+          </filter>
+          <filter class="quantitative" column="[dw_tfg_listas_espera].[none:month_id:qk]" included-values="in-range">
+            <min>#2026-03-01#</min>
+            <max>#2026-05-01#</max>
+          </filter>
+          <slices>
+            <column>[dw_tfg_listas_espera].[none:center:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:specialty:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:month_id:qk]</column>
+          </slices>
+          <aggregation value="true"/>
+        </view>
+        <style>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]" field-type="quantitative" max="16" min="0" range-type="fixed" scope="rows" type="space"/>
+            <format attr="title" value="Variación (%)" field="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]"/>
+            <format attr="font-size" value="11"/>
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11"/>
+          </style-rule>
+          <style-rule element="label">
+            <format attr="text-format" value="n0" field="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]"/>
+            <format attr="font-size" value="12"/>
+          </style-rule>
+          <style-rule element="refline">
+            <format attr="stroke-color" value="#777777" id="refline0"/>
+            <format attr="stroke-size" value="1" id="refline0"/>
+          </style-rule>
+          <style-rule element="cell">
+            <format attr="text-format" value="p0.00%" field="[dw_tfg_listas_espera].[avg:Calc_SP_Rotulo_Cambio:qk]"/>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto"/>
+            </view>
+            <mark class="Line"/>
+            <encodings>
+              <text column="[dw_tfg_listas_espera].[avg:Calc_SP_Rotulo_Cambio:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[sum:patients:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[avg:avg_wait_days:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[attr:Calc_Estado:nk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[attr:source_file:nk]"/>
+              <lod column="[dw_tfg_listas_espera].[min:Calc_SP_Umbral_Cambio:qk]"/>
+            </encodings>
+            <reference-line axis-column="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]" enable-instant-analytics="true" formula="average" id="refline0" label-type="none" scope="per-table" value-column="[dw_tfg_listas_espera].[min:Calc_SP_Umbral_Cambio:qk]" z-order="1"/>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold="true">Ecografía abdominal · Sant Pau
+</run>
+                <run>Mes   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[mn:month_id:ok]&gt; 
+</run>
+                <run>Pacientes pendientes   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[sum:patients:qk]&gt; 
+</run>
+                <run>Espera media (días)   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:avg_wait_days:qk]&gt; 
+</run>
+                <run>Variación frente al mes anterior (%)   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:wait_change_pct:qk]&gt; 
+</run>
+                <run>Estado   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[attr:Calc_Estado:nk]&gt; 
+</run>
+                <run>Fichero de origen   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[attr:source_file:nk]&gt; </run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#262626"/>
+                <format attr="mark-labels-show" value="true"/>
+                <format attr="mark-labels-mode" value="all"/>
+                <format attr="mark-labels-cull" value="false"/>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[dw_tfg_listas_espera].[avg:wait_change_pct:qk]</rows>
+        <cols>[dw_tfg_listas_espera].[mn:month_id:ok]</cols>
+      </table>
+      <simple-id uuid="{15A041F8-9C93-40CD-916B-235E7C94F601}"/>
+    </worksheet>
+    <worksheet name="12. Sant Pau - Ecografía ginecológica">
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold="true" fontcolor="#171717" fontsize="15">Ecografía ginecológica</run>
+            <run fontcolor="#222222" fontsize="12">
+Pacientes pendientes al cierre del mes</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource name="dw_tfg_listas_espera"/>
+          </datasources>
+          <datasource-dependencies datasource="dw_tfg_listas_espera">
+            <column caption="Espera media (días)" datatype="real" name="[avg_wait_days]" role="measure" type="quantitative"/>
+            <column caption="En alerta" datatype="boolean" name="[is_alert]" role="dimension" type="nominal"/>
+            <column caption="Evaluable" datatype="boolean" name="[is_evaluable]" role="dimension" type="nominal"/>
+            <column caption="Estado de la serie" datatype="string" name="[Calc_Estado]" role="dimension" type="nominal">
+              <calculation class="tableau" formula="IIF([is_alert], &quot;En alerta&quot;, IIF([is_evaluable], &quot;Evaluable&quot;, &quot;No evaluable&quot;))"/>
+            </column>
+            <column caption="Centro" datatype="string" name="[center]" role="dimension" type="nominal"/>
+            <column caption="Mes" datatype="date" name="[month_id]" role="dimension" type="ordinal"/>
+            <column caption="Pacientes" datatype="integer" name="[patients]" role="measure" type="quantitative"/>
+            <column caption="Especialidad o prueba" datatype="string" name="[specialty]" role="dimension" type="nominal"/>
+            <column caption="Variación mensual (%)" datatype="real" name="[wait_change_pct]" role="measure" type="quantitative"/>
+            <column caption="Fichero de origen" datatype="string" name="[source_file]" role="dimension" type="nominal"/>
+            <column caption="Mínimo de pacientes por cierre" datatype="integer" name="[Calc_SP_Umbral_Volumen]" role="measure" type="quantitative">
+              <calculation class="tableau" formula="20"/>
+            </column>
+            <column-instance column="[center]" derivation="None" name="[none:center:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[specialty]" derivation="None" name="[none:specialty:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[month_id]" derivation="None" name="[none:month_id:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[avg_wait_days]" derivation="Avg" name="[avg:avg_wait_days:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[patients]" derivation="Sum" name="[sum:patients:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[wait_change_pct]" derivation="Avg" name="[avg:wait_change_pct:qk]" pivot="key" type="quantitative"/>
+            <column-instance column="[Calc_Estado]" derivation="Attribute" name="[attr:Calc_Estado:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[month_id]" derivation="Month" name="[mn:month_id:ok]" pivot="key" type="ordinal"/>
+            <column-instance column="[source_file]" derivation="Attribute" name="[attr:source_file:nk]" pivot="key" type="nominal"/>
+            <column-instance column="[Calc_SP_Umbral_Volumen]" derivation="Min" name="[min:Calc_SP_Umbral_Volumen:qk]" pivot="key" type="quantitative"/>
+          </datasource-dependencies>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:center:nk]">
+            <groupfilter function="member" level="[none:center:nk]" member="&quot;Hospital de la Santa Creu i Sant Pau&quot;"/>
+          </filter>
+          <filter class="categorical" column="[dw_tfg_listas_espera].[none:specialty:nk]">
+            <groupfilter function="member" level="[none:specialty:nk]" member="&quot;Ecografia ginecològica&quot;"/>
+          </filter>
+          <filter class="quantitative" column="[dw_tfg_listas_espera].[none:month_id:qk]" included-values="in-range">
+            <min>#2026-06-01#</min>
+            <max>#2026-07-01#</max>
+          </filter>
+          <slices>
+            <column>[dw_tfg_listas_espera].[none:center:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:specialty:nk]</column>
+            <column>[dw_tfg_listas_espera].[none:month_id:qk]</column>
+          </slices>
+          <aggregation value="true"/>
+        </view>
+        <style>
+          <style-rule element="axis">
+            <encoding attr="space" class="0" field="[dw_tfg_listas_espera].[sum:patients:qk]" field-type="quantitative" max="35" min="0" range-type="fixed" scope="rows" type="space"/>
+            <format attr="title" value="Pacientes" field="[dw_tfg_listas_espera].[sum:patients:qk]"/>
+            <format attr="font-size" value="11"/>
+          </style-rule>
+          <style-rule element="header">
+            <format attr="font-size" value="11"/>
+          </style-rule>
+          <style-rule element="label">
+            <format attr="text-format" value="n0" field="[dw_tfg_listas_espera].[sum:patients:qk]"/>
+            <format attr="font-size" value="12"/>
+          </style-rule>
+          <style-rule element="refline">
+            <format attr="stroke-color" value="#777777" id="refline0"/>
+            <format attr="stroke-size" value="1" id="refline0"/>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option="selection-relaxation-allow">
+            <view>
+              <breakdown value="auto"/>
+            </view>
+            <mark class="Line"/>
+            <encodings>
+              <text column="[dw_tfg_listas_espera].[sum:patients:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[avg:avg_wait_days:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[avg:wait_change_pct:qk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[attr:Calc_Estado:nk]"/>
+              <tooltip column="[dw_tfg_listas_espera].[attr:source_file:nk]"/>
+              <lod column="[dw_tfg_listas_espera].[min:Calc_SP_Umbral_Volumen:qk]"/>
+            </encodings>
+            <reference-line axis-column="[dw_tfg_listas_espera].[sum:patients:qk]" enable-instant-analytics="true" formula="average" id="refline0" label-type="none" scope="per-table" value-column="[dw_tfg_listas_espera].[min:Calc_SP_Umbral_Volumen:qk]" z-order="1"/>
+            <customized-tooltip>
+              <formatted-text>
+                <run bold="true">Ecografía ginecológica · Sant Pau
+</run>
+                <run>Mes   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[mn:month_id:ok]&gt; 
+</run>
+                <run>Pacientes pendientes   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[sum:patients:qk]&gt; 
+</run>
+                <run>Espera media (días)   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:avg_wait_days:qk]&gt; 
+</run>
+                <run>Variación frente al mes anterior (%)   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[avg:wait_change_pct:qk]&gt; 
+</run>
+                <run>Estado   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[attr:Calc_Estado:nk]&gt; 
+</run>
+                <run>Fichero de origen   </run>
+                <run bold="true">&lt;[dw_tfg_listas_espera].[attr:source_file:nk]&gt; </run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element="mark">
+                <format attr="mark-color" value="#262626"/>
+                <format attr="mark-labels-show" value="true"/>
+                <format attr="mark-labels-mode" value="all"/>
+                <format attr="mark-labels-cull" value="false"/>
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[dw_tfg_listas_espera].[sum:patients:qk]</rows>
+        <cols>[dw_tfg_listas_espera].[mn:month_id:ok]</cols>
+      </table>
+      <simple-id uuid="{767D8EC8-D1D5-4DC9-8DF6-27FF0F27BAD5}"/>
+    </worksheet>
   </worksheets>
   <dashboards>
     <dashboard name='1 Visión general'>
@@ -3026,14 +3418,25 @@
               </zone-style>
             </zone>
             <zone h='74068' id='65' param='horz' type-v2='layout-flow' w='100000' x='0' y='23955'>
-              <zone h='74068' id='63' name='1. Evolución' w='46107' x='0' y='23955'>
-                <layout-cache minheight='199' minwidth='250' type-h='scalable' type-w='scalable' />
-                <zone-style>
-                  <format attr='border-color' value='#444444' />
-                  <format attr='border-style' value='none' />
-                  <format attr='border-width' value='0' />
-                  <format attr='margin' value='6' />
-                </zone-style>
+              <zone h="74068" id="81" param="vert" type-v2="layout-flow" w="46107" x="0" y="23955">
+                <zone h="36162" id="63" name="1. Evolución" w="46107" x="0" y="23955">
+                  <layout-cache minheight="199" minwidth="250" type-h="scalable" type-w="scalable"/>
+                  <zone-style>
+                    <format attr="border-color" value="#444444"/>
+                    <format attr="border-style" value="none"/>
+                    <format attr="border-width" value="0"/>
+                    <format attr="margin" value="6"/>
+                  </zone-style>
+                </zone>
+                <zone h="37906" id="82" name="10. Tomografía en Sant Camil" w="46107" x="0" y="60117">
+                  <layout-cache minheight="199" minwidth="250" type-h="scalable" type-w="scalable"/>
+                  <zone-style>
+                    <format attr="border-color" value="#444444"/>
+                    <format attr="border-style" value="none"/>
+                    <format attr="border-width" value="0"/>
+                    <format attr="margin" value="6"/>
+                  </zone-style>
+                </zone>
               </zone>
               <zone h='74068' id='64' name='4. Posición en grupo' w='53893' x='46107' y='23955'>
                 <layout-cache fixed-size-h='3859' minwidth='359' type-h='fixed' type-w='scalable' />
@@ -3189,8 +3592,110 @@
       </zones>
       <simple-id uuid='{9A0D2373-9B51-422A-BD2A-055A98E74DDF}' />
     </dashboard>
+    <dashboard name="Ilustración 23 - Ecografías de Sant Pau">
+      <style/>
+      <size maxheight="488" maxwidth="900" minheight="488" minwidth="900"/>
+      <datasources>
+        <datasource name="dw_tfg_listas_espera"/>
+      </datasources>
+      <zones>
+        <zone id="1" x="0" y="0" w="100000" h="100000" type-v2="layout-basic">
+          <zone id="2" x="0" y="0" w="100000" h="100000" param="vert" type-v2="layout-flow">
+            <zone id="3" x="0" y="0" w="100000" h="11270" forceUpdate="true" type-v2="text" fixed-size="55" is-fixed="true">
+              <formatted-text>
+                <run fontsize="17" fontcolor="#181818" bold="true">Hospital de la Santa Creu i Sant Pau · 2026</run>
+              </formatted-text>
+              <zone-style>
+                <format attr="margin" value="10"/>
+                <format attr="background-color" value="#ffffff"/>
+              </zone-style>
+            </zone>
+            <zone id="4" x="0" y="11270" w="100000" h="81557" param="horz" type-v2="layout-flow">
+              <zone id="20" x="0" y="11270" w="50000" h="81557" param="vert" type-v2="layout-flow" fixed-size="450" is-fixed="true">
+                <zone id="5" x="0" y="11270" w="50000" h="56557" name="11. Sant Pau - Ecografía abdominal">
+                  <layout-cache minheight="180" minwidth="220" type-h="scalable" type-w="scalable"/>
+                  <zone-style>
+                    <format attr="margin" value="7"/>
+                  </zone-style>
+                </zone>
+                <zone id="8" x="0" y="67827" w="50000" h="25000" forceUpdate="true" type-v2="text" fixed-size="122" is-fixed="true">
+                  <formatted-text>
+                    <run fontsize="13" fontcolor="#181818" bold="true">Mayo de 2026 · Evaluable, sin alerta</run>
+                    <run fontsize="12" fontcolor="#181818">
+De 50 a 55 días (+10,00 %). La regla exige tres subidas consecutivas superiores al 10 %.</run>
+                    <run fontsize="12" fontcolor="#181818">
+Aporta 1 serie evaluable y 0 alertas al recuento de mayo.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="margin" value="9"/>
+                    <format attr="background-color" value="#ffffff"/>
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone id="21" x="50000" y="11270" w="50000" h="81557" param="vert" type-v2="layout-flow">
+                <zone id="6" x="50000" y="11270" w="50000" h="56557" name="12. Sant Pau - Ecografía ginecológica">
+                  <layout-cache minheight="180" minwidth="220" type-h="scalable" type-w="scalable"/>
+                  <zone-style>
+                    <format attr="margin" value="7"/>
+                  </zone-style>
+                </zone>
+                <zone id="9" x="50000" y="67827" w="50000" h="25000" forceUpdate="true" type-v2="text" fixed-size="122" is-fixed="true">
+                  <formatted-text>
+                    <run fontsize="13" fontcolor="#181818" bold="true">Julio de 2026 · No evaluable</run>
+                    <run fontsize="12" fontcolor="#181818">
+La espera pasa de 14 a 18 días. Con 19 pacientes en julio, queda por debajo del mínimo de 20.</run>
+                    <run fontsize="12" fontcolor="#181818">
+Queda fuera del denominador de julio y aporta 0 alertas.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr="margin" value="9"/>
+                    <format attr="background-color" value="#ffffff"/>
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone id="10" x="0" y="92827" w="100000" h="7173" forceUpdate="true" type-v2="text" fixed-size="35" is-fixed="true">
+              <formatted-text>
+                <run fontsize="10" fontcolor="#181818">Elaboración propia en Tableau · CatSalut, listas de espera de pruebas diagnósticas · dw.v_dashboard</run>
+              </formatted-text>
+              <zone-style>
+                <format attr="margin" value="6"/>
+                <format attr="background-color" value="#ffffff"/>
+              </zone-style>
+            </zone>
+          </zone>
+        </zone>
+      </zones>
+      <simple-id uuid="{6DE8D99B-3B3F-4EA1-B005-F936E2EEAF68}"/>
+    </dashboard>
   </dashboards>
   <windows source-height='30'>
+    <window class="worksheet" name="10. Tomografía en Sant Camil">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages"/>
+            <card type="filters"/>
+            <card type="marks"/>
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns"/>
+          </strip>
+          <strip size="2147483647">
+            <card type="rows"/>
+          </strip>
+          <strip size="31">
+            <card type="title"/>
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view"/>
+      </viewpoint>
+      <simple-id uuid="{1FCB021C-68BA-46EE-9A02-6FF9D1CF2D96}"/>
+    </window>
     <window class='worksheet' name='1. Evolución'>
       <cards>
         <edge name='bottom'>
@@ -3652,6 +4157,9 @@
     </window>
     <window class='dashboard' name='4 Detalle por centro'>
       <viewpoints>
+        <viewpoint name="10. Tomografía en Sant Camil">
+          <zoom type="entire-view"/>
+        </viewpoint>
         <viewpoint name='1. Evolución'>
           <zoom type='fit-width' />
         </viewpoint>
@@ -3703,6 +4211,70 @@
       <viewpoints />
       <active id='4' />
       <simple-id uuid='{4148D75A-655B-46AC-A716-3A13CFC51BE4}' />
+    </window>
+    <window class="worksheet" name="11. Sant Pau - Ecografía abdominal">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages"/>
+            <card type="filters"/>
+            <card type="marks"/>
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns"/>
+          </strip>
+          <strip size="2147483647">
+            <card type="rows"/>
+          </strip>
+          <strip size="31">
+            <card type="title"/>
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view"/>
+      </viewpoint>
+      <simple-id uuid="{0B965375-9E00-4228-8163-D8989DA2E4FC}"/>
+    </window>
+    <window class="worksheet" name="12. Sant Pau - Ecografía ginecológica">
+      <cards>
+        <edge name="left">
+          <strip size="160">
+            <card type="pages"/>
+            <card type="filters"/>
+            <card type="marks"/>
+          </strip>
+        </edge>
+        <edge name="top">
+          <strip size="2147483647">
+            <card type="columns"/>
+          </strip>
+          <strip size="2147483647">
+            <card type="rows"/>
+          </strip>
+          <strip size="31">
+            <card type="title"/>
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type="entire-view"/>
+      </viewpoint>
+      <simple-id uuid="{F96242D5-988A-4E0E-87CD-A676F4502867}"/>
+    </window>
+    <window class="dashboard" name="Ilustración 23 - Ecografías de Sant Pau">
+      <viewpoints>
+        <viewpoint name="11. Sant Pau - Ecografía abdominal">
+          <zoom type="entire-view"/>
+        </viewpoint>
+        <viewpoint name="12. Sant Pau - Ecografía ginecológica">
+          <zoom type="entire-view"/>
+        </viewpoint>
+      </viewpoints>
+      <active id="5"/>
+      <simple-id uuid="{CB0F8035-5B68-484D-AF3D-2AA810967606}"/>
     </window>
   </windows>
   <thumbnails>

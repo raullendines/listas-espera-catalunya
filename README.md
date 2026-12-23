@@ -34,6 +34,7 @@ Abre JupyterLab desde `code/notebooks/` con el intérprete de `code/.venv`. En m
 | [02 · Preparación Excel y XML](notebooks/02_preparacion_xml_excel.ipynb) | Interpreta las hojas históricas y separa filas de detalle y subtotales. |
 | [03 · Análisis exploratorio](notebooks/03_analisis_exploratorio.ipynb) | Armoniza las tres fuentes, guarda la [serie unificada](data/procesados/serie_unificada.csv.gz) y genera las figuras en `data/figuras/`. |
 | [04 · Carga del almacén](notebooks/04_carga_dw.ipynb) | Ejecuta y comprueba la carga del esquema `dw` por etapas. |
+| [05 · Niveles de alerta](notebooks/05_niveles_alerta.ipynb) | Clasifica las alertas por gravedad y comprueba la cobertura de la actividad. Requiere el esquema `dw` cargado. |
 
 Los CSV preparados utilizan UTF-8 y punto y coma. La serie unificada utiliza gzip y se lee directamente con `pandas.read_csv(ruta, sep=";")`.
 

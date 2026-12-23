@@ -141,7 +141,93 @@ FROM evaluables e
 JOIN medianas m USING (month_id, specialty_id, volume_group);
 
 
--- 6. Vista plana para Tableau: la serie mensual con su grupo de volumen y su posición en el grupo.
+-- 6. Umbrales de los niveles de alerta. Son una propuesta de diseño, no categorías del CatSalut.
+--    Volumen: mediana de pacientes pendientes de la lista. Espera: percentiles 75 y 90 del propio tipo,
+--    porque 45 días no significan lo mismo en una neoplasia que en una cirugía de varices.
+--    El periodo de referencia es fijo para que una alerta antigua no cambie de nivel al cargar meses nuevos.
+CREATE OR REPLACE VIEW dw.v_umbral_alerta AS
+WITH referencia AS (
+    SELECT service_type_id, specialty_id, patients, avg_wait_days
+    FROM dw.waiting_list
+    WHERE is_evaluable AND month_id <= DATE '2026-09-01'
+),
+por_lista AS (
+    SELECT service_type_id,
+           percentile_cont(0.5) WITHIN GROUP (ORDER BY patients) AS min_patients
+    FROM referencia
+    GROUP BY service_type_id
+)
+SELECT
+    r.specialty_id,
+    l.min_patients,
+    30 AS min_increase_days,
+    percentile_cont(0.75) WITHIN GROUP (ORDER BY r.avg_wait_days) AS high_wait_days,
+    percentile_cont(0.90) WITHIN GROUP (ORDER BY r.avg_wait_days) AS very_high_wait_days,
+    count(*) AS reference_rows
+FROM referencia r
+JOIN por_lista l USING (service_type_id)
+GROUP BY r.specialty_id, l.min_patients;
+
+
+-- 7. Nivel de cada alerta. La regla de deterioro no cambia: aquí solo se ordenan las filas con is_alert.
+--    1 Bajo: pocos pacientes. 2 Medio: volumen suficiente. 3 Alto: además, espera elevada y 30 días más
+--    que hace tres meses. 4 Crítico: además, espera muy elevada y un aumento mayor que el de su grupo.
+--    El grupo se resume con la mediana de los demás centros. Con menos de tres no hay nivel crítico.
+CREATE OR REPLACE VIEW dw.v_nivel_alerta AS
+WITH serie AS (
+    SELECT w.month_id, w.specialty_id, w.center_id, w.patients, w.avg_wait_days, w.is_alert,
+           lag(w.month_id, 3)      OVER s AS month_3m,
+           lag(w.patients, 3)      OVER s AS patients_3m,
+           lag(w.avg_wait_days, 3) OVER s AS wait_3m
+    FROM dw.waiting_list w
+    WINDOW s AS (PARTITION BY w.specialty_id, w.center_id ORDER BY w.month_id)
+),
+-- Una alerta exige tres subidas seguidas, así que siempre tiene el mes de partida y cumple este filtro.
+cambio AS MATERIALIZED (
+    SELECT s.month_id, s.specialty_id, s.center_id, s.patients, s.avg_wait_days, s.is_alert,
+           g.volume_group,
+           s.avg_wait_days - s.wait_3m                     AS increase_days,
+           100 * (s.avg_wait_days - s.wait_3m) / s.wait_3m AS increase_pct
+    FROM serie s
+    LEFT JOIN dw.v_grupo_volumen g USING (specialty_id, center_id)
+    WHERE s.month_3m = s.month_id - INTERVAL '3 months'
+      AND s.patients >= 20 AND s.patients_3m >= 20 AND s.wait_3m > 0
+),
+comparables AS (
+    SELECT a.month_id, a.specialty_id, a.center_id,
+           count(*) AS peers,
+           percentile_cont(0.5) WITHIN GROUP (ORDER BY o.increase_pct) AS peers_increase_pct
+    FROM cambio a
+    JOIN cambio o ON o.month_id = a.month_id
+                 AND o.specialty_id = a.specialty_id
+                 AND o.volume_group = a.volume_group
+                 AND o.center_id <> a.center_id
+    WHERE a.is_alert
+    GROUP BY a.month_id, a.specialty_id, a.center_id
+),
+clasificadas AS (
+    SELECT a.month_id, a.specialty_id, a.center_id, a.increase_days, a.increase_pct,
+           coalesce(c.peers, 0) AS peers, c.peers_increase_pct,
+           CASE
+               WHEN u.min_patients IS NULL OR a.patients < u.min_patients THEN 1
+               WHEN a.avg_wait_days < u.high_wait_days OR a.increase_days < u.min_increase_days THEN 2
+               WHEN a.avg_wait_days >= u.very_high_wait_days
+                    AND c.peers >= 3 AND a.increase_pct > c.peers_increase_pct THEN 4
+               ELSE 3
+           END AS alert_level
+    FROM cambio a
+    LEFT JOIN dw.v_umbral_alerta u USING (specialty_id)
+    LEFT JOIN comparables c USING (month_id, specialty_id, center_id)
+    WHERE a.is_alert
+)
+SELECT
+    k.*,
+    (ARRAY['Bajo', 'Medio', 'Alto', 'Crítico'])[k.alert_level] AS alert_level_name
+FROM clasificadas k;
+
+
+-- 8. Vista plana para Tableau: la serie mensual con su grupo de volumen, su posición y el nivel de la alerta.
+--    Las columnas de nivel están vacías en las filas sin alerta.
 CREATE OR REPLACE VIEW dw.v_dashboard AS
 SELECT
     s.*,
@@ -149,7 +235,14 @@ SELECT
     g.median_patients_12m,
     p.group_median_wait_days,
     p.centers_in_group,
-    p.position_vs_group_days
+    p.position_vs_group_days,
+    n.alert_level,
+    n.alert_level_name,
+    n.increase_days       AS increase_3m_days,
+    n.increase_pct        AS increase_3m_pct,
+    n.peers               AS peers_3m,
+    n.peers_increase_pct  AS peers_increase_3m_pct
 FROM dw.v_serie_mensual s
 LEFT JOIN dw.v_grupo_volumen  g USING (specialty_id, center_id)
-LEFT JOIN dw.v_posicion_grupo p USING (month_id, specialty_id, center_id);
+LEFT JOIN dw.v_posicion_grupo p USING (month_id, specialty_id, center_id)
+LEFT JOIN dw.v_nivel_alerta   n USING (month_id, specialty_id, center_id);

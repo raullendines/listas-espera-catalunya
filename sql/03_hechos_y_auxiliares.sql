@@ -1,5 +1,5 @@
 -- Tabla de hechos, conciliacion y registro de ejecuciones del esquema dw (tarea a6b).
--- Requiere 01_dimensiones.sql y 02_dimensiones_dependientes.sql. Es idempotente.
+-- Requiere 00_control.sql, 01_dimensiones.sql y 02_dimensiones_dependientes.sql. Es idempotente.
 -- Grano de waiting_list: un tipo de atencion en un centro y un mes (la lista la fija el tipo).
 -- Comprobado en la serie unificada: no hay duplicados por mes, lista, tipo y centro con los nombres publicados.
 
@@ -51,14 +51,16 @@ CREATE TABLE IF NOT EXISTS dw.reconciliation (
     activity_status     text
 );
 
--- Registro por ejecucion y fuente de las filas leidas, cargadas y descartadas (RF03).
--- No esta en la figura 5.1 del diseño de la PEC2: se añade en la PEC3 y se registra como desviacion.
-CREATE TABLE IF NOT EXISTS dw.etl_run (
-    run_id        integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
-    run_at        timestamptz NOT NULL DEFAULT now(),
-    source        text NOT NULL CHECK (source IN ('csv', 'excel', 'xml')),
-    rows_read     integer NOT NULL,
-    rows_loaded   integer NOT NULL,
-    rows_discarded integer NOT NULL,
-    notes         text
-);
+-- Recuento por formato de la ultima carga registrada (RF03). El historial completo esta en control.etl_run.
+CREATE OR REPLACE VIEW dw.etl_run AS
+SELECT
+    r.run_id,
+    r.started_at AS run_at,
+    s.source,
+    s.rows_read,
+    s.rows_loaded,
+    s.rows_discarded,
+    r.notes
+FROM control.etl_run r
+JOIN control.etl_run_source s USING (run_id)
+WHERE r.run_id = (SELECT max(run_id) FROM control.etl_run_source);

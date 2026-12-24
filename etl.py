@@ -16,6 +16,7 @@ DATOS = CODIGO / "data"
 RAW = DATOS / "raw_descargas"
 RUTA_MANIFIESTO = DATOS / "manifiesto" / "manifiesto_raw.csv"
 RUTA_EQUIVALENCIAS = DATOS / "procesados" / "equivalencias_centros.csv"
+RUTA_PLAZOS = DATOS / "procesados" / "plazos_garantizados.csv"
 FORMATOS_HISTORICOS = ("excel", "xml")
 FORMATOS = ("csv", *FORMATOS_HISTORICOS)
 
@@ -105,9 +106,7 @@ TIPOS_LISTA = [
     ("intervenciones_quirurgicas", "Intervenciones quirúrgicas"),
 ]
 
-# Calendario y regla de alerta
-INICIO_CALENDARIO = "2017-06-01"
-FIN_CALENDARIO = "2026-09-01"
+# Regla de alerta
 MIN_PACIENTES_EVALUABLES = 20
 DENOMINADOR_UMBRAL_SUBIDA = 10  # El umbral es 1/10 de la espera del mes anterior.
 MESES_SEGUIDOS_ALERTA = 3
@@ -748,7 +747,17 @@ def leer_exportaciones():
     return publicado
 
 
-# Borra el esquema dw y lo vuelve a crear con los scripts SQL en orden.
+# Avisa de los nombres que aparecen por primera vez en el último mes, para revisar sus equivalencias.
+def avisar_nombres_nuevos(publicado):
+    ultimo_mes = publicado["mes"].max()
+    for columna in ["region", "centro_canonico", "tipo_canonico"]:
+        primer_mes = publicado.groupby(columna)["mes"].min()
+        nuevos = list(primer_mes[primer_mes == ultimo_mes].index)
+        if nuevos:
+            print(f"  Revisar: {columna} sin publicar antes de {ultimo_mes:%Y-%m}: {nuevos}")
+
+
+# Borra el esquema dw y lo vuelve a crear con los scripts SQL en orden. El esquema control se conserva.
 def crear_esquema():
     scripts = sorted((CODIGO / "sql").glob("*.sql"))
     with psycopg.connect() as conn:
@@ -771,14 +780,14 @@ def cargar_regiones(publicado):
     return regiones
 
 
-# Carga el calendario mensual y marca los meses con datos en al menos una lista.
+# Carga el calendario entre el primer y el último mes publicado y marca los meses con datos en alguna lista.
 def cargar_calendario(publicado):
     meses_con_datos = publicado["mes"].unique()
-    calendario = pd.DataFrame({"month_id": pd.date_range(INICIO_CALENDARIO, FIN_CALENDARIO, freq="MS")})
-    calendario["is_published"] = calendario["month_id"].isin(meses_con_datos)
+    if meses_con_datos.max() > pd.Timestamp.today():
+        raise ValueError(f"Hay datos de un mes futuro: {meses_con_datos.max():%Y-%m}")
 
-    if calendario["is_published"].sum() != len(meses_con_datos):
-        raise ValueError("Hay meses con datos fuera del calendario")
+    calendario = pd.DataFrame({"month_id": pd.date_range(meses_con_datos.min(), meses_con_datos.max(), freq="MS")})
+    calendario["is_published"] = calendario["month_id"].isin(meses_con_datos)
 
     filas = [(mes.date(), bool(con_datos)) for mes, con_datos in calendario.itertuples(index=False, name=None)]
     cargar("insert into dw.time (month_id, is_published) values (%s, %s)", filas)
@@ -820,18 +829,36 @@ def cargar_centros(publicado):
     return alias
 
 
-# Carga los tipos de cada lista con su primer y último mes de aparición.
+# Lee los plazos máximos garantizados, que solo existen en intervenciones quirúrgicas.
+def leer_plazos():
+    plazos = pd.read_csv(RUTA_PLAZOS, sep=SEPARADOR_CSV, dtype={"plazo_dias": "Int64"})
+    return plazos[["tipo_canonico", "plazo_dias"]].assign(lista="intervenciones_quirurgicas")
+
+
+# Carga los tipos de cada lista con su plazo garantizado y su primer y último mes de aparición.
 def cargar_tipos_intervencion(publicado):
     tipos = publicado.groupby(["lista", "tipo_canonico"], as_index=False).agg(
         primer_mes=("mes", "min"), ultimo_mes=("mes", "max")
     )
+    plazos = leer_plazos()
+    desconocidos = set(plazos["tipo_canonico"]) - set(tipos["tipo_canonico"])
+    if desconocidos:
+        raise ValueError(f"Plazos de tipos que no existen en los datos: {sorted(desconocidos)}")
+    tipos = tipos.merge(plazos, on=["lista", "tipo_canonico"], how="left", validate="one_to_one")
+
     filas = [
-        (tipo.tipo_canonico, tipo.primer_mes.date(), tipo.ultimo_mes.date(), tipo.lista)
+        (
+            tipo.tipo_canonico,
+            None if pd.isna(tipo.plazo_dias) else int(tipo.plazo_dias),
+            tipo.primer_mes.date(),
+            tipo.ultimo_mes.date(),
+            tipo.lista,
+        )
         for tipo in tipos.itertuples()
     ]
     cargar("""
-        insert into dw.specialty (service_type_id, canonical_name, first_month, last_month)
-        select service_type_id, %s, %s, %s from dw.service_type where code = %s
+        insert into dw.specialty (service_type_id, canonical_name, guaranteed_deadline_days, first_month, last_month)
+        select service_type_id, %s, %s, %s, %s from dw.service_type where code = %s
     """, filas)
     return tipos
 
@@ -912,20 +939,37 @@ def cargar_hechos(hechos):
     copiar("waiting_list", hechos, COLUMNAS_HECHOS_DW)
 
 
-# Registra por formato cuántas filas se leyeron, se cargaron y se descartaron.
-def registrar_ejecucion(publicado):
-    leidas = publicado["fuente"].value_counts()
+# Abre una ejecución en el historial de cargas y devuelve su número.
+def iniciar_ejecucion(notas):
+    with psycopg.connect() as conn:
+        conn.execute((CODIGO / "sql" / "00_control.sql").read_text(encoding="utf-8"))
+        return conn.execute("insert into control.etl_run (notes) values (%s) returning run_id", (notas,)).fetchone()[0]
+
+
+# Registra por formato cuántos ficheros y filas se leyeron, se cargaron y se descartaron.
+def registrar_ejecucion(publicado, run_id):
+    fuentes = publicado.groupby("fuente").agg(ficheros=("archivo_origen", "nunique"), leidas=("mes", "size"))
     cargadas = leer("select source, count(*) as n from dw.waiting_list group by source").set_index("source")["n"]
 
     filas = []
     for fuente in FORMATOS:
-        n_leidas = int(leidas[fuente])
+        n_leidas = int(fuentes.loc[fuente, "leidas"])
         n_cargadas = int(cargadas[fuente])
-        filas.append((fuente, n_leidas, n_cargadas, n_leidas - n_cargadas, "Carga completa desde etl.py"))
+        n_ficheros = int(fuentes.loc[fuente, "ficheros"])
+        filas.append((run_id, fuente, n_ficheros, n_leidas, n_cargadas, n_leidas - n_cargadas))
     cargar("""
-        insert into dw.etl_run (source, rows_read, rows_loaded, rows_discarded, notes)
-        values (%s, %s, %s, %s, %s)
+        insert into control.etl_run_source (run_id, source, source_files, rows_read, rows_loaded, rows_discarded)
+        values (%s, %s, %s, %s, %s, %s)
     """, filas)
+    cargar("update control.etl_run set first_month = %s, last_month = %s where run_id = %s",
+           [(publicado["mes"].min().date(), publicado["mes"].max().date(), run_id)])
+
+
+# Cierra la ejecución como completada o, si recibe un error, como fallida.
+def cerrar_ejecucion(run_id, error=None):
+    estado = "failed" if error else "completed"
+    cargar("update control.etl_run set status = %s, error = %s, finished_at = now() where run_id = %s",
+           [(estado, error, run_id)])
 
 
 # Reúne las conciliaciones de los tres formatos y las carga en dw.reconciliation.
@@ -976,8 +1020,9 @@ def resumen():
 
 
 # Comprueba las huellas antes de reconstruir dw desde las exportaciones.
-def cargar_dw():
+def cargar_dw(run_id):
     publicado = leer_exportaciones()
+    avisar_nombres_nuevos(publicado)
     comprobados = comprobar_huellas(publicado)
     print(f"  {comprobados} ficheros de origen con la huella del manifiesto")
 
@@ -985,12 +1030,12 @@ def cargar_dw():
     cargar_dimensiones(publicado)
     hechos = preparar_hechos(publicado)
     cargar_hechos(hechos)
-    registrar_ejecucion(publicado)
+    registrar_ejecucion(publicado, run_id)
     cargar_conciliacion()
 
 
 # Lee los archivos RAW, guarda las exportaciones y el manifiesto y reconstruye dw.
-def reconstruir_dw():
+def reconstruir_dw(run_id):
     print("1. Lectores")
     # Las exportaciones empiezan cuando han terminado los tres lectores.
     salidas = {"csv": leer_csv(), "excel": leer_excel(), "xml": leer_xml()}
@@ -1002,10 +1047,22 @@ def reconstruir_dw():
     print(f"  {len(manifiesto)} ficheros")
 
     print("3. Carga del esquema dw")
-    cargar_dw()
+    cargar_dw(run_id)
     for tabla, filas in resumen().items():
         print(f"  dw.{tabla}: {filas}")
 
 
+# Ejecuta el ETL completo y deja constancia en el historial tanto si termina como si falla.
+def ejecutar():
+    run_id = iniciar_ejecucion("Carga completa desde etl.py")
+    try:
+        reconstruir_dw(run_id)
+    except BaseException as error:
+        cerrar_ejecucion(run_id, f"{type(error).__name__}: {error}")
+        raise
+    cerrar_ejecucion(run_id)
+    print(f"Ejecución {run_id} registrada en control.etl_run")
+
+
 if __name__ == "__main__":
-    reconstruir_dw()
+    ejecutar()

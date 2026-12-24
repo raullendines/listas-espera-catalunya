@@ -45,6 +45,22 @@ Utiliza una base PostgreSQL dedicada al proyecto y un usuario con permisos para 
 
 Desde `code/`, ejecuta `.venv/bin/python etl.py` en macOS o `.\.venv\Scripts\python.exe etl.py` en Windows. Los tres lectores preparan las exportaciones, se genera el manifiesto y se comprueban las huellas antes de la carga. Los scripts de [sql/](sql/) definen las tablas y las vistas de indicadores.
 
+### Añadir un mes nuevo
+
+1. Guarda los seis CSV en la carpeta de su lista o grupo quirúrgico, dentro de [data/raw_descargas/](data/raw_descargas/README.md). Los nombres `llistesEspera (N).csv` se repiten cada año, así que utiliza una subcarpeta con el año, por ejemplo `consultas_externas/2026/llistesEspera (10).csv`.
+2. Ejecuta `etl.py`. El calendario llega hasta el último mes con datos, sin cambiar el código.
+3. Lee los avisos `Revisar:`. Indican los centros, regiones o prestaciones que aparecen por primera vez. Si un centro es otro nombre de uno conocido, añádelo a [equivalencias_centros.csv](data/procesados/equivalencias_centros.csv) y repite la ejecución.
+
+### Historial de cargas
+
+El esquema `control` se conserva cuando `dw` se reconstruye. `control.etl_run` guarda una fila por ejecución con sus fechas, el periodo cargado, el estado (`running`, `completed` o `failed`) y el error si lo hubo. `control.etl_run_source` guarda los ficheros y las filas leídas, cargadas y descartadas por formato. La vista `dw.etl_run` muestra la última carga. Para consultar todas:
+
+```sql
+select * from control.etl_run left join control.etl_run_source using (run_id) order by run_id, source;
+```
+
+Los [plazos garantizados](data/procesados/README.md) se cargan desde un CSV con sus fuentes documentadas.
+
 ## Abrir el libro en Tableau
 
 Abre el [libro principal](<tableau/TFG - Business Intelligence para el análisis de la presión asistencial en Cataluña.twb>) en Tableau Desktop. El libro utiliza la [extracción local](data/tableau_datos/dw_tfg_listas_espera.hyper) de la vista PostgreSQL `dw.v_dashboard`. La [guía de Tableau](tableau/guia_dashboard_tableau.md) explica cómo actualizar la extracción y comprobar los indicadores.

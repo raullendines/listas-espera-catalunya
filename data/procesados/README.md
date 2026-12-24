@@ -1,0 +1,28 @@
+# Tablas de apoyo y serie unificada
+
+| Archivo | Contenido |
+|---|---|
+| [equivalencias_centros.csv](equivalencias_centros.csv) | Nombres publicados que corresponden a un mismo centro, con motivo y confianza. |
+| [plazos_garantizados.csv](plazos_garantizados.csv) | Plazo máximo de acceso garantizado, en días, de cada tipo de intervención que lo tiene. |
+| [serie_unificada.csv.gz](serie_unificada.csv.gz) | Detalle de las tres fuentes en una sola tabla. |
+
+## Plazos garantizados
+
+`etl.py` copia `plazo_dias` en `dw.specialty.guaranteed_deadline_days`. La vista `dw.v_dashboard` ya incluye ese campo. Lo tienen 27 de los 87 tipos quirúrgicos. Las consultas externas, las pruebas diagnósticas y el resto de intervenciones quedan vacías, porque sus plazos de referencia dependen de la prioridad clínica de cada paciente y los datos no la publican.
+
+| Plazo | Tipos | Fuente |
+|---|---|---|
+| 45 días | 20 grupos oncológicos | [Anexo de listas de espera, diciembre de 2016](https://govern.cat/govern/docs/2017/03/03/13/34/6e10728d-efb9-4b4a-b647-94ccb8363508.pdf), páginas 2 y 5. La página 5 enumera los 20 grupos con los mismos nombres que los datos, salvo variantes de redacción. |
+| 60 días | Neoplasia de próstata | El mismo anexo, página 2. |
+| 90 días | Cirugía coronaria y valvular abiertas | El mismo anexo, páginas 2 y 4. Se asigna a las dos que el CatSalut publica en el grupo de cirugía cardíaca. Las percutáneas se publican con las intervenciones de referencia y quedan vacías. |
+| 180 días | Cataratas, prótesis de rodilla y prótesis de cadera | El mismo anexo, página 2. |
+| 180 días | Reconstrucción mamaria diferida primaria | [Nota del Govern, 3/10/2022](https://govern.cat/salapremsa/notes-premsa/444902/salut-garanteix-reconstruccio-mamaria-despres-una-mastectomia-total-periode-inferior-180-dies). La [orden se aprobó el 6/02/2023](https://www.oncolliga.cat/salut-aprova-per-fi-que-les-reconstruccions-de-pit-despres-dun-cancer-es-facin-en-menys-de-sis-mesos/), según Oncolliga. |
+
+La base legal es el Decret 354/2002, actualizado por la [Ordre SLT/101/2015](https://vlex.es/vid/orden-slt-101-2015-568173094). El texto completo de su anexo no se ha podido consultar. La [Ordre SLT/102/2015](https://www.comb.cat/Upload/Documents/6/0/6066.PDF), que fija los plazos de referencia, excluye en el artículo 1.3 las intervenciones con plazo garantizado.
+
+### Límites
+
+- **Vejiga.** Queda sin plazo. La [nota del Govern del 9/02/2015](https://govern.cat/gov/notes-premsa/280199/el-departament-de-salut-amplia-de-14-a-27-les-operacions-amb-temps-maxim-d-espera-garantit) da 60 días solo a la no infiltrante, el anexo de 2016 da 60 a toda la vejiga y los datos no separan ambos casos.
+- **Piel.** El plazo de 45 días no cubre los epiteliomas basocelulares, según el anexo de 2016. Los datos no indican si la fila los incluye.
+- **Vigencia.** Los plazos de 2015 cubren toda la serie, que empieza en 2017-06. La reconstrucción mamaria solo se publica desde 2023-11, después de quedar garantizada.
+- **No mide cumplimiento.** El plazo se aplica a cada paciente y los datos dan una espera media. Una media inferior al plazo puede incluir pacientes que lo superan. En el dashboard debe presentarse como línea de referencia.

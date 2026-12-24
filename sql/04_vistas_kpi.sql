@@ -173,6 +173,9 @@ GROUP BY r.specialty_id, l.min_patients;
 --    1 Bajo: pocos pacientes. 2 Medio: volumen suficiente. 3 Alto: además, espera elevada y 30 días más
 --    que hace tres meses. 4 Crítico: además, espera muy elevada y un aumento mayor que el de su grupo.
 --    El grupo se resume con la mediana de los demás centros. Con menos de tres no hay nivel crítico.
+--    alert_scope separa el deterioro propio del generalizado. El sistema es la mediana de los demás centros
+--    de Cataluña en el mismo tipo y mes. Es propio si, descontada esa evolución, la espera aún ha subido
+--    más de un 33,1 %, que es lo mínimo que acumulan tres subidas del 10 % (1,1 al cubo).
 CREATE OR REPLACE VIEW dw.v_nivel_alerta AS
 WITH serie AS (
     SELECT w.month_id, w.specialty_id, w.center_id, w.patients, w.avg_wait_days, w.is_alert,
@@ -205,6 +208,17 @@ comparables AS (
     WHERE a.is_alert
     GROUP BY a.month_id, a.specialty_id, a.center_id
 ),
+sistema AS (
+    SELECT a.month_id, a.specialty_id, a.center_id,
+           count(*) AS system_peers,
+           percentile_cont(0.5) WITHIN GROUP (ORDER BY o.increase_pct) AS system_increase_pct
+    FROM cambio a
+    JOIN cambio o ON o.month_id = a.month_id
+                 AND o.specialty_id = a.specialty_id
+                 AND o.center_id <> a.center_id
+    WHERE a.is_alert
+    GROUP BY a.month_id, a.specialty_id, a.center_id
+),
 clasificadas AS (
     SELECT a.month_id, a.specialty_id, a.center_id, a.increase_days, a.increase_pct,
            coalesce(c.peers, 0) AS peers, c.peers_increase_pct,
@@ -214,10 +228,17 @@ clasificadas AS (
                WHEN a.avg_wait_days >= u.very_high_wait_days
                     AND c.peers >= 3 AND a.increase_pct > c.peers_increase_pct THEN 4
                ELSE 3
-           END AS alert_level
+           END AS alert_level,
+           s.system_increase_pct,
+           CASE
+               WHEN s.system_peers IS NULL OR s.system_peers < 3 THEN NULL
+               WHEN 100 + a.increase_pct > 1.331 * (100 + s.system_increase_pct) THEN 'Propio'
+               ELSE 'Generalizado'
+           END AS alert_scope
     FROM cambio a
     LEFT JOIN dw.v_umbral_alerta u USING (specialty_id)
     LEFT JOIN comparables c USING (month_id, specialty_id, center_id)
+    LEFT JOIN sistema s USING (month_id, specialty_id, center_id)
     WHERE a.is_alert
 )
 SELECT
@@ -241,7 +262,9 @@ SELECT
     n.increase_days       AS increase_3m_days,
     n.increase_pct        AS increase_3m_pct,
     n.peers               AS peers_3m,
-    n.peers_increase_pct  AS peers_increase_3m_pct
+    n.peers_increase_pct  AS peers_increase_3m_pct,
+    n.system_increase_pct AS system_increase_3m_pct,
+    n.alert_scope
 FROM dw.v_serie_mensual s
 LEFT JOIN dw.v_grupo_volumen  g USING (specialty_id, center_id)
 LEFT JOIN dw.v_posicion_grupo p USING (month_id, specialty_id, center_id)

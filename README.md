@@ -35,6 +35,7 @@ Abre JupyterLab desde `code/notebooks/` con el intérprete de `code/.venv`. En m
 | [03 · Análisis exploratorio](notebooks/03_analisis_exploratorio.ipynb) | Armoniza las tres fuentes, guarda la [serie unificada](data/procesados/serie_unificada.csv.gz) y genera las figuras en `data/figuras/`. |
 | [04 · Carga del almacén](notebooks/04_carga_dw.ipynb) | Ejecuta y comprueba la carga del esquema `dw` por etapas. |
 | [05 · Niveles de alerta](notebooks/05_niveles_alerta.ipynb) | Clasifica las alertas por gravedad y comprueba la cobertura de la actividad. Requiere el esquema `dw` cargado. |
+| [06 · Grupos y utilidad de las alertas](notebooks/06_grupos_y_utilidad_alertas.ipynb) | Compara los grupos por pacientes pendientes y por actividad, y separa las alertas propias de las generalizadas. Requiere el esquema `dw` cargado. |
 
 Los CSV preparados utilizan UTF-8 y punto y coma. La serie unificada utiliza gzip y se lee directamente con `pandas.read_csv(ruta, sep=";")`.
 

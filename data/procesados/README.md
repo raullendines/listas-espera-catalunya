@@ -16,13 +16,18 @@
 | 60 días | Neoplasia de próstata | El mismo anexo, página 2. |
 | 90 días | Cirugía coronaria y valvular abiertas | El mismo anexo, páginas 2 y 4. Se asigna a las dos que el CatSalut publica en el grupo de cirugía cardíaca. Las percutáneas se publican con las intervenciones de referencia y quedan vacías. |
 | 180 días | Cataratas, prótesis de rodilla y prótesis de cadera | El mismo anexo, página 2. |
-| 180 días | Reconstrucción mamaria diferida primaria | [Nota del Govern, 3/10/2022](https://govern.cat/salapremsa/notes-premsa/444902/salut-garanteix-reconstruccio-mamaria-despres-una-mastectomia-total-periode-inferior-180-dies). La [orden se aprobó el 6/02/2023](https://www.oncolliga.cat/salut-aprova-per-fi-que-les-reconstruccions-de-pit-despres-dun-cancer-es-facin-en-menys-de-sis-mesos/), según Oncolliga. |
+| 180 días | Reconstrucción mamaria diferida primaria | [Nota del Govern, 3/10/2022](https://govern.cat/salapremsa/notes-premsa/444902/salut-garanteix-reconstruccio-mamaria-despres-una-mastectomia-total-periode-inferior-180-dies). La incorpora la Ordre SLT/21/2023. |
 
-La base legal es el Decret 354/2002, actualizado por la [Ordre SLT/101/2015](https://vlex.es/vid/orden-slt-101-2015-568173094). El texto completo de su anexo no se ha podido consultar. La [Ordre SLT/102/2015](https://www.comb.cat/Upload/Documents/6/0/6066.PDF), que fija los plazos de referencia, excluye en el artículo 1.3 las intervenciones con plazo garantizado.
+La base legal es el Decret 354/2002. Su anexo 1 lo actualizaron dos órdenes, leídas en el DOGC:
+
+- [Ordre SLT/101/2015](http://portaldogc.gencat.cat/utilsEADOP/AppJava/PdfProviderServlet?documentId=692398&type=01&language=ca_ES) (DOGC 6862, 30/04/2015). Respalda 26 de los 27 plazos. Fija los de 45 y 60 días para las intervenciones oncológicas en conjunto, así que la lista de los 20 grupos procede del anexo de 2016.
+- [Ordre SLT/21/2023](https://dogc.gencat.cat/ca/document-del-dogc/?documentId=951506) (DOGC 8851, 9/02/2023), con su [corrección](https://dogc.gencat.cat/ca/document-del-dogc/?documentId=953366). Añade la reconstrucción de mama primaria al apartado D del anexo 1 y entra en vigor a los seis meses de publicarse.
+
+La [Ordre SLT/102/2015](https://www.comb.cat/Upload/Documents/6/0/6066.PDF), que fija los plazos de referencia, excluye en el artículo 1.3 las intervenciones con plazo garantizado.
 
 ### Límites
 
-- **Vejiga.** Queda sin plazo. La [nota del Govern del 9/02/2015](https://govern.cat/gov/notes-premsa/280199/el-departament-de-salut-amplia-de-14-a-27-les-operacions-amb-temps-maxim-d-espera-garantit) da 60 días solo a la no infiltrante, el anexo de 2016 da 60 a toda la vejiga y los datos no separan ambos casos.
+- **Vejiga.** Queda sin plazo. La Ordre SLT/101/2015 da 60 días a toda la vejiga, sin distinguir la infiltrante. La [nota del Govern del 9/02/2015](https://govern.cat/gov/notes-premsa/280199/el-departament-de-salut-amplia-de-14-a-27-les-operacions-amb-temps-maxim-d-espera-garantit) da 60 días solo a la no infiltrante, el anexo de 2016 da 60 a toda la vejiga y los datos no separan ambos casos.
 - **Piel.** El plazo de 45 días no cubre los epiteliomas basocelulares, según el anexo de 2016. Los datos no indican si la fila los incluye.
 - **Vigencia.** Los plazos de 2015 cubren toda la serie, que empieza en 2017-06. La reconstrucción mamaria solo se publica desde 2023-11, después de quedar garantizada.
 - **No mide cumplimiento.** El plazo se aplica a cada paciente y los datos dan una espera media. Una media inferior al plazo puede incluir pacientes que lo superan. En el dashboard debe presentarse como línea de referencia.

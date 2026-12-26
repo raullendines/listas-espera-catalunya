@@ -10,11 +10,11 @@ Abre el [libro principal](<TFG - Business Intelligence para el análisis de la p
 3. La fuente ya trae la vista `v_dashboard` y seis campos calculados: espera ponderada, series evaluables, series en alerta, % series en alerta, estado de la serie y último mes.
 4. En la pestaña Fuente de datos cambia la conexión a **Extracción** (arriba a la derecha). Cada consulta directa a la vista tarda unos 3 s. La extracción guarda una copia local de las 481.482 filas y se rehace con Datos > Actualizar.
 
-Qué representa cada fila: un tipo de atención (`specialty`) en un centro (`center`) y un mes (`month_id`). Es el grano de la tabla de hechos.
+Qué representa cada fila: una prestación (`specialty`) en un centro (`center`) y un mes (`month_id`). Es el grano de la tabla de hechos.
 
 ## 1. Reglas que no se pueden saltar
 
-- `patients` es un recuento a fin de mes. Se suma entre centros o tipos de un mismo mes, **nunca entre meses**. En una hoja con varios meses, `month_id` tiene que estar en filas, columnas o filtro.
+- `patients` es un recuento a fin de mes. Se suma entre centros o prestaciones de un mismo mes, **nunca entre meses**. En una hoja con varios meses, `month_id` tiene que estar en filas, columnas o filtro.
 - La espera **no se promedia**. Usa siempre `Espera media ponderada (días)`, que divide la suma de días-paciente entre la suma de pacientes (RF07).
 - En 2019-06 y 2023-12 faltan los datos de consultas externas, y en 2025-08 y 2025-09 faltan los de pruebas diagnósticas (comprobado en `dw.v_dashboard` el 09/12/2026). Con «todas las listas», el total de esos meses es parcial. Anótalo en el gráfico o filtra por lista.
 - 2018-05 no se publicó.
@@ -29,14 +29,15 @@ Pon `month_id` como **Mes continuo** (clic derecho > Mes, la opción con año) e
 | 2. Alertas | `month_id` (mes) | `% series en alerta` | Línea. Formato porcentaje con un decimal. Añade `Series evaluables` a la descripción emergente |
 | 3. Actividad | `month_id` (mes) | `SUM(monthly_activity)` | Barras |
 | 4. Posición en grupo | `position_vs_group_days` | `center` | Barras horizontales. Color: `volume_group_name`. Filtro `Es el último mes` = Verdadero. Ordena por la posición |
-| 5. Señales | — | `center`, `specialty`, `list_name`, `published_region`, `volume_group_name` | Tabla de texto con `patients`, `avg_wait_days`, `wait_change_pct` y `position_vs_group_days`. Filtros: `is_alert` = Verdadero y `Es el último mes` = Verdadero |
+| 5. Señales | — | Nivel, días más en 3 meses, `center`, `specialty`, `list_name` y ámbito | Tabla de texto con `avg_wait_days`, `patients`, `position_vs_group_days` y `wait_change_pct`. Ordenada por nivel, de crítico a bajo. Filtros: `is_alert` = Verdadero y `Es el último mes` = Verdadero |
 | 6. KPIs | — | — | Seis hojas pequeñas de texto, una por KPI, con filtro `Es el último mes` = Verdadero |
 
-| 7. Dónde se espera más | `Espera media ponderada` | `specialty` (o `center` si hay una especialidad elegida) | Barras horizontales ordenadas de mayor a menor. Filtro `Es el último mes`. Filtro sobre `SUM(patients)` ≥ 20. Para el top 15, filtro `specialty` > Superior > Por campo, 15 por `Espera media ponderada` |
+| 7. Dónde se espera más | `Espera media ponderada` | `specialty` (o `center` si hay una prestación elegida) | Barras horizontales ordenadas de mayor a menor. Filtro `Es el último mes`. Filtro sobre `SUM(patients)` ≥ 20. Para el top 15, filtro `specialty` > Superior > Por campo, 15 por `Espera media ponderada` |
 | 8. Calendario de alertas | `MONTH(month_id)` (discreto) | `YEAR(month_id)` (discreto) | Tabla de resaltado: marca Cuadrado, color y texto `% series en alerta`. Paleta roja secuencial con el final fijado en 0,12 |
 | 9. Volumen y espera | `SUM(patients)` | `Espera media ponderada` | Dispersión: `center` en detalle, color `volume_group_name`. Eje X logarítmico (Editar eje > Logarítmica). Filtro `Es el último mes` |
+| 13. Espera y plazo garantizado | Espera media | Centro e intervención | Barras con las diez series más cerca de su plazo o por encima. La línea roja marca `guaranteed_deadline_days` |
 
-KPI adicional cuando se elige un centro: la especialidad o prueba con más espera. Es la primera barra de la hoja 7. En una hoja de texto se obtiene con `specialty` en texto, orden descendente por `Espera media ponderada` y filtro superior 1.
+KPI adicional cuando se elige un centro: la prestación con más espera. Es la primera barra de la hoja 7. En una hoja de texto se obtiene con `specialty` en texto, orden descendente por `Espera media ponderada` y filtro superior 1.
 
 Los seis KPIs (apartado 5.4 de la PEC2):
 

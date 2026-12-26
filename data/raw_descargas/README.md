@@ -22,13 +22,13 @@ Los históricos conservan sus nombres de la organización local actual. Su perio
 
 ## Catálogo y manifiesto
 
-El catálogo CSV actual se genera desde [el notebook CSV](../../notebooks/01_preparacion_csv.ipynb) y se guarda en [code/data/procesados_csv](../procesados_csv/README.md).
+El catálogo CSV actual se genera desde [el notebook CSV](../../notebooks/01_preparacion_csv.ipynb) y se guarda en [data/procesados_csv](../procesados_csv/README.md).
 
-Ese catálogo cubre los metadatos utilizados en la preparación de los CSV. El manifiesto de ingesta de todos los formatos se generó el 02/12/2026 en `code/data/manifiesto/manifiesto_raw.csv` (ruta, formato, lista, tamaño, SHA-256 y periodo, sin fecha de descarga por falta de evidencia). Deberá identificar fichero, ruta, nombre recibido cuando esté documentado, lista, grupo, periodo leído, formato, filtros, tamaño, SHA-256 y fuentes o fechas acreditadas.
+Ese catálogo cubre los metadatos utilizados en la preparación de los CSV. El manifiesto de ingesta de todos los formatos se generó el 02/12/2026 en `data/manifiesto/manifiesto_raw.csv` (ruta, formato, lista, tamaño, SHA-256 y periodo, sin fecha de descarga por falta de evidencia). Deberá identificar fichero, ruta, nombre recibido cuando esté documentado, lista, grupo, periodo leído, formato, filtros, tamaño, SHA-256 y fuentes o fechas acreditadas.
 
 ## Cobertura de los históricos e incidencias de descarga
 
-Revisión del 04/11/2026. El periodo se ha leído en el contenido de cada archivo (celdas de fecha de los XML y columna de mes de los Excel), no en el nombre. Hay 103 Excel y 205 XML. Cálculo propio sobre `code/data/procesados_excel/detalle_excel.csv` y sobre las fechas de los XML.
+Revisión del 04/11/2026. El periodo se ha leído en el contenido de cada archivo (celdas de fecha de los XML y columna de mes de los Excel), no en el nombre. Hay 103 Excel y 205 XML. Cálculo propio sobre `data/procesados_excel/detalle_excel.csv` y sobre las fechas de los XML.
 
 **Cobertura.** Las tres listas tienen mensual de 2017-06 a 2026-09 (Excel 2017-2018, XML 2018-2024, Excel 2024-2025 y CSV de 2025-10 a 2026-09), salvo los meses de la tabla siguiente. Antes de 2017-06 solo existen los cortes semestrales de 2016-06 y 2016-12. No es un hueco de descarga: la fuente no publicaba otros meses. La confirmación procede de la comprobación manual del usuario en el portal.
 

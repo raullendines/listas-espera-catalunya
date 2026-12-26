@@ -1,6 +1,6 @@
 # Excel preparados y controles
 
-Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../notebooks/02_preparacion_xml_excel.ipynb), celda `excel-guardar`. Son derivados de los Excel de `code/data/raw_descargas/`, con codificación UTF-8 y separador punto y coma.
+Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../notebooks/02_preparacion_xml_excel.ipynb), celda `excel-guardar`. Son derivados de los Excel de `data/raw_descargas/`, con codificación UTF-8 y separador punto y coma.
 
 ## Archivos y significado
 
@@ -22,4 +22,4 @@ Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../note
 - En la conciliación, una diferencia cero con valores desconocidos figura como `cobertura_incompleta` y no confirma el valor ausente.
 - Los nombres de región, centro, agrupación y tipo no están armonizados entre épocas.
 
-`archivo_origen` se interpreta desde `code/data/raw_descargas/`. Los datos preparados no sustituyen a los RAW. Las reglas de conservación están en [su README](../raw_descargas/README.md).
+`archivo_origen` se interpreta desde `data/raw_descargas/`. Los datos preparados no sustituyen a los RAW. Las reglas de conservación están en [su README](../raw_descargas/README.md).

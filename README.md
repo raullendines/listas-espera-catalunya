@@ -4,12 +4,11 @@
 
 ## Preparar el entorno
 
-Se ha utilizado Python 3.14.4. Desde la raíz del repositorio, prepara un entorno en `code/.venv`.
+Se ha utilizado Python 3.14.4. Desde la raíz del repositorio, prepara un entorno en `.venv`.
 
 **macOS**
 
 ```bash
-cd code
 python3.14 -m venv .venv
 .venv/bin/python -m pip install -r requirements-macos.txt
 .venv/bin/python -m pip check
@@ -18,7 +17,6 @@ python3.14 -m venv .venv
 **Windows (PowerShell)**
 
 ```powershell
-cd code
 py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .\.venv\Scripts\python.exe -m pip check
@@ -26,7 +24,7 @@ py -3.14 -m venv .venv
 
 ## Ejecutar los notebooks
 
-Abre JupyterLab desde `code/notebooks/` con el intérprete de `code/.venv`. En macOS puedes hacerlo con `../.venv/bin/python -m jupyter lab`. En Windows utiliza `..\.venv\Scripts\python.exe -m jupyter lab`.
+Abre JupyterLab desde `notebooks/` con el intérprete de `.venv`. En macOS puedes hacerlo con `../.venv/bin/python -m jupyter lab`. En Windows utiliza `..\.venv\Scripts\python.exe -m jupyter lab`.
 
 | Notebook | Resultado |
 |---|---|
@@ -41,9 +39,9 @@ Los CSV preparados utilizan UTF-8 y punto y coma. La serie unificada utiliza gzi
 
 ## Reconstruir el almacén
 
-Utiliza una base PostgreSQL dedicada al proyecto y un usuario con permisos para crear esquemas. Copia [.env.example](.env.example) a `.env` dentro de `code/` y completa los datos de conexión. La reconstrucción sustituye el esquema `dw` de esa base. Los archivos de origen se leen desde el disco.
+Utiliza una base PostgreSQL dedicada al proyecto y un usuario con permisos para crear esquemas. Copia [.env.example](.env.example) a `.env` en la raíz del repositorio y completa los datos de conexión. La reconstrucción sustituye el esquema `dw` de esa base. Los archivos de origen se leen desde el disco.
 
-Desde `code/`, ejecuta `.venv/bin/python etl.py` en macOS o `.\.venv\Scripts\python.exe etl.py` en Windows. Los tres lectores preparan las exportaciones, se genera el manifiesto y se comprueban las huellas antes de la carga. Los scripts de [sql/](sql/) definen las tablas y las vistas de indicadores.
+Desde la raíz del repositorio, ejecuta `.venv/bin/python etl.py` en macOS o `.\.venv\Scripts\python.exe etl.py` en Windows. Los tres lectores preparan las exportaciones, se genera el manifiesto y se comprueban las huellas antes de la carga. Los scripts de [sql/](sql/) definen las tablas y las vistas de indicadores.
 
 ### Añadir un mes nuevo
 

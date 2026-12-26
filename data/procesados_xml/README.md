@@ -1,6 +1,6 @@
 # XML preparados y controles
 
-Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../notebooks/02_preparacion_xml_excel.ipynb), celda `xml-guardar`. Son derivados de los 205 XML de `code/data/raw_descargas/`, con codificación UTF-8 y separador punto y coma. Cubren de 2018-08 a 2024-04.
+Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../notebooks/02_preparacion_xml_excel.ipynb), celda `xml-guardar`. Son derivados de los 205 XML de `data/raw_descargas/`, con codificación UTF-8 y separador punto y coma. Cubren de 2018-08 a 2024-04.
 
 ## Archivos y significado
 
@@ -21,4 +21,4 @@ Estas exportaciones se generan desde [02_preparacion_xml_excel.ipynb](../../note
 - `actividad_acumulada` se interpreta como en los Excel: cifra acumulada desde enero, definida por la fuente como acumulada desde el 1 de enero (CatSalut, «Com es calculen?», comprobada el 27/10/2026).
 - Los nombres de región, centro, agrupación y tipo no están armonizados entre épocas.
 
-`archivo_origen` se interpreta desde `code/data/raw_descargas/`. Los datos preparados no sustituyen a los RAW.
+`archivo_origen` se interpreta desde `data/raw_descargas/`. Los datos preparados no sustituyen a los RAW.

@@ -6,7 +6,7 @@ Abre el [libro principal](<TFG - Business Intelligence para el análisis de la p
 
 1. PostgreSQL debe estar en marcha. Abre Postgres.app o comprueba en una terminal:
    `/Applications/Postgres.app/Contents/Versions/17/bin/pg_isready -h localhost`
-2. Abre `code/tableau/dw_tfg_listas_espera.tds` con doble clic. Tableau pide la contraseña de `tfg_etl`, que está en `code/.env` (`PGPASSWORD`).
+2. Abre `tableau/dw_tfg_listas_espera.tds` con doble clic. Tableau pide la contraseña de `tfg_etl`, que está en `.env` (`PGPASSWORD`).
 3. La fuente ya trae la vista `v_dashboard` y seis campos calculados: espera ponderada, series evaluables, series en alerta, % series en alerta, estado de la serie y último mes.
 4. En la pestaña Fuente de datos cambia la conexión a **Extracción** (arriba a la derecha). Cada consulta directa a la vista tarda unos 3 s. La extracción guarda una copia local de las 481.482 filas y se rehace con Datos > Actualizar.
 

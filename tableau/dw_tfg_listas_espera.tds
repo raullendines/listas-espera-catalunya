@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8' ?>
-<!-- Fuente de datos de Tableau Desktop sobre la vista dw.v_dashboard (code/sql/04_vistas_kpi.sql).
+<!-- Fuente de datos de Tableau Desktop sobre la vista dw.v_dashboard (sql/04_vistas_kpi.sql).
      Sin contraseña: Tableau la pide al abrir. Los campos calculados reproducen los KPIs del apartado 5.4. -->
 <datasource formatted-name='dw.v_dashboard (tfg_listas_espera)' inline='true' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
   <connection class='federated'>

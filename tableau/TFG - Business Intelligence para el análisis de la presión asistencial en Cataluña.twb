@@ -3983,7 +3983,7 @@ Barra: espera media. Línea: plazo. Es una referencia, no demuestra incumplimien
                 <run>Æ&#10;</run>
                 <run fontsize='12'>Límites: 2018-05 no se publicó. En 2019-06 y 2023-12 falta consultas externas, y en 2025-08 y 2025-09 falta pruebas diagnósticas.</run>
                 <run>Æ&#10;</run>
-                <run fontcolor='#5b6b7b' fontsize='12'>Fuente: datos abiertos de listas de espera del CatSalut, cargados en el almacén dw (PostgreSQL 17) por code/etl.py y leídos desde la vista dw.v_dashboard.</run>
+                <run fontcolor='#5b6b7b' fontsize='12'>Fuente: datos abiertos de listas de espera del CatSalut, cargados en el almacén dw (PostgreSQL 17) por etl.py y leídos desde la vista dw.v_dashboard.</run>
                 <run>Æ&#10;</run>
               </formatted-text>
             </zone>

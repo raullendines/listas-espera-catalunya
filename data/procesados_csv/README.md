@@ -34,4 +34,4 @@ pd.read_csv(ruta_csv, sep=";", encoding="utf-8", keep_default_na=False)
 
 Los separadores internos de los nombres, como la coma en `Cataractes,pròtesi...`, forman parte de un campo. Configura el visor para leer `;` como delimitador.
 
-`ruta_relativa` se interpreta desde `code/data/raw_descargas/`. Los datos preparados no sustituyen a los RAW. Las reglas de conservación y las limitaciones de la trazabilidad están en [su README](../raw_descargas/README.md).
+`ruta_relativa` se interpreta desde `data/raw_descargas/`. Los datos preparados no sustituyen a los RAW. Las reglas de conservación y las limitaciones de la trazabilidad están en [su README](../raw_descargas/README.md).

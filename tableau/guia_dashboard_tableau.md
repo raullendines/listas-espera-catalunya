@@ -27,17 +27,24 @@ Pon `month_id` como **Mes continuo** (clic derecho > Mes, la opción con año) e
 |---|---|---|---|
 | 1. Evolución | `month_id` (mes) | `SUM(patients)` y `Espera media ponderada` | Eje doble: barras para pacientes, línea para espera. Clic derecho en el eje derecho > No sincronizar |
 | 2. Alertas | `month_id` (mes) | `% series en alerta` | Línea. Formato porcentaje con un decimal. Añade `Series evaluables` a la descripción emergente |
-| 3. Actividad | `month_id` (mes) | `SUM(monthly_activity)` | Barras |
-| 4. Posición en grupo | `position_vs_group_days` | `center` | Barras horizontales. Color: `volume_group_name`. Filtro `Es el último mes` = Verdadero. Ordena por la posición |
 | 5. Señales | — | Nivel, días más en 3 meses, `center`, `specialty`, `list_name` y ámbito | Tabla de texto con `avg_wait_days`, `patients`, `position_vs_group_days` y `wait_change_pct`. Ordenada por nivel, de crítico a bajo. Filtros: `is_alert` = Verdadero y `Es el último mes` = Verdadero |
-| 6. KPIs | — | — | Seis hojas pequeñas de texto, una por KPI, con filtro `Es el último mes` = Verdadero |
-
+| 6. Espera por lista | `Espera media ponderada` | `list_name` | Barras con la espera del cierre elegido |
 | 7. Dónde se espera más | `Espera media ponderada` | `specialty` (o `center` si hay una prestación elegida) | Barras horizontales ordenadas de mayor a menor. Filtro `Es el último mes`. Filtro sobre `SUM(patients)` ≥ 20. Para el top 15, filtro `specialty` > Superior > Por campo, 15 por `Espera media ponderada` |
 | 8. Calendario de alertas | `MONTH(month_id)` (discreto) | `YEAR(month_id)` (discreto) | Tabla de resaltado: marca Cuadrado, color y texto `% series en alerta`. Paleta roja secuencial con el final fijado en 0,12 |
 | 9. Volumen y espera | `SUM(patients)` | `Espera media ponderada` | Dispersión: `center` en detalle, color `volume_group_name`. Eje X logarítmico (Editar eje > Logarítmica). Filtro `Es el último mes` |
 | 13. Espera y plazo garantizado | Espera media | Centro e intervención | Barras con las diez series más cerca de su plazo o por encima. La línea roja marca `guaranteed_deadline_days` |
 
-KPI adicional cuando se elige un centro: la prestación con más espera. Es la primera barra de la hoja 7. En una hoja de texto se obtiene con `specialty` en texto, orden descendente por `Espera media ponderada` y filtro superior 1.
+El panel «Detalle por centro» utiliza sus propias hojas:
+
+| Hoja | Qué muestra |
+|---|---|
+| D1 a D6 | Los seis KPIs de la selección, uno por tarjeta |
+| D7 Evolución | Pacientes en barras y espera en línea. Los meses en alerta aparecen en rojo y el plazo garantizado, si existe, como línea discontinua |
+| D8 Actividad | Actividad mensual de la selección |
+| D9 Prestaciones del centro | Prestaciones ordenadas por espera, con las que están en alerta en rojo |
+| D10 Centros comparables | Centros con la misma prestación y el mismo mes. Con un centro elegido, solo los de su grupo de volumen. `Actividad relativa` divide la actividad de cada centro entre la del elegido |
+
+Las hojas T1 a T4 son los titulares, que cambian con los filtros. K1, K2, K3, K5 y K8 son las tarjetas de «Visión general». Las hojas 9 y 10 no están en ningún panel y se consultan en su pestaña.
 
 Los seis KPIs (apartado 5.4 de la PEC2):
 
@@ -46,19 +53,31 @@ Los seis KPIs (apartado 5.4 de la PEC2):
 3. Actividad mensual: `SUM(monthly_activity)`.
 4. Variación mensual de la espera: `MEDIAN(wait_change_pct)` sobre las filas evaluables. Para una sola serie es su valor.
 5. % series en alerta: el campo calculado.
-6. Posición en su grupo: `position_vs_group_days` de la serie elegida. Sin serie elegida, `MEDIAN(position_vs_group_days)` con el filtro `is_alert` = Verdadero.
+6. Posición en su grupo: `position_vs_group_days` de la serie elegida. Sin un centro y una prestación elegidos, la tarjeta queda con un guion.
 
 ## 3. Dashboard
 
-1. Nuevo dashboard, tamaño **Automático**.
-2. Arriba, los KPIs en una fila horizontal. Debajo, Evolución a todo el ancho. Luego, por parejas: Dónde se espera más y Calendario, Alertas y Actividad, Posición en grupo y Volumen y espera. Al final, la tabla de Señales.
-3. Filtros: `list_name`, `published_region`, `specialty`, `center` y un rango de `month_id`. En cada filtro, menú > Aplicar a hojas de cálculo > **Todas las que usan esta fuente de datos**. En `specialty` y `center` marca **Solo valores relevantes**.
-4. En Dashboard > Acciones > Añadir acción > Filtrar, elige Señales como hoja de origen. Configura la acción para que, al seleccionar una fila, filtre las demás hojas por `specialty` y `center`.
-5. Añade un objeto Texto para la nota metodológica de RF10. Empieza con la frase **«Las señales son propuestas de revisión, no recomendaciones clínicas»**.
+El libro tiene cinco paneles, con botones en la parte superior para pasar de uno a otro.
+
+| Panel | Pregunta que responde | Selectores |
+|---|---|---|
+| 1. Visión general | ¿Cómo evoluciona la presión asistencial en Cataluña? | Cierre, lista, región y mes |
+| 2. Dónde está la presión | ¿Qué prestaciones esperan más y cuáles se acercan a su plazo? | Cierre, lista, región y centro |
+| 3. Señales de alerta | ¿Qué conviene revisar primero? | Cierre, lista, región, centro y prestación |
+| 4. Detalle por centro | ¿Qué ocurre en este centro y con quién se puede comparar? | Centro, prestación, cierre y periodo |
+| 5. Método | ¿Cómo se leen las alertas y las comparaciones? | Ninguno |
+
+**Parámetros.** `Cierre` fija el mes de las tarjetas, los titulares, los rankings y las alertas. `Centro`, `Prestación` y `Periodo` controlan el panel 4.
+
+**Acciones.** Al pulsar una alerta del panel 3 o una barra de las hojas 7 y 13 del panel 2, dos acciones de parámetro guardan el centro y la prestación, y una acción de navegación abre el panel 4. En ese panel, pulsar una prestación o un centro comparable cambia la selección.
+
+**Ejemplo.** Elige el cierre de abril de 2026 en el panel 3 y pulsa la fila del Hospital Residència Sant Camil, Tomografia computada (TC). El detalle debe mostrar 808 pacientes, 46 días de espera, una actividad de 999 y una alerta de nivel medio.
+
+**Al cargar un mes nuevo.** Las listas de los parámetros son fijas. Edita `Cierre`, añade el mes con su nombre y márcalo como valor actual. Añade también en `Centro` y `Prestación` los nombres que aparezcan por primera vez.
 
 ## 4. Comprobación
 
-Con los filtros vacíos y el último mes, 2026-09, deben salir estas cifras (comprobadas en SQL el 06/12/2026):
+Con los filtros en «(Todo)» y el cierre de septiembre de 2026, deben salir estas cifras (comprobadas en SQL el 06/12/2026, salvo las alertas críticas, comprobadas en el libro el 30/12/2026):
 
 | Cifra | Valor |
 |---|---|
@@ -67,7 +86,7 @@ Con los filtros vacíos y el último mes, 2026-09, deben salir estas cifras (com
 | Series evaluables | 2.644 |
 | Series en alerta | 68 (2,6 %) |
 | Mediana de la variación evaluable | 0,0 % |
-| Mediana de la posición de las series en alerta | +19 días |
+| Alertas críticas | 7 |
 | Pico de alertas | 2020-05, 41,7 % (1.038 de 2.487) |
 
 ## 5. Limitaciones de la Free Edition

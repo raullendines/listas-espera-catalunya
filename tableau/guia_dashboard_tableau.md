@@ -39,9 +39,9 @@ El panel «Detalle por centro» utiliza sus propias hojas:
 | Hoja | Qué muestra |
 |---|---|
 | D1 a D6 | Los seis KPIs de la selección, uno por tarjeta |
-| D7 Evolución | Pacientes en barras y espera en línea. Los meses en alerta aparecen en rojo y el plazo garantizado, si existe, como línea discontinua |
+| D7 Evolución | Pacientes en barras y espera en línea. Los meses en alerta aparecen en rojo y con ▲, y el plazo garantizado, si existe, como línea discontinua |
 | D8 Actividad | Actividad mensual de la selección |
-| D9 Prestaciones del centro | Prestaciones ordenadas por espera, con las que están en alerta en rojo |
+| D9 Prestaciones del centro | Prestaciones ordenadas por espera. La elegida va en azul. Las que están en alerta van en rojo y añaden «alerta» en el rótulo, también cuando son la elegida |
 | D10 Centros comparables | Centros con la misma prestación y el mismo mes. Con un centro elegido, solo los de su grupo de volumen. `Actividad relativa` divide la actividad de cada centro entre la del elegido |
 
 Las hojas T1 a T4 son los titulares, que cambian con los filtros. K1, K2, K3, K5 y K8 son las tarjetas de «Visión general». Las hojas 9 y 10 no están en ningún panel y se consultan en su pestaña.
@@ -73,7 +73,7 @@ El libro tiene cinco paneles, con botones en la parte superior para pasar de uno
 
 **Ejemplo.** Elige el cierre de abril de 2026 en el panel 3 y pulsa la fila del Hospital Residència Sant Camil, Tomografia computada (TC). El detalle debe mostrar 808 pacientes, 46 días de espera, una actividad de 999 y una alerta de nivel medio.
 
-**Al cargar un mes nuevo.** Las listas de los parámetros son fijas. Edita `Cierre`, añade el mes con su nombre y márcalo como valor actual. Añade también en `Centro` y `Prestación` los nombres que aparezcan por primera vez.
+**Al cargar un mes nuevo.** Actualiza la extracción y vuelve a abrir el libro. `Cierre` carga la lista de meses desde `month_id` y se sitúa en el último, que calcula el campo `Último mes con datos`. Las listas de `Centro` y `Prestación` son fijas, porque incluyen las opciones «Todos los centros» y «Todas las prestaciones», que no están en los datos. Si aparece un centro o una prestación con un nombre nuevo, añádelo a mano en su parámetro.
 
 ## 4. Comprobación
 

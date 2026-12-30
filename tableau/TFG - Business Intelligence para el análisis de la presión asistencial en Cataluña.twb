@@ -27,233 +27,120 @@
  <datasources>
   <datasource hasconnection="false" inline="true" name="Parameters" version="18.1">
    <aliases enabled="yes" />
-   <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+   <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
     <calculation class="tableau" formula="#2026-09-01#" />
-    <aliases>
-     <alias key="#2026-09-01#" value="septiembre de 2026" />
-     <alias key="#2026-08-01#" value="agosto de 2026" />
-     <alias key="#2026-07-01#" value="julio de 2026" />
-     <alias key="#2026-06-01#" value="junio de 2026" />
-     <alias key="#2026-05-01#" value="mayo de 2026" />
-     <alias key="#2026-04-01#" value="abril de 2026" />
-     <alias key="#2026-03-01#" value="marzo de 2026" />
-     <alias key="#2026-02-01#" value="febrero de 2026" />
-     <alias key="#2026-01-01#" value="enero de 2026" />
-     <alias key="#2025-12-01#" value="diciembre de 2025" />
-     <alias key="#2025-11-01#" value="noviembre de 2025" />
-     <alias key="#2025-10-01#" value="octubre de 2025" />
-     <alias key="#2025-09-01#" value="septiembre de 2025" />
-     <alias key="#2025-08-01#" value="agosto de 2025" />
-     <alias key="#2025-07-01#" value="julio de 2025" />
-     <alias key="#2025-06-01#" value="junio de 2025" />
-     <alias key="#2025-05-01#" value="mayo de 2025" />
-     <alias key="#2025-04-01#" value="abril de 2025" />
-     <alias key="#2025-03-01#" value="marzo de 2025" />
-     <alias key="#2025-02-01#" value="febrero de 2025" />
-     <alias key="#2025-01-01#" value="enero de 2025" />
-     <alias key="#2024-12-01#" value="diciembre de 2024" />
-     <alias key="#2024-11-01#" value="noviembre de 2024" />
-     <alias key="#2024-10-01#" value="octubre de 2024" />
-     <alias key="#2024-09-01#" value="septiembre de 2024" />
-     <alias key="#2024-08-01#" value="agosto de 2024" />
-     <alias key="#2024-07-01#" value="julio de 2024" />
-     <alias key="#2024-06-01#" value="junio de 2024" />
-     <alias key="#2024-05-01#" value="mayo de 2024" />
-     <alias key="#2024-04-01#" value="abril de 2024" />
-     <alias key="#2024-03-01#" value="marzo de 2024" />
-     <alias key="#2024-02-01#" value="febrero de 2024" />
-     <alias key="#2024-01-01#" value="enero de 2024" />
-     <alias key="#2023-12-01#" value="diciembre de 2023" />
-     <alias key="#2023-11-01#" value="noviembre de 2023" />
-     <alias key="#2023-10-01#" value="octubre de 2023" />
-     <alias key="#2023-09-01#" value="septiembre de 2023" />
-     <alias key="#2023-08-01#" value="agosto de 2023" />
-     <alias key="#2023-07-01#" value="julio de 2023" />
-     <alias key="#2023-06-01#" value="junio de 2023" />
-     <alias key="#2023-05-01#" value="mayo de 2023" />
-     <alias key="#2023-04-01#" value="abril de 2023" />
-     <alias key="#2023-03-01#" value="marzo de 2023" />
-     <alias key="#2023-02-01#" value="febrero de 2023" />
-     <alias key="#2023-01-01#" value="enero de 2023" />
-     <alias key="#2022-12-01#" value="diciembre de 2022" />
-     <alias key="#2022-11-01#" value="noviembre de 2022" />
-     <alias key="#2022-10-01#" value="octubre de 2022" />
-     <alias key="#2022-09-01#" value="septiembre de 2022" />
-     <alias key="#2022-08-01#" value="agosto de 2022" />
-     <alias key="#2022-07-01#" value="julio de 2022" />
-     <alias key="#2022-06-01#" value="junio de 2022" />
-     <alias key="#2022-05-01#" value="mayo de 2022" />
-     <alias key="#2022-04-01#" value="abril de 2022" />
-     <alias key="#2022-03-01#" value="marzo de 2022" />
-     <alias key="#2022-02-01#" value="febrero de 2022" />
-     <alias key="#2022-01-01#" value="enero de 2022" />
-     <alias key="#2021-12-01#" value="diciembre de 2021" />
-     <alias key="#2021-11-01#" value="noviembre de 2021" />
-     <alias key="#2021-10-01#" value="octubre de 2021" />
-     <alias key="#2021-09-01#" value="septiembre de 2021" />
-     <alias key="#2021-08-01#" value="agosto de 2021" />
-     <alias key="#2021-07-01#" value="julio de 2021" />
-     <alias key="#2021-06-01#" value="junio de 2021" />
-     <alias key="#2021-05-01#" value="mayo de 2021" />
-     <alias key="#2021-04-01#" value="abril de 2021" />
-     <alias key="#2021-03-01#" value="marzo de 2021" />
-     <alias key="#2021-02-01#" value="febrero de 2021" />
-     <alias key="#2021-01-01#" value="enero de 2021" />
-     <alias key="#2020-12-01#" value="diciembre de 2020" />
-     <alias key="#2020-11-01#" value="noviembre de 2020" />
-     <alias key="#2020-10-01#" value="octubre de 2020" />
-     <alias key="#2020-09-01#" value="septiembre de 2020" />
-     <alias key="#2020-08-01#" value="agosto de 2020" />
-     <alias key="#2020-07-01#" value="julio de 2020" />
-     <alias key="#2020-06-01#" value="junio de 2020" />
-     <alias key="#2020-05-01#" value="mayo de 2020" />
-     <alias key="#2020-04-01#" value="abril de 2020" />
-     <alias key="#2020-03-01#" value="marzo de 2020" />
-     <alias key="#2020-02-01#" value="febrero de 2020" />
-     <alias key="#2020-01-01#" value="enero de 2020" />
-     <alias key="#2019-12-01#" value="diciembre de 2019" />
-     <alias key="#2019-11-01#" value="noviembre de 2019" />
-     <alias key="#2019-10-01#" value="octubre de 2019" />
-     <alias key="#2019-09-01#" value="septiembre de 2019" />
-     <alias key="#2019-08-01#" value="agosto de 2019" />
-     <alias key="#2019-07-01#" value="julio de 2019" />
-     <alias key="#2019-06-01#" value="junio de 2019" />
-     <alias key="#2019-05-01#" value="mayo de 2019" />
-     <alias key="#2019-04-01#" value="abril de 2019" />
-     <alias key="#2019-03-01#" value="marzo de 2019" />
-     <alias key="#2019-02-01#" value="febrero de 2019" />
-     <alias key="#2019-01-01#" value="enero de 2019" />
-     <alias key="#2018-12-01#" value="diciembre de 2018" />
-     <alias key="#2018-11-01#" value="noviembre de 2018" />
-     <alias key="#2018-10-01#" value="octubre de 2018" />
-     <alias key="#2018-09-01#" value="septiembre de 2018" />
-     <alias key="#2018-08-01#" value="agosto de 2018" />
-     <alias key="#2018-07-01#" value="julio de 2018" />
-     <alias key="#2018-06-01#" value="junio de 2018" />
-     <alias key="#2018-04-01#" value="abril de 2018" />
-     <alias key="#2018-03-01#" value="marzo de 2018" />
-     <alias key="#2018-02-01#" value="febrero de 2018" />
-     <alias key="#2018-01-01#" value="enero de 2018" />
-     <alias key="#2017-12-01#" value="diciembre de 2017" />
-     <alias key="#2017-11-01#" value="noviembre de 2017" />
-     <alias key="#2017-10-01#" value="octubre de 2017" />
-     <alias key="#2017-09-01#" value="septiembre de 2017" />
-     <alias key="#2017-08-01#" value="agosto de 2017" />
-     <alias key="#2017-07-01#" value="julio de 2017" />
-     <alias key="#2017-06-01#" value="junio de 2017" />
-    </aliases>
     <members>
-     <member value="#2026-09-01#" alias="septiembre de 2026" />
-     <member value="#2026-08-01#" alias="agosto de 2026" />
-     <member value="#2026-07-01#" alias="julio de 2026" />
-     <member value="#2026-06-01#" alias="junio de 2026" />
-     <member value="#2026-05-01#" alias="mayo de 2026" />
-     <member value="#2026-04-01#" alias="abril de 2026" />
-     <member value="#2026-03-01#" alias="marzo de 2026" />
-     <member value="#2026-02-01#" alias="febrero de 2026" />
-     <member value="#2026-01-01#" alias="enero de 2026" />
-     <member value="#2025-12-01#" alias="diciembre de 2025" />
-     <member value="#2025-11-01#" alias="noviembre de 2025" />
-     <member value="#2025-10-01#" alias="octubre de 2025" />
-     <member value="#2025-09-01#" alias="septiembre de 2025" />
-     <member value="#2025-08-01#" alias="agosto de 2025" />
-     <member value="#2025-07-01#" alias="julio de 2025" />
-     <member value="#2025-06-01#" alias="junio de 2025" />
-     <member value="#2025-05-01#" alias="mayo de 2025" />
-     <member value="#2025-04-01#" alias="abril de 2025" />
-     <member value="#2025-03-01#" alias="marzo de 2025" />
-     <member value="#2025-02-01#" alias="febrero de 2025" />
-     <member value="#2025-01-01#" alias="enero de 2025" />
-     <member value="#2024-12-01#" alias="diciembre de 2024" />
-     <member value="#2024-11-01#" alias="noviembre de 2024" />
-     <member value="#2024-10-01#" alias="octubre de 2024" />
-     <member value="#2024-09-01#" alias="septiembre de 2024" />
-     <member value="#2024-08-01#" alias="agosto de 2024" />
-     <member value="#2024-07-01#" alias="julio de 2024" />
-     <member value="#2024-06-01#" alias="junio de 2024" />
-     <member value="#2024-05-01#" alias="mayo de 2024" />
-     <member value="#2024-04-01#" alias="abril de 2024" />
-     <member value="#2024-03-01#" alias="marzo de 2024" />
-     <member value="#2024-02-01#" alias="febrero de 2024" />
-     <member value="#2024-01-01#" alias="enero de 2024" />
-     <member value="#2023-12-01#" alias="diciembre de 2023" />
-     <member value="#2023-11-01#" alias="noviembre de 2023" />
-     <member value="#2023-10-01#" alias="octubre de 2023" />
-     <member value="#2023-09-01#" alias="septiembre de 2023" />
-     <member value="#2023-08-01#" alias="agosto de 2023" />
-     <member value="#2023-07-01#" alias="julio de 2023" />
-     <member value="#2023-06-01#" alias="junio de 2023" />
-     <member value="#2023-05-01#" alias="mayo de 2023" />
-     <member value="#2023-04-01#" alias="abril de 2023" />
-     <member value="#2023-03-01#" alias="marzo de 2023" />
-     <member value="#2023-02-01#" alias="febrero de 2023" />
-     <member value="#2023-01-01#" alias="enero de 2023" />
-     <member value="#2022-12-01#" alias="diciembre de 2022" />
-     <member value="#2022-11-01#" alias="noviembre de 2022" />
-     <member value="#2022-10-01#" alias="octubre de 2022" />
-     <member value="#2022-09-01#" alias="septiembre de 2022" />
-     <member value="#2022-08-01#" alias="agosto de 2022" />
-     <member value="#2022-07-01#" alias="julio de 2022" />
-     <member value="#2022-06-01#" alias="junio de 2022" />
-     <member value="#2022-05-01#" alias="mayo de 2022" />
-     <member value="#2022-04-01#" alias="abril de 2022" />
-     <member value="#2022-03-01#" alias="marzo de 2022" />
-     <member value="#2022-02-01#" alias="febrero de 2022" />
-     <member value="#2022-01-01#" alias="enero de 2022" />
-     <member value="#2021-12-01#" alias="diciembre de 2021" />
-     <member value="#2021-11-01#" alias="noviembre de 2021" />
-     <member value="#2021-10-01#" alias="octubre de 2021" />
-     <member value="#2021-09-01#" alias="septiembre de 2021" />
-     <member value="#2021-08-01#" alias="agosto de 2021" />
-     <member value="#2021-07-01#" alias="julio de 2021" />
-     <member value="#2021-06-01#" alias="junio de 2021" />
-     <member value="#2021-05-01#" alias="mayo de 2021" />
-     <member value="#2021-04-01#" alias="abril de 2021" />
-     <member value="#2021-03-01#" alias="marzo de 2021" />
-     <member value="#2021-02-01#" alias="febrero de 2021" />
-     <member value="#2021-01-01#" alias="enero de 2021" />
-     <member value="#2020-12-01#" alias="diciembre de 2020" />
-     <member value="#2020-11-01#" alias="noviembre de 2020" />
-     <member value="#2020-10-01#" alias="octubre de 2020" />
-     <member value="#2020-09-01#" alias="septiembre de 2020" />
-     <member value="#2020-08-01#" alias="agosto de 2020" />
-     <member value="#2020-07-01#" alias="julio de 2020" />
-     <member value="#2020-06-01#" alias="junio de 2020" />
-     <member value="#2020-05-01#" alias="mayo de 2020" />
-     <member value="#2020-04-01#" alias="abril de 2020" />
-     <member value="#2020-03-01#" alias="marzo de 2020" />
-     <member value="#2020-02-01#" alias="febrero de 2020" />
-     <member value="#2020-01-01#" alias="enero de 2020" />
-     <member value="#2019-12-01#" alias="diciembre de 2019" />
-     <member value="#2019-11-01#" alias="noviembre de 2019" />
-     <member value="#2019-10-01#" alias="octubre de 2019" />
-     <member value="#2019-09-01#" alias="septiembre de 2019" />
-     <member value="#2019-08-01#" alias="agosto de 2019" />
-     <member value="#2019-07-01#" alias="julio de 2019" />
-     <member value="#2019-06-01#" alias="junio de 2019" />
-     <member value="#2019-05-01#" alias="mayo de 2019" />
-     <member value="#2019-04-01#" alias="abril de 2019" />
-     <member value="#2019-03-01#" alias="marzo de 2019" />
-     <member value="#2019-02-01#" alias="febrero de 2019" />
-     <member value="#2019-01-01#" alias="enero de 2019" />
-     <member value="#2018-12-01#" alias="diciembre de 2018" />
-     <member value="#2018-11-01#" alias="noviembre de 2018" />
-     <member value="#2018-10-01#" alias="octubre de 2018" />
-     <member value="#2018-09-01#" alias="septiembre de 2018" />
-     <member value="#2018-08-01#" alias="agosto de 2018" />
-     <member value="#2018-07-01#" alias="julio de 2018" />
-     <member value="#2018-06-01#" alias="junio de 2018" />
-     <member value="#2018-04-01#" alias="abril de 2018" />
-     <member value="#2018-03-01#" alias="marzo de 2018" />
-     <member value="#2018-02-01#" alias="febrero de 2018" />
-     <member value="#2018-01-01#" alias="enero de 2018" />
-     <member value="#2017-12-01#" alias="diciembre de 2017" />
-     <member value="#2017-11-01#" alias="noviembre de 2017" />
-     <member value="#2017-10-01#" alias="octubre de 2017" />
-     <member value="#2017-09-01#" alias="septiembre de 2017" />
-     <member value="#2017-08-01#" alias="agosto de 2017" />
-     <member value="#2017-07-01#" alias="julio de 2017" />
-     <member value="#2017-06-01#" alias="junio de 2017" />
+     <member value="#2026-09-01#" />
+     <member value="#2026-08-01#" />
+     <member value="#2026-07-01#" />
+     <member value="#2026-06-01#" />
+     <member value="#2026-05-01#" />
+     <member value="#2026-04-01#" />
+     <member value="#2026-03-01#" />
+     <member value="#2026-02-01#" />
+     <member value="#2026-01-01#" />
+     <member value="#2025-12-01#" />
+     <member value="#2025-11-01#" />
+     <member value="#2025-10-01#" />
+     <member value="#2025-09-01#" />
+     <member value="#2025-08-01#" />
+     <member value="#2025-07-01#" />
+     <member value="#2025-06-01#" />
+     <member value="#2025-05-01#" />
+     <member value="#2025-04-01#" />
+     <member value="#2025-03-01#" />
+     <member value="#2025-02-01#" />
+     <member value="#2025-01-01#" />
+     <member value="#2024-12-01#" />
+     <member value="#2024-11-01#" />
+     <member value="#2024-10-01#" />
+     <member value="#2024-09-01#" />
+     <member value="#2024-08-01#" />
+     <member value="#2024-07-01#" />
+     <member value="#2024-06-01#" />
+     <member value="#2024-05-01#" />
+     <member value="#2024-04-01#" />
+     <member value="#2024-03-01#" />
+     <member value="#2024-02-01#" />
+     <member value="#2024-01-01#" />
+     <member value="#2023-12-01#" />
+     <member value="#2023-11-01#" />
+     <member value="#2023-10-01#" />
+     <member value="#2023-09-01#" />
+     <member value="#2023-08-01#" />
+     <member value="#2023-07-01#" />
+     <member value="#2023-06-01#" />
+     <member value="#2023-05-01#" />
+     <member value="#2023-04-01#" />
+     <member value="#2023-03-01#" />
+     <member value="#2023-02-01#" />
+     <member value="#2023-01-01#" />
+     <member value="#2022-12-01#" />
+     <member value="#2022-11-01#" />
+     <member value="#2022-10-01#" />
+     <member value="#2022-09-01#" />
+     <member value="#2022-08-01#" />
+     <member value="#2022-07-01#" />
+     <member value="#2022-06-01#" />
+     <member value="#2022-05-01#" />
+     <member value="#2022-04-01#" />
+     <member value="#2022-03-01#" />
+     <member value="#2022-02-01#" />
+     <member value="#2022-01-01#" />
+     <member value="#2021-12-01#" />
+     <member value="#2021-11-01#" />
+     <member value="#2021-10-01#" />
+     <member value="#2021-09-01#" />
+     <member value="#2021-08-01#" />
+     <member value="#2021-07-01#" />
+     <member value="#2021-06-01#" />
+     <member value="#2021-05-01#" />
+     <member value="#2021-04-01#" />
+     <member value="#2021-03-01#" />
+     <member value="#2021-02-01#" />
+     <member value="#2021-01-01#" />
+     <member value="#2020-12-01#" />
+     <member value="#2020-11-01#" />
+     <member value="#2020-10-01#" />
+     <member value="#2020-09-01#" />
+     <member value="#2020-08-01#" />
+     <member value="#2020-07-01#" />
+     <member value="#2020-06-01#" />
+     <member value="#2020-05-01#" />
+     <member value="#2020-04-01#" />
+     <member value="#2020-03-01#" />
+     <member value="#2020-02-01#" />
+     <member value="#2020-01-01#" />
+     <member value="#2019-12-01#" />
+     <member value="#2019-11-01#" />
+     <member value="#2019-10-01#" />
+     <member value="#2019-09-01#" />
+     <member value="#2019-08-01#" />
+     <member value="#2019-07-01#" />
+     <member value="#2019-06-01#" />
+     <member value="#2019-05-01#" />
+     <member value="#2019-04-01#" />
+     <member value="#2019-03-01#" />
+     <member value="#2019-02-01#" />
+     <member value="#2019-01-01#" />
+     <member value="#2018-12-01#" />
+     <member value="#2018-11-01#" />
+     <member value="#2018-10-01#" />
+     <member value="#2018-09-01#" />
+     <member value="#2018-08-01#" />
+     <member value="#2018-07-01#" />
+     <member value="#2018-06-01#" />
+     <member value="#2018-04-01#" />
+     <member value="#2018-03-01#" />
+     <member value="#2018-02-01#" />
+     <member value="#2018-01-01#" />
+     <member value="#2017-12-01#" />
+     <member value="#2017-11-01#" />
+     <member value="#2017-10-01#" />
+     <member value="#2017-09-01#" />
+     <member value="#2017-08-01#" />
+     <member value="#2017-07-01#" />
+     <member value="#2017-06-01#" />
     </members>
    </column>
    <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -1091,6 +978,9 @@
    <column caption="Series evaluables" datatype="integer" name="[Calc_Series_evaluables]" role="measure" type="quantitative">
     <calculation class="tableau" formula="SUM(IIF([is_evaluable], 1, 0))" />
    </column>
+   <column caption="Último mes con datos" datatype="date" name="[Calc_Mes_ultimo]" role="dimension" type="ordinal">
+    <calculation class="tableau" formula="{FIXED : MAX([month_id])}" />
+   </column>
    <column caption="Cierre en texto" datatype="string" name="[Calc_Txt_cierre]" role="dimension" type="nominal">
     <calculation class="tableau" formula="CASE DATEPART('month', [Parameters].[Parameter 1]) WHEN 1 THEN 'enero' WHEN 2 THEN 'febrero' WHEN 3 THEN 'marzo' WHEN 4 THEN 'abril' WHEN 5 THEN 'mayo' WHEN 6 THEN 'junio' WHEN 7 THEN 'julio' WHEN 8 THEN 'agosto' WHEN 9 THEN 'septiembre' WHEN 10 THEN 'octubre' WHEN 11 THEN 'noviembre' WHEN 12 THEN 'diciembre' END + ' de ' + STR(YEAR([Parameters].[Parameter 1]))" />
    </column>
@@ -1173,7 +1063,10 @@
     <calculation class="tableau" formula="IF MIN([specialty]) = [Parameters].[Parameter 3] THEN 'Elegida' ELSEIF [Parameters].[Parameter 2] &lt;&gt; 'Todos los centros' AND MAX(IIF([is_alert], 1, 0)) = 1 THEN 'En alerta' ELSE 'Resto' END" />
    </column>
    <column caption="Espera y pacientes" datatype="string" name="[Calc_R_rotulo]" role="measure" type="nominal">
-    <calculation class="tableau" formula="STR(INT(ROUND([Calc_Espera_min20], 0))) + ' días · ' + (IIF(SUM([patients]) &gt;= 1000, STR(DIV(SUM([patients]), 1000)) + '.' + RIGHT('00' + STR(SUM([patients]) % 1000), 3), STR(SUM([patients])))) + ' pacientes'" />
+    <calculation class="tableau" formula="STR(INT(ROUND([Calc_Espera_min20], 0))) + ' días · ' + (IIF(SUM([patients]) &gt;= 1000, STR(DIV(SUM([patients]), 1000)) + '.' + RIGHT('00' + STR(SUM([patients]) % 1000), 3), STR(SUM([patients])))) + ' pacientes' + IIF([Parameters].[Parameter 2] &lt;&gt; 'Todos los centros' AND MAX(IIF([is_alert], 1, 0)) = 1, ' · alerta', '')" />
+   </column>
+   <column caption="Marca de alerta" datatype="string" name="[Calc_D_tri]" role="dimension" type="nominal">
+    <calculation class="tableau" formula="IIF([Calc_D_mes] = 'Mes en alerta', '▲', '')" />
    </column>
    <column caption="Es comparable" datatype="boolean" name="[Calc_C_filtro]" role="dimension" type="nominal">
     <calculation class="tableau" formula="[specialty] = [Parameters].[Parameter 3] AND [month_id] = [Parameters].[Parameter 1] AND ([is_evaluable] OR [center] = [Parameters].[Parameter 2]) AND ([Parameters].[Parameter 2] = 'Todos los centros' OR [volume_group_name] = {FIXED [specialty], [month_id] : MAX(IF [center] = [Parameters].[Parameter 2] THEN [volume_group_name] END)})" />
@@ -1900,28 +1793,28 @@
    <column-instance column="[specialty]" derivation="None" name="[none:specialty:nk]" pivot="key" type="nominal" />
    <column-instance column="[Calc_A_centro]" derivation="User" name="[usr:Calc_A_centro:nk]" pivot="key" type="nominal" />
   </datasource-dependencies>
-  <nav-action caption="2 Abrir el detalle de la alerta" name="[Action9_DCD5F972CB9C4804B025464770DF447F]">
+  <nav-action caption="2 Abrir el detalle de la alerta" name="[Action9_62E0D3F24CAB4592B0504B2CF9B555EC]">
    <activation type="on-select" />
    <source dashboard="3 Señales de alerta" type="sheet" worksheet="5. Señales" />
    <params>
     <param name="sheet" value="4 Detalle por centro" />
    </params>
   </nav-action>
-  <nav-action caption="2 Abrir el detalle del plazo" name="[Action10_675311F8692D43029D4E1A367730D2C6]">
+  <nav-action caption="2 Abrir el detalle del plazo" name="[Action10_22D474979C324DC3A92375F3C96BF4DB]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="13. Espera y plazo garantizado" />
    <params>
     <param name="sheet" value="4 Detalle por centro" />
    </params>
   </nav-action>
-  <nav-action caption="2 Abrir el detalle de la prestación" name="[Action11_AAF48997F7924142AB88D98BA977E8B3]">
+  <nav-action caption="2 Abrir el detalle de la prestación" name="[Action11_4A5BF9A305684484B4D69E314BF984A5]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="7. Dónde se espera más" />
    <params>
     <param name="sheet" value="4 Detalle por centro" />
    </params>
   </nav-action>
-  <edit-parameter-action caption="1 Alerta: centro" name="[Action1_F38263D6D7974F9792138C3627E4FCC6]">
+  <edit-parameter-action caption="1 Alerta: centro" name="[Action1_3A4DBD035F6C46439D60A6B5001B070B]">
    <activation type="on-select" />
    <source dashboard="3 Señales de alerta" type="sheet" worksheet="5. Señales" />
    <agg-type type="attr" />
@@ -1931,7 +1824,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 2]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Alerta: prestación" name="[Action2_DC4CC32089464334B9403005F9A48FB4]">
+  <edit-parameter-action caption="1 Alerta: prestación" name="[Action2_A34048295DBB4BFDAA8C3E7A8DB4BB6B]">
    <activation type="on-select" />
    <source dashboard="3 Señales de alerta" type="sheet" worksheet="5. Señales" />
    <agg-type type="attr" />
@@ -1941,7 +1834,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 3]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Plazo: centro" name="[Action3_9CFA115CA3EC44848214A06A9DD22979]">
+  <edit-parameter-action caption="1 Plazo: centro" name="[Action3_FC7E31AB98994261A2D3D75CF718AE0B]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="13. Espera y plazo garantizado" />
    <agg-type type="attr" />
@@ -1951,7 +1844,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 2]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Plazo: prestación" name="[Action4_CCCFA85645644E1FB1860C2FD39BFBAE]">
+  <edit-parameter-action caption="1 Plazo: prestación" name="[Action4_6A791667242B439A877122CEA150B7DE]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="13. Espera y plazo garantizado" />
    <agg-type type="attr" />
@@ -1961,7 +1854,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 3]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Ranking: prestación" name="[Action5_B1A8850F450B40468830DE0126C50AD1]">
+  <edit-parameter-action caption="1 Ranking: prestación" name="[Action5_5D9C08D1538A4A2488DFB0672AFF69B9]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="7. Dónde se espera más" />
    <agg-type type="attr" />
@@ -1971,7 +1864,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 3]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Ranking: centro" name="[Action6_CA481CE8132346848EE632D069A1D868]">
+  <edit-parameter-action caption="1 Ranking: centro" name="[Action6_AE9DDEEFC0D643E8A5FBD60CB4C5FEA4]">
    <activation type="on-select" />
    <source dashboard="2 Dónde está la presión" type="sheet" worksheet="7. Dónde se espera más" />
    <agg-type type="attr" />
@@ -1981,7 +1874,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 2]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Detalle: prestación" name="[Action7_F330AF338414480893FB7B73784F4C2F]">
+  <edit-parameter-action caption="1 Detalle: prestación" name="[Action7_8BEDC08CDA1547A4B2D1372634BD7935]">
    <activation type="on-select" />
    <source dashboard="4 Detalle por centro" type="sheet" worksheet="D9 Prestaciones del centro" />
    <agg-type type="attr" />
@@ -1991,7 +1884,7 @@
     <param name="target-parameter" value="[Parameters].[Parameter 3]" />
    </params>
   </edit-parameter-action>
-  <edit-parameter-action caption="1 Detalle: centro" name="[Action8_63D3BC23B6EB40C09877FFF9D40AE842]">
+  <edit-parameter-action caption="1 Detalle: centro" name="[Action8_BC6E294FA475471FB62C6EC6D30799FA]">
    <activation type="on-select" />
    <source dashboard="4 Detalle por centro" type="sheet" worksheet="D10 Centros comparables" />
    <agg-type type="attr" />
@@ -2513,7 +2406,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -2781,7 +2674,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -2913,7 +2806,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3002,7 +2895,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3215,7 +3108,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3320,7 +3213,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3403,7 +3296,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3487,7 +3380,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3570,7 +3463,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3654,7 +3547,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3743,7 +3636,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{5C778200-C297-4D89-B6AC-678DC7C72F9D}" />
+   <simple-id uuid="{19BF2492-B38E-4B3D-9C1D-7398FBCD3A56}" />
   </worksheet>
   <worksheet name="T2 Titular presión">
    <layout-options>
@@ -3760,7 +3653,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3850,7 +3743,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{0B69C4C4-4E78-48F9-AB90-7C03E283787A}" />
+   <simple-id uuid="{52DD15C9-BD32-4457-89B2-79F3EE2AD4F3}" />
   </worksheet>
   <worksheet name="T3 Titular alertas">
    <layout-options>
@@ -3867,7 +3760,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -3976,7 +3869,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{8B6FA3C0-5CB7-4F3A-AD9C-E6C506F0FE0C}" />
+   <simple-id uuid="{50EDC307-7981-449A-8603-18D982A58BE9}" />
   </worksheet>
   <worksheet name="T4 Resumen del detalle">
    <layout-options>
@@ -3993,7 +3886,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4075,7 +3968,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{CA4484E9-5DB0-434D-82A7-2222B9B97385}" />
+   <simple-id uuid="{0E23CCD1-D193-49BA-BA54-D46C7DA987CF}" />
   </worksheet>
   <worksheet name="K8 Alertas críticas">
    <layout-options>
@@ -4092,7 +3985,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
      </datasource-dependencies>
@@ -4160,7 +4053,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{76834481-81DD-436E-BEA6-DBD61DF890BA}" />
+   <simple-id uuid="{FC17AB9F-8923-477A-9125-B82D49F1161B}" />
   </worksheet>
   <worksheet name="D1 Pacientes">
    <layout-options>
@@ -4177,7 +4070,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4248,7 +4141,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{52311901-B238-4D01-8A81-2CBBB3E5E4E3}" />
+   <simple-id uuid="{447339C5-6C3C-4C45-A424-3EAB5447E349}" />
   </worksheet>
   <worksheet name="D2 Espera">
    <layout-options>
@@ -4265,7 +4158,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4337,7 +4230,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{D5AEAA9A-342B-41BC-A652-8E9277B7EEAC}" />
+   <simple-id uuid="{FE3C5BE8-0AD6-4074-9491-C66307EFF71A}" />
   </worksheet>
   <worksheet name="D3 Variación">
    <layout-options>
@@ -4354,7 +4247,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4428,7 +4321,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{6DAD09D8-88B8-4E42-8CDA-392D1F01A60B}" />
+   <simple-id uuid="{1E89827B-9479-47FA-A8B1-02939FA164E9}" />
   </worksheet>
   <worksheet name="D4 Actividad">
    <layout-options>
@@ -4445,7 +4338,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4516,7 +4409,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{209B9CF1-076A-4215-AAAE-1E4458113F0F}" />
+   <simple-id uuid="{2F201248-221E-4C46-BE5B-016F6D2EB38A}" />
   </worksheet>
   <worksheet name="D5 Posición">
    <layout-options>
@@ -4533,7 +4426,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4608,7 +4501,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{01CEA36C-A647-4032-904E-294810B1A183}" />
+   <simple-id uuid="{5ECEFE4D-0B89-4FD4-8673-690828A4F167}" />
   </worksheet>
   <worksheet name="D6 Alerta">
    <layout-options>
@@ -4625,7 +4518,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4711,7 +4604,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows />
     <cols />
    </table>
-   <simple-id uuid="{1B545E5B-9C27-4CED-9D4B-F92AA185A0FF}" />
+   <simple-id uuid="{30D6EDD0-2B84-4125-A1F4-BAE92AEC2938}" />
   </worksheet>
   <worksheet name="D7 Evolución">
    <layout-options>
@@ -4720,7 +4613,7 @@ Pacientes pendientes al cierre del mes</run>
       <run bold="true" fontcolor="#1f2d3d" fontsize="13">Pacientes y espera</run>
       <run>Æ
 </run>
-      <run fontcolor="#5b6b7b" fontsize="10">Barras: pacientes, en rojo los meses en alerta. Línea: espera media. Sin barra, mes no publicado.</run>
+      <run fontcolor="#5b6b7b" fontsize="10">Barras: pacientes. Rojo y ▲: mes en alerta. Línea: espera media. Sin barra: mes no publicado.</run>
      </formatted-text>
     </title>
    </layout-options>
@@ -4731,7 +4624,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4750,6 +4643,9 @@ Pacientes pendientes al cierre del mes</run>
       </column>
       <column caption="Plazo garantizado de la prestación elegida" datatype="integer" name="[Calc_D_plazo]" role="measure" type="quantitative" default-format="n#,##0">
        <calculation class="tableau" formula="MIN(IF [Calc_D_unica] THEN [guaranteed_deadline_days] END)" />
+      </column>
+      <column caption="Marca de alerta" datatype="string" name="[Calc_D_tri]" role="dimension" type="nominal">
+       <calculation class="tableau" formula="IIF([Calc_D_mes] = 'Mes en alerta', '▲', '')" />
       </column>
       <column caption="Hay una prestación elegida" datatype="boolean" name="[Calc_D_unica]" role="dimension" type="nominal">
        <calculation class="tableau" formula="[Parameters].[Parameter 3] &lt;&gt; 'Todas las prestaciones'" />
@@ -4771,6 +4667,7 @@ Pacientes pendientes al cierre del mes</run>
       <column caption="Prestación" datatype="string" name="[specialty]" role="dimension" type="nominal" />
       <column datatype="real" name="[wait_patient_days]" role="measure" type="quantitative" />
       <column-instance column="[Calc_D_mes]" derivation="None" name="[none:Calc_D_mes:nk]" pivot="key" type="nominal" />
+      <column-instance column="[Calc_D_tri]" derivation="None" name="[none:Calc_D_tri:nk]" pivot="key" type="nominal" />
       <column-instance column="[Calc_Periodo]" derivation="None" name="[none:Calc_Periodo:nk]" pivot="key" type="nominal" />
       <column-instance column="[Calc_Sel]" derivation="None" name="[none:Calc_Sel:nk]" pivot="key" type="nominal" />
       <column-instance column="[patients]" derivation="Sum" name="[sum:patients:qk]" pivot="key" type="quantitative" />
@@ -4824,7 +4721,27 @@ Pacientes pendientes al cierre del mes</run>
       <mark-sizing custom-mark-size-in-axis-units="1.0" mark-alignment="mark-alignment-left" mark-sizing-setting="marks-scaling-on" use-custom-mark-size="false" />
       <encodings>
        <color column="[dw_tfg_listas_espera].[none:Calc_D_mes:nk]" />
+       <text column="[dw_tfg_listas_espera].[none:Calc_D_tri:nk]" />
       </encodings>
+      <customized-tooltip>
+       <formatted-text>
+        <run fontcolor="#787878">Mes: </run>
+        <run bold="true" fontcolor="#333333">&lt;[dw_tfg_listas_espera].[tmn:month_id:qk]&gt;</run>
+        <run>Æ
+</run>
+        <run fontcolor="#787878">Pacientes: </run>
+        <run bold="true" fontcolor="#333333">&lt;[dw_tfg_listas_espera].[sum:patients:qk]&gt;</run>
+        <run>Æ
+</run>
+        <run bold="true" fontcolor="#333333">&lt;[dw_tfg_listas_espera].[none:Calc_D_mes:nk]&gt;</run>
+       </formatted-text>
+      </customized-tooltip>
+      <style>
+       <style-rule element="mark">
+        <format attr="mark-labels-show" value="true" />
+        <format attr="mark-labels-cull" value="false" />
+       </style-rule>
+      </style>
      </pane>
      <pane id="2" selection-relaxation-option="selection-relaxation-allow" y-axis-name="[dw_tfg_listas_espera].[usr:Calc_Espera_ponderada:qk]">
       <view>
@@ -4845,7 +4762,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows>([dw_tfg_listas_espera].[sum:patients:qk] + [dw_tfg_listas_espera].[usr:Calc_Espera_ponderada:qk])</rows>
     <cols>[dw_tfg_listas_espera].[tmn:month_id:qk]</cols>
    </table>
-   <simple-id uuid="{D3854887-C341-4D16-99E1-3CD22C49C623}" />
+   <simple-id uuid="{D312B710-5F44-40A2-BB3B-F79569A82489}" />
   </worksheet>
   <worksheet name="D8 Actividad">
    <layout-options>
@@ -4865,7 +4782,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4934,7 +4851,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows>[dw_tfg_listas_espera].[sum:monthly_activity:qk]</rows>
     <cols>[dw_tfg_listas_espera].[tmn:month_id:qk]</cols>
    </table>
-   <simple-id uuid="{A301AF06-4888-4F23-B98B-4F727EFDC989}" />
+   <simple-id uuid="{1F3E087D-881A-461C-9E6B-9906D786087E}" />
   </worksheet>
   <worksheet name="D9 Prestaciones del centro">
    <layout-options>
@@ -4943,7 +4860,7 @@ Pacientes pendientes al cierre del mes</run>
       <run bold="true" fontcolor="#1f2d3d" fontsize="13">Dónde se espera más</run>
       <run>Æ
 </run>
-      <run fontcolor="#5b6b7b" fontsize="10">Pulsa una prestación para analizarla. En rojo, las que están en alerta.</run>
+      <run fontcolor="#5b6b7b" fontsize="10">Pulsa una prestación para analizarla. En azul, la elegida. El rótulo indica las que están en alerta.</run>
      </formatted-text>
     </title>
    </layout-options>
@@ -4954,7 +4871,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -4972,7 +4889,7 @@ Pacientes pendientes al cierre del mes</run>
        <calculation class="tableau" formula="IF MIN([specialty]) = [Parameters].[Parameter 3] THEN 'Elegida' ELSEIF [Parameters].[Parameter 2] &lt;&gt; 'Todos los centros' AND MAX(IIF([is_alert], 1, 0)) = 1 THEN 'En alerta' ELSE 'Resto' END" />
       </column>
       <column caption="Espera y pacientes" datatype="string" name="[Calc_R_rotulo]" role="measure" type="nominal">
-       <calculation class="tableau" formula="STR(INT(ROUND([Calc_Espera_min20], 0))) + ' días · ' + (IIF(SUM([patients]) &gt;= 1000, STR(DIV(SUM([patients]), 1000)) + '.' + RIGHT('00' + STR(SUM([patients]) % 1000), 3), STR(SUM([patients])))) + ' pacientes'" />
+       <calculation class="tableau" formula="STR(INT(ROUND([Calc_Espera_min20], 0))) + ' días · ' + (IIF(SUM([patients]) &gt;= 1000, STR(DIV(SUM([patients]), 1000)) + '.' + RIGHT('00' + STR(SUM([patients]) % 1000), 3), STR(SUM([patients])))) + ' pacientes' + IIF([Parameters].[Parameter 2] &lt;&gt; 'Todos los centros' AND MAX(IIF([is_alert], 1, 0)) = 1, ' · alerta', '')" />
       </column>
       <column caption="Es el centro elegido" datatype="boolean" name="[Calc_Sel_centro]" role="dimension" type="nominal">
        <calculation class="tableau" formula="[Parameters].[Parameter 2] = 'Todos los centros' OR [center] = [Parameters].[Parameter 2]" />
@@ -5037,7 +4954,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows>[dw_tfg_listas_espera].[none:specialty:nk]</rows>
     <cols>[dw_tfg_listas_espera].[usr:Calc_Espera_min20:qk]</cols>
    </table>
-   <simple-id uuid="{FBCC3C57-719C-43C5-8683-6F809FE92418}" />
+   <simple-id uuid="{A6A46299-DA7F-4C2A-81A4-01FC53809BCB}" />
   </worksheet>
   <worksheet name="D10 Centros comparables">
    <layout-options>
@@ -5057,7 +4974,7 @@ Pacientes pendientes al cierre del mes</run>
       <datasource name="Parameters" />
      </datasources>
      <datasource-dependencies datasource="Parameters">
-      <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+      <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
        <calculation class="tableau" formula="#2026-09-01#" />
       </column>
       <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -5160,7 +5077,7 @@ Pacientes pendientes al cierre del mes</run>
     <rows>[dw_tfg_listas_espera].[none:Calc_C_nombre:nk]</rows>
     <cols>[dw_tfg_listas_espera].[:Measure Names]</cols>
    </table>
-   <simple-id uuid="{AAB7F373-472A-4AD1-8EE1-139E8F04A948}" />
+   <simple-id uuid="{83B4F10B-8F6C-4D8C-B98C-DF307125ED9B}" />
   </worksheet>
  </worksheets>
  <dashboards>
@@ -5172,7 +5089,7 @@ Pacientes pendientes al cierre del mes</run>
     <datasource name="Parameters" />
    </datasources>
    <datasource-dependencies datasource="Parameters">
-    <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+    <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
      <calculation class="tableau" formula="#2026-09-01#" />
     </column>
    </datasource-dependencies>
@@ -5390,7 +5307,7 @@ Pacientes pendientes al cierre del mes</run>
     <datasource name="Parameters" />
    </datasources>
    <datasource-dependencies datasource="Parameters">
-    <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+    <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
      <calculation class="tableau" formula="#2026-09-01#" />
     </column>
    </datasource-dependencies>
@@ -5578,7 +5495,7 @@ Pacientes pendientes al cierre del mes</run>
     <datasource name="Parameters" />
    </datasources>
    <datasource-dependencies datasource="Parameters">
-    <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+    <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
      <calculation class="tableau" formula="#2026-09-01#" />
     </column>
    </datasource-dependencies>
@@ -5777,7 +5694,7 @@ Pacientes pendientes al cierre del mes</run>
     <datasource name="Parameters" />
    </datasources>
    <datasource-dependencies datasource="Parameters">
-    <column caption="Cierre" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#" alias="septiembre de 2026">
+    <column caption="Cierre" default-format="*mmmm &quot;de&quot; yyyy" default-value-field="[dw_tfg_listas_espera].[Calc_Mes_ultimo]" source-field="[dw_tfg_listas_espera].[month_id]" datatype="date" name="[Parameter 1]" param-domain-type="list" role="measure" type="quantitative" value="#2026-09-01#">
      <calculation class="tableau" formula="#2026-09-01#" />
     </column>
     <column caption="Centro" datatype="string" name="[Parameter 2]" param-domain-type="list" role="measure" type="nominal" value="&quot;Todos los centros&quot;">
@@ -6482,7 +6399,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{08156E45-D41B-4B13-9C76-75D08CE8280A}" />
+   <simple-id uuid="{67E55230-10F9-4B71-B02A-E366D90C528E}" />
   </window>
   <window class="worksheet" name="D9 Prestaciones del centro" hidden="true">
    <cards>
@@ -6505,7 +6422,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{800A5D8A-C6AA-4ADE-951C-5766CDFFABCA}" />
+   <simple-id uuid="{56AE3F21-AC68-4511-B646-F2C859CD729E}" />
   </window>
   <window class="worksheet" name="D8 Actividad" hidden="true">
    <cards>
@@ -6528,7 +6445,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{614E844C-01D7-436B-8AD9-532A3D345E59}" />
+   <simple-id uuid="{B13D9367-5A16-4651-A9AB-6339EFDB30C5}" />
   </window>
   <window class="worksheet" name="D7 Evolución" hidden="true">
    <cards>
@@ -6551,7 +6468,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{E2674AAF-AFCC-4366-B4EC-6F41CECB0643}" />
+   <simple-id uuid="{39067B65-6E0F-4B5A-8F63-81E982F6472B}" />
   </window>
   <window class="worksheet" name="D6 Alerta" hidden="true">
    <cards>
@@ -6574,7 +6491,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{106F32F2-7599-425A-A9F4-6E0C5DBE81CE}" />
+   <simple-id uuid="{28747854-8E6E-4BFB-AD56-089D8B2C729B}" />
   </window>
   <window class="worksheet" name="D5 Posición" hidden="true">
    <cards>
@@ -6597,7 +6514,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{847685C2-A944-45B3-B359-0C9EF8D48872}" />
+   <simple-id uuid="{D62086D8-B8D1-4583-9327-338A1D9902AB}" />
   </window>
   <window class="worksheet" name="D4 Actividad" hidden="true">
    <cards>
@@ -6620,7 +6537,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{35730393-9023-48D3-810E-F47A6F1075BF}" />
+   <simple-id uuid="{B071C4BA-9C44-475E-90D5-EF93654AC10D}" />
   </window>
   <window class="worksheet" name="D3 Variación" hidden="true">
    <cards>
@@ -6643,7 +6560,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{A2CDBAE3-ACFF-4B15-B015-B522C73D3090}" />
+   <simple-id uuid="{E1EFDD53-1709-4057-96F1-6E4F054453CC}" />
   </window>
   <window class="worksheet" name="D2 Espera" hidden="true">
    <cards>
@@ -6666,7 +6583,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{0E7E5A05-C634-44EB-B549-2ED2E9D584FF}" />
+   <simple-id uuid="{1AA33DD2-CB81-4683-9CAE-91DF66DCCBD2}" />
   </window>
   <window class="worksheet" name="D1 Pacientes" hidden="true">
    <cards>
@@ -6689,7 +6606,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{E902B1CB-E606-41A4-851F-E86577E84385}" />
+   <simple-id uuid="{CFB630A3-947B-458C-BA28-DB3C43960C10}" />
   </window>
   <window class="worksheet" name="K8 Alertas críticas" hidden="true">
    <cards>
@@ -6712,7 +6629,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{9E34F590-5B05-4957-8092-9EBF30FC8690}" />
+   <simple-id uuid="{F3F3D391-7F1D-45F3-A648-709A0515EE88}" />
   </window>
   <window class="worksheet" name="T4 Resumen del detalle" hidden="true">
    <cards>
@@ -6735,7 +6652,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{481FFA54-8992-443E-82AA-A53F995D8F87}" />
+   <simple-id uuid="{602C26DD-768D-4EAD-B684-B8F40B12D506}" />
   </window>
   <window class="worksheet" name="T3 Titular alertas" hidden="true">
    <cards>
@@ -6758,7 +6675,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{D5F64AFB-A38C-494F-BFE4-BD10C8642FEE}" />
+   <simple-id uuid="{572B55A8-211A-489F-9C08-DAE01CFC09D8}" />
   </window>
   <window class="worksheet" name="T2 Titular presión" hidden="true">
    <cards>
@@ -6781,7 +6698,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{623C3BDF-C7E1-489D-9703-DF69698E7DF1}" />
+   <simple-id uuid="{F1474A23-0104-43EC-9D31-EE555871279E}" />
   </window>
   <window class="worksheet" name="T1 Titular visión general" hidden="true">
    <cards>
@@ -6804,7 +6721,7 @@ Queda fuera del denominador de julio y aporta 0 alertas.</run>
      </strip>
     </edge>
    </cards>
-   <simple-id uuid="{EAB095B0-187A-4536-BAAE-7740362094A7}" />
+   <simple-id uuid="{A47191E5-E8B4-42B7-9AD9-81E6F05D4FE4}" />
   </window>
   <window class="worksheet" name="1. Evolución" hidden="true">
    <cards>
